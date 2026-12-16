@@ -317,7 +317,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Imported game builds (runtime testing pending) | 12 |
 | Offline replacements verified | **0** |
 
-**Counting rule:** A game counts once toward the source-lead total, no matter how many repositories contain possible matches. Only successful offline tests count as confirmed replacements.
+**Counting rule:** A game counts once toward the source-lead total, no matter how many repositories contain possible matches. Only successful NOVA browser-launch and gameplay tests count as confirmed replacements (local or online); offline verification is tracked separately.
 
 ## Research session history
 | 2026-12-16 | Online replacement search — Funny Shooter 3D | 78 | 0 | 0 | Found the exact original GoGoMan Funny Shooter 3D on Y8 (`https://www.y8.com/games/funny_shooter_3d`). Y8 identifies it as a browser-playable Unity WebGL FPS with fullscreen support. This is a valid online-hosted candidate under the revised criteria; no local source is necessary. NOVA proxy/gameplay launch test remains pending, so it is recorded as a lead, not a verified replacement. |
