@@ -149,14 +149,14 @@ Base inventory imported from [NOVA-8 website/data/games.json](https://github.com
 | Pokémon Emerald | https://mkgamesdev.github.io/MKGBA2.0/launcher.html#pokemonemerald | Gifted calendar — hosted / external | Not researched | Gifted-only NOVA game (NOVA: GIFTED day 9); added from `website/js/nova-gifted.js`. Needs offline/local replacement research. |
 | Undertale | https://unblockedgames88.gitlab.io/u1/undertale-original/ | Gifted calendar — hosted / external | Not researched | Gifted-only NOVA game (NOVA: GIFTED day 10); added from `website/js/nova-gifted.js`. Needs offline/local replacement research. |
 | Ragdoll Archers | https://ragdollarchersonline.io/play/ragdoll-archers/ | Gifted calendar — hosted / external | Not researched | Gifted-only NOVA game (NOVA: GIFTED day 11); added from `website/js/nova-gifted.js`. Needs offline/local replacement research. |
-| Doodle Jump | https://doodlejump24.io/game/doodle-jump-gm/ | Gifted calendar — hosted / external | Not researched | Gifted-only NOVA game (NOVA: GIFTED day 12); added from `website/js/nova-gifted.js`. Needs offline/local replacement research. |
-| Pong | https://freepong.org/ | Gifted calendar — hosted / external | Not researched | Gifted-only NOVA game (NOVA: GIFTED day 13); added from `website/js/nova-gifted.js`. Needs offline/local replacement research. |
-| Connect 4 | https://www.calculators.org/games/connect-4/game.php | Gifted calendar — hosted / external | Not researched | Gifted-only NOVA game (NOVA: GIFTED day 14); added from `website/js/nova-gifted.js`. Needs offline/local replacement research. |
-| Tetris | https://www.edslap.com/amusements/Games/tetris/tetris.html | Gifted calendar — hosted / external | Not researched | Gifted-only NOVA game (NOVA: GIFTED day 15); added from `website/js/nova-gifted.js`. Needs offline/local replacement research. |
-| Tic Tac Toe | https://tictactoe.ee/play | Gifted calendar — hosted / external | Not researched | Gifted-only NOVA game (NOVA: GIFTED day 16); added from `website/js/nova-gifted.js`. Needs offline/local replacement research. |
-| 2048 | https://play2048.co/ | Gifted calendar — hosted / external | Not researched | Gifted-only NOVA game (NOVA: GIFTED day 17); added from `website/js/nova-gifted.js`. Needs offline/local replacement research. |
-| Asteroids | https://html5.gamedistribution.com/rvvASMiM/52e833fa4f2545428cee62a2163025ef/index.html | Gifted calendar — hosted / external | Not researched | Gifted-only NOVA game (NOVA: GIFTED day 18); added from `website/js/nova-gifted.js`. Needs offline/local replacement research. |
-| Whack-a-Mole | https://plays.org/game/whack-a-mole/ | Gifted calendar — hosted / external | Not researched | Gifted-only NOVA game (NOVA: GIFTED day 19); added from `website/js/nova-gifted.js`. Needs offline/local replacement research. |
+| Doodle Jump | https://doodlejump24.io/game/doodle-jump-gm/ | Gifted calendar — hosted / external | Lead found | Gifted-only NOVA game (NOVA: GIFTED day 12); added from `website/js/nova-gifted.js`. Filename match in stahllll/simple-games: `doodle-jump.html`; game identity, required files, and offline operation not verified. |
+| Pong | https://freepong.org/ | Gifted calendar — hosted / external | Lead found | Gifted-only NOVA game (NOVA: GIFTED day 13); added from `website/js/nova-gifted.js`. Filename match in stahllll/simple-games: `pong.html`; game identity, required files, and offline operation not verified. |
+| Connect 4 | https://www.calculators.org/games/connect-4/game.php | Gifted calendar — hosted / external | Lead found | Gifted-only NOVA game (NOVA: GIFTED day 14); added from `website/js/nova-gifted.js`. Filename match in stahllll/simple-games: `connect-four.html`; game identity, required files, and offline operation not verified. |
+| Tetris | https://www.edslap.com/amusements/Games/tetris/tetris.html | Gifted calendar — hosted / external | Lead found | Gifted-only NOVA game (NOVA: GIFTED day 15); added from `website/js/nova-gifted.js`. Filename match in stahllll/simple-games: `tetris.html`; game identity, required files, and offline operation not verified. |
+| Tic Tac Toe | https://tictactoe.ee/play | Gifted calendar — hosted / external | Lead found | Gifted-only NOVA game (NOVA: GIFTED day 16); added from `website/js/nova-gifted.js`. Filename match in stahllll/simple-games: `tic-tac-toe.html`; game identity, required files, and offline operation not verified. |
+| 2048 | https://play2048.co/ | Gifted calendar — hosted / external | Lead found | Gifted-only NOVA game (NOVA: GIFTED day 17); added from `website/js/nova-gifted.js`. Filename match in stahllll/simple-games: `2048.html`; game identity, required files, and offline operation not verified. |
+| Asteroids | https://html5.gamedistribution.com/rvvASMiM/52e833fa4f2545428cee62a2163025ef/index.html | Gifted calendar — hosted / external | Lead found | Gifted-only NOVA game (NOVA: GIFTED day 18); added from `website/js/nova-gifted.js`. Filename match in stahllll/simple-games: `asteroids.html`; game identity, required files, and offline operation not verified. |
+| Whack-a-Mole | https://plays.org/game/whack-a-mole/ | Gifted calendar — hosted / external | Lead found | Gifted-only NOVA game (NOVA: GIFTED day 19); added from `website/js/nova-gifted.js`. Filename match in stahllll/simple-games: `whack-a-mole.html`; game identity, required files, and offline operation not verified. |
 
 ## Replacement research log
 
@@ -258,14 +258,14 @@ Add one row per NOVA game. Put multiple candidate repositories/sources in the sa
 | Pokémon Emerald | — | — | — | No | Not tested | Not researched | Gifted-only NOVA: GIFTED day 9. Current NOVA URL: https://mkgamesdev.github.io/MKGBA2.0/launcher.html#pokemonemerald |
 | Undertale | — | — | — | No | Not tested | Not researched | Gifted-only NOVA: GIFTED day 10. Current NOVA URL: https://unblockedgames88.gitlab.io/u1/undertale-original/ |
 | Ragdoll Archers | — | — | — | No | Not tested | Not researched | Gifted-only NOVA: GIFTED day 11. Current NOVA URL: https://ragdollarchersonline.io/play/ragdoll-archers/ |
-| Doodle Jump | — | — | — | No | Not tested | Not researched | Gifted-only NOVA: GIFTED day 12. Current NOVA URL: https://doodlejump24.io/game/doodle-jump-gm/ |
-| Pong | — | — | — | No | Not tested | Not researched | Gifted-only NOVA: GIFTED day 13. Current NOVA URL: https://freepong.org/ |
-| Connect 4 | — | — | — | No | Not tested | Not researched | Gifted-only NOVA: GIFTED day 14. Current NOVA URL: https://www.calculators.org/games/connect-4/game.php |
-| Tetris | — | — | — | No | Not tested | Not researched | Gifted-only NOVA: GIFTED day 15. Current NOVA URL: https://www.edslap.com/amusements/Games/tetris/tetris.html |
-| Tic Tac Toe | — | — | — | No | Not tested | Not researched | Gifted-only NOVA: GIFTED day 16. Current NOVA URL: https://tictactoe.ee/play |
-| 2048 | — | — | — | No | Not tested | Not researched | Gifted-only NOVA: GIFTED day 17. Current NOVA URL: https://play2048.co/ |
-| Asteroids | — | — | — | No | Not tested | Not researched | Gifted-only NOVA: GIFTED day 18. Current NOVA URL: https://html5.gamedistribution.com/rvvASMiM/52e833fa4f2545428cee62a2163025ef/index.html |
-| Whack-a-Mole | — | — | — | No | Not tested | Not researched | Gifted-only NOVA: GIFTED day 19. Current NOVA URL: https://plays.org/game/whack-a-mole/ |
+| Doodle Jump | Doodle Jump (filename/title match) | https://github.com/stahllll/simple-games | `doodle-jump.html` | No | Not tested | Lead found | Exact filename/title match only; game identity, required files, and offline operation not verified. | Gifted-only NOVA: GIFTED day 12. Current NOVA URL: https://doodlejump24.io/game/doodle-jump-gm/ |
+| Pong | Pong (filename/title match) | https://github.com/stahllll/simple-games | `pong.html` | No | Not tested | Lead found | Exact filename/title match only; game identity, required files, and offline operation not verified. | Gifted-only NOVA: GIFTED day 13. Current NOVA URL: https://freepong.org/ |
+| Connect 4 | Connect 4 (filename/title match) | https://github.com/stahllll/simple-games | `connect-four.html` | No | Not tested | Lead found | Exact filename/title match only; game identity, required files, and offline operation not verified. | Gifted-only NOVA: GIFTED day 14. Current NOVA URL: https://www.calculators.org/games/connect-4/game.php |
+| Tetris | Tetris (filename/title match) | https://github.com/stahllll/simple-games | `tetris.html` | No | Not tested | Lead found | Exact filename/title match only; game identity, required files, and offline operation not verified. | Gifted-only NOVA: GIFTED day 15. Current NOVA URL: https://www.edslap.com/amusements/Games/tetris/tetris.html |
+| Tic Tac Toe | Tic Tac Toe (filename/title match) | https://github.com/stahllll/simple-games | `tic-tac-toe.html` | No | Not tested | Lead found | Exact filename/title match only; game identity, required files, and offline operation not verified. | Gifted-only NOVA: GIFTED day 16. Current NOVA URL: https://tictactoe.ee/play |
+| 2048 | 2048 (filename/title match) | https://github.com/stahllll/simple-games | `2048.html` | No | Not tested | Lead found | Exact filename/title match only; game identity, required files, and offline operation not verified. | Gifted-only NOVA: GIFTED day 17. Current NOVA URL: https://play2048.co/ |
+| Asteroids | Asteroids (filename/title match) | https://github.com/stahllll/simple-games | `asteroids.html` | No | Not tested | Lead found | Exact filename/title match only; game identity, required files, and offline operation not verified. | Gifted-only NOVA: GIFTED day 18. Current NOVA URL: https://html5.gamedistribution.com/rvvASMiM/52e833fa4f2545428cee62a2163025ef/index.html |
+| Whack-a-Mole | Whack-a-Mole (filename/title match) | https://github.com/stahllll/simple-games | `whack-a-mole.html` | No | Not tested | Lead found | Exact filename/title match only; game identity, required files, and offline operation not verified. | Gifted-only NOVA: GIFTED day 19. Current NOVA URL: https://plays.org/game/whack-a-mole/ |
 
 ## Duplicate check
 
@@ -283,11 +283,12 @@ If it is the same game as an existing entry, update that entry with the new sour
 |---|---:|
 | Total NOVA games inventoried | 108 |
 | Games needing replacement research | 78 |
-| Games with at least one recorded source lead | 25 |
+| Games with at least one recorded source lead | 33 |
 | Additional filename/folder leads from HTML5GameArchive/gfiles | 8 |
 | Additional filename leads from Hiberno/gameshub | 10 |
 | Additional filename leads from CoolDude2349/Offline-HTML-Games-Pack | 1 |
 | Additional filename/folder matches from JeffreyHamilton6399/arcadia | 1 |
+| Additional filename matches from stahllll/simple-games | 8 |
 | Candidate matches verified | 4 |
 | Offline replacements verified | 0 |
 | Already local (excluded from new finds) | 30 |
@@ -303,6 +304,7 @@ If it is the same game as an existing entry, update that entry with the new sour
 | Date | Repositories / sources checked | NOVA games reviewed | New unique leads | New verified replacements | Notes |
 | 2026-12-15 | `conmanclos/nova-8` — `website/js/nova-gifted.js` | 19 | 0 | 0 | Added all 19 Gifted calendar games (days 1–19) as distinct Gifted-only inventory entries. They are separate from `website/data/games.json`, launch hosted/external URLs, and have no replacement leads recorded yet. Combined inventory increased from 89 to 108; local count remains 30 and replacement research count increases from 59 to 78. |
 |---|---|---:|---:|---:|---|
+| 2026-12-15 | `stahllll/simple-games` — repository root | 78 | 8 | 0 | Compared the 34 repository paths (30 HTML files) against the 78 NOVA games needing replacements. Exact filename/title matches: 2048 (`2048.html`), Asteroids (`asteroids.html`), Doodle Jump (`doodle-jump.html`), Pong (`pong.html`), Connect 4 (`connect-four.html`), Tetris (`tetris.html`), Tic Tac Toe (`tic-tac-toe.html`), and Whack-a-Mole (`whack-a-mole.html`). All eight are Gifted-only NOVA games. Filename/title matches only; no game source, dependencies, or offline behavior inspected. |
 | 2026-12-15 | `N0zz/komyo.online` — `games/` recursive filename/folder audit | 59 | 0 | 0 | Recursive tree contained 196 paths under `games/`, representing 23 game folders with `index.html` builds. Compared folder names against the 59 NOVA games needing replacements; no exact pending NOVA game-title matches. Generic/nearby names such as `snake`, `flappy`, and `minesweeper` were not counted as matches. Filename/folder listing only; no source contents, dependencies, or offline behavior inspected. |
 | 2026-12-15 | Project initialized | 0 | 0 | 0 | Clean restart. No previous findings imported. |
 | 2026-12-15 | `conmanclos/nova-8` — `website/data/games.json` | 89 | 0 | 0 | Imported current NOVA collection; 30 marked local and 59 without local flag. Platform launchers and Vote placeholder excluded. |
