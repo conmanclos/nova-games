@@ -57,9 +57,9 @@ Base inventory imported from [NOVA-8 website/data/games.json](https://github.com
 | Super Liquid Soccer | `https://main.nova-7.pages.dev/website/games/super-liquid-soccer/` | Local NOVA build | Already local | Existing local game folder/build |
 | Google Solitaire | `https://www.google.com/logos/fnbx/solitaire/standalone.4.html?hl=vi&origin=www.google.com` | Hosted / external | Not researched | Needs offline replacement |
 | Wrestle Bros | `https://main.nova-7.pages.dev/website/games/wrestle-bros/` | Local NOVA build | Already local | Existing local game folder/build |
-| FNAF 1 | `https://run3.io/popgame/fnaf/fnaf1/` | Hosted / external | Not researched | Needs offline replacement |
+| FNAF 1 | `https://run3.io/popgame/fnaf/fnaf1/` | Hosted / external | Lead found | Possible filename/title alias in mtreasur0133-tech/gnmath-html-games: `games/Five Nights at Freddy's.html`; exact game identity, required files, and offline operation not verified. |
 | Baseball Bros | `https://main.nova-7.pages.dev/website/games/baseball-bros/` | Local NOVA build | Already local | Existing local game folder/build |
-| angry birds | `https://angrybirdsonline.gitlab.io/file/` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/angrybirds.html`; game identity, required files, and offline operation not verified. |
+| angry birds | `https://angrybirdsonline.gitlab.io/file/` | Hosted / external | Lead found | Filename matches in Hiberno/gameshub (`offline/angrybirds.html`) and mtreasur0133-tech/gnmath-html-games (`games/Angry Birds.html`); game identity, required files, and offline operation not verified. |
 | Hollow Knight | `https://unblockedgames88.gitlab.io/h2/hollow-knight/` | Hosted / external | Not researched | Needs offline replacement |
 | COD Zombies | `https://db.duck.theducklair.com/html/cod_zombies_portable/` | Hosted / external | Not researched | Needs offline replacement |
 | Brawl Stars | `https://main.nova-7.pages.dev/website/games/brawl-stars/` | Local NOVA build | Already local | Existing local game folder/build |
@@ -90,7 +90,7 @@ Base inventory imported from [NOVA-8 website/data/games.json](https://github.com
 | Jetpack Joyride | `https://main.nova-7.pages.dev/website/games/jetpack-joyride/` | Local NOVA build | Already local | Existing local game folder/build |
 | DOOM | `https://arcader.com/roms/doom.html` | Hosted / external | Not researched | Lead found | Filename/folder match in HTML5GameArchive/gfiles: games/doom/; not verified. 
 | FNAF 2 | `https://main.nova-7.pages.dev/website/games/fnaf-2/` | Local NOVA build | Already local | Existing local game folder/build |
-| FNAF 3 | `https://sussygamedeveloper.github.io/fnaf3/` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/fnaf3.html`; game identity, required files, and offline operation not verified. |
+| FNAF 3 | `https://sussygamedeveloper.github.io/fnaf3/` | Hosted / external | Lead found | Filename matches in Hiberno/gameshub (`offline/fnaf3.html`) and mtreasur0133-tech/gnmath-html-games (`games/Five Nights at Freddy's 3.html`); exact version; game identity, required files, and offline operation not verified. |
 | Run 3 | `https://www.coolmathgames.com/0-run-3/play` | Hosted / external | Not researched | Lead found | Filename/folder matches in HTML5GameArchive/gfiles (`games/run3/`) and JeffreyHamilton6399/arcadia (`games/run3/`); game identity, required files, and offline operation not verified. |
 | Subway Surfers: San Francisco | `https://main.nova-7.pages.dev/website/games/subway-surfers/` | Local NOVA build | Already local | Existing local game folder/build |
 | Survivor.io | `https://html5.gamedistribution.com/rvvASMiM/f1c451e586c04b4c8cba01b0c50d9090/index.html` | Hosted / external | Not researched | Needs offline replacement |
@@ -103,11 +103,11 @@ Base inventory imported from [NOVA-8 website/data/games.json](https://github.com
 | Bitlife | `https://main.nova-7.pages.dev/website/games/bitlife/` | Local NOVA build | Already local | Existing local game folder/build |
 | BTD 4 | `https://en.gameslol.net/data/bloons-td-4/index.html` | Hosted / external | Not researched | Lead found | Filename/folder match in HTML5GameArchive/gfiles: games/btd4/; not verified. 
 | Chess.com | `https://chess.com` | Hosted / external | Not researched | Needs offline replacement |
-| Cluster Rush | `https://clusterrush.io/game/cluster-rush/` | Hosted / external | Not researched | Lead found | Filename/folder match in HTML5GameArchive/gfiles: games/clusterrush/; not verified. 
+| Cluster Rush | `https://clusterrush.io/game/cluster-rush/` | Hosted / external | Not researched | Lead found | Filename/folder matches in HTML5GameArchive/gfiles (`games/clusterrush/`) and mtreasur0133-tech/gnmath-html-games (`games/Cluster Rush.html`); game identity, required files, and offline operation not verified. 
 | Cookie Clicker | `https://main.nova-7.pages.dev/website/games/cookie-clicker/` | Local NOVA build | Already local | Existing local game folder/build |
 | Crossy Road | `https://azgames.io/game/crossy-road/` | Hosted / external | Not researched | Lead found | Filename/folder matches in HTML5GameArchive/gfiles (`games/crossyroad/`), sausi-7/games (`games/arcade/crossy-road/`), and JeffreyHamilton6399/arcadia (`games/crossyroad/`); identity, required files, and offline operation not verified. |
 | Doge Miner | `https://dogeminer.se` | Hosted / external | Not researched | Needs offline replacement |
-| Drift Boss | `https://www.mortgagecalculator.org/money-games/drift-boss/` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/driftboss.htm`; game identity, required files, and offline operation not verified. |
+| Drift Boss | `https://www.mortgagecalculator.org/money-games/drift-boss/` | Hosted / external | Lead found | Filename matches in Hiberno/gameshub (`offline/driftboss.htm`) and mtreasur0133-tech/gnmath-html-games (`games/Drift Boss.html`); game identity, required files, and offline operation not verified. |
 | Fallout 2 | `https://jonasz-o.itch.io/fallout2remake3d` | Hosted / external | Not researched | Needs offline replacement |
 | Friday Night Funkin | `https://uploads.ungrounded.net/alternate/1528000/1528775_alternate_113347_r141.zip/` | Hosted / external | Not researched | Lead found | Filename/folder match in HTML5GameArchive/gfiles: games/fridaynightfunkin/; not verified. 
 | FNF - Lofi Mod | `https://fnf.kdata1.com/lofi-funkin/2/` | Hosted / external | Not researched | Needs offline replacement |
@@ -283,7 +283,8 @@ If it is the same game as an existing entry, update that entry with the new sour
 |---|---:|
 | Total NOVA games inventoried | 108 |
 | Games needing replacement research | 78 |
-| Games with at least one recorded source lead | 33 |
+| Games with at least one recorded source lead | 34 |
+| Additional filename/title matches from `mtreasur0133-tech/gnmath-html-games` | 1 |
 | Additional filename/folder leads from HTML5GameArchive/gfiles | 8 |
 | Additional filename leads from Hiberno/gameshub | 10 |
 | Additional filename leads from CoolDude2349/Offline-HTML-Games-Pack | 1 |
@@ -302,6 +303,7 @@ If it is the same game as an existing entry, update that entry with the new sour
 ## Research session log
 
 | Date | Repositories / sources checked | NOVA games reviewed | New unique leads | New verified replacements | Notes |
+| 2026-12-15 | `mtreasur0133-tech/gnmath-html-games` — `games/` recursive filename audit | 78 | 1 | 0 | Compared all 78 games needing replacements (regular NOVA plus Gifted) against the repository's 60 tracked paths, including 44 game HTML files. Exact filename matches added as alternate sources: Angry Birds (`games/Angry Birds.html`), Cluster Rush (`games/Cluster Rush.html`), and Drift Boss (`games/Drift Boss.html`). Franchise/title alias leads: FNAF 1 (`games/Five Nights at Freddy's.html`) and FNAF 3 (`games/Five Nights at Freddy's 3.html`). FNAF 1 is the one new unique lead; the other four reinforce existing leads. Filename/title matching only; no source contents, dependencies, or offline behavior inspected. |
 | 2026-12-15 | `conmanclos/nova-8` — `website/js/nova-gifted.js` | 19 | 0 | 0 | Added all 19 Gifted calendar games (days 1–19) as distinct Gifted-only inventory entries. They are separate from `website/data/games.json`, launch hosted/external URLs, and have no replacement leads recorded yet. Combined inventory increased from 89 to 108; local count remains 30 and replacement research count increases from 59 to 78. |
 |---|---|---:|---:|---:|---|
 | 2026-12-15 | `stahllll/simple-games` — repository root | 78 | 8 | 0 | Compared the 34 repository paths (30 HTML files) against the 78 NOVA games needing replacements. Exact filename/title matches: 2048 (`2048.html`), Asteroids (`asteroids.html`), Doodle Jump (`doodle-jump.html`), Pong (`pong.html`), Connect 4 (`connect-four.html`), Tetris (`tetris.html`), Tic Tac Toe (`tic-tac-toe.html`), and Whack-a-Mole (`whack-a-mole.html`). All eight are Gifted-only NOVA games. Filename/title matches only; no game source, dependencies, or offline behavior inspected. |
