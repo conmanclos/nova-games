@@ -82,7 +82,7 @@ Imported from [NOVA-8 website/data/games.json](https://github.com/conmanclos/nov
 | Minecraft Classic | `https://classic.minecraft.net` | Hosted / external | Not researched | Needs offline replacement |
 | Learn to Fly | `https://main.nova-7.pages.dev/website/games/learn-to-fly/` | Local NOVA build | Already local | Existing local game folder/build |
 | Learn to Fly 3 | `https://www.gameflare.com/embed/learn-to-fly-3/` | Hosted / external | Not researched | Needs offline replacement |
-| YoHoHo.io | `https://yohoho.io/` | Hosted / external | Not researched | Needs offline replacement |
+| YoHoHo.io | `https://yohoho.io/` | Hosted / external | Not researched | Lead found | Filename match in CoolDude2349/Offline-HTML-Games-Pack: `offline/yohoho-io.html`; game identity, required files, and offline operation not verified. |
 | Time Shooter 2 | `https://main.nova-7.pages.dev/website/games/time-shooter-2/` | Local NOVA build | Already local | Existing local game folder/build |
 | Time Shooter 3: SWAT | `https://main.nova-7.pages.dev/website/games/time-shooter-3/` | Local NOVA build | Already local | Existing local game folder/build |
 | Funny Shooter 3D | `https://ubgwtf.gitlab.io/funny-shooter/` | Hosted / external | Not researched | Needs offline replacement |
@@ -165,8 +165,8 @@ Add one row per NOVA game. Put multiple candidate repositories/sources in the sa
 | Helix Jump | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://html5.gamedistribution.com/630d7b91a96145949f86128ce8f1c4eb/ |
 | Territorial.io | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://territorial.io |
 | Minecraft Classic | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://classic.minecraft.net |
-| Learn to Fly 3 | Learn to Fly 3 | https://github.com/Gams-Offline/Gams/tree/main | `g/learntofly3.html`; `g/g/Ruffle/swfs/learntofly3/data1.js`; `g/g/Ruffle/swfs/learntofly3/data2.js`; Ruffle player at `g/g/Ruffle/player.html` | No | Not tested | Candidate verified | Wrapper loads both bundled game-data scripts and launches the local Ruffle player. |
-| YoHoHo.io | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://yohoho.io/ |
+| Learn to Fly 3 | Learn to Fly 3 | https://github.com/Gams-Offline/Gams/tree/main | `g/learntofly3.html`; `g/g/Ruffle/swfs/learntofly3/data1.js`; `g/g/Ruffle/swfs/learntofly3/data2.js`; Ruffle player at `g/g/Ruffle/player.html` | No | Not tested | Candidate verified | Wrapper loads both bundled game-data scripts and launches the local Ruffle player. Additional filename match in CoolDude2349/Offline-HTML-Games-Pack: `offline/learn-to-fly-3.html`; not inspected. |
+| YoHoHo.io | YoHoHo.io (filename match) | https://github.com/CoolDude2349/Offline-HTML-Games-Pack/tree/master/offline | `offline/yohoho-io.html` | No | Not tested | Lead found | Filename-only match; game identity, required files, and offline operation not verified. |
 | Funny Shooter 3D | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://ubgwtf.gitlab.io/funny-shooter/ |
 | Merge Fruit | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://html5.gamedistribution.com/2dee9d404697435aa76111eb4015e1d5/ |
 | DOOM | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://arcader.com/roms/doom.html |
@@ -186,8 +186,8 @@ Add one row per NOVA game. Put multiple candidate repositories/sources in the sa
 | FNF - Lofi Mod | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://fnf.kdata1.com/lofi-funkin/2/ |
 | FNF VS. Snorlax | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://fnf.kdata1.com/snorlax/1/ |
 | JustFall.LOL | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://just-fall-online.github.io/file/ |
-| Hole.IO | Hole.io | https://github.com/Gams-Offline/Gams/tree/main | `g/holeio.html` | No | Not tested | Candidate verified | A large standalone game HTML file (~24.7 MB) is present; offline behavior not independently tested. |
-| Learn To Fly Idle | Learn to Fly Idle | https://github.com/Gams-Offline/Gams/tree/main | `g/learntoflyidle.html`; `g/g/Ruffle/swfs/learntoflyidle.js`; Ruffle player at `g/g/Ruffle/player.html` | No | Not tested | Candidate verified | Wrapper loads the bundled game-data script and launches the local Ruffle player. |
+| Hole.IO | Hole.io | https://github.com/Gams-Offline/Gams/tree/main | `g/holeio.html` | No | Not tested | Candidate verified | A large standalone game HTML file (~24.7 MB) is present; offline behavior not independently tested. Additional filename match in CoolDude2349/Offline-HTML-Games-Pack: `offline/hole-io.html`; not inspected. |
+| Learn To Fly Idle | Learn to Fly Idle | https://github.com/Gams-Offline/Gams/tree/main | `g/learntoflyidle.html`; `g/g/Ruffle/swfs/learntoflyidle.js`; Ruffle player at `g/g/Ruffle/player.html` | No | Not tested | Candidate verified | Wrapper loads the bundled game-data script and launches the local Ruffle player. Additional filename match in CoolDude2349/Offline-HTML-Games-Pack: `offline/learn-to-fly-idle.html`; not inspected. |
 | 1v1.LOL | 1v1.LOL (folder-name match) | https://github.com/HTML5GameArchive/gfiles/tree/master/games/1v1lol | `games/1v1lol/` | No | Not tested | Lead found | Directory-name match only; game identity, required files, and offline operation not verified. |
 | BTD 4 | BTD 4 (folder-name match) | https://github.com/HTML5GameArchive/gfiles/tree/master/games/btd4 | `games/btd4/` | No | Not tested | Lead found | Directory-name match only; game identity, required files, and offline operation not verified. |
 | Cluster Rush | Cluster Rush (folder-name match) | https://github.com/HTML5GameArchive/gfiles/tree/master/games/clusterrush | `games/clusterrush/` | No | Not tested | Lead found | Directory-name match only; game identity, required files, and offline operation not verified. |
@@ -240,9 +240,10 @@ If it is the same game as an existing entry, update that entry with the new sour
 |---|---:|
 | Total NOVA games inventoried | 89 |
 | Games needing replacement research | 59 |
-| Games with at least one recorded source lead | 23 |
+| Games with at least one recorded source lead | 24 |
 | Additional filename/folder leads from HTML5GameArchive/gfiles | 8 |
 | Additional filename leads from Hiberno/gameshub | 10 |
+| Additional filename leads from CoolDude2349/Offline-HTML-Games-Pack | 1 |
 | Candidate matches verified | 4 |
 | Offline replacements verified | 0 |
 | Already local (excluded from new finds) | 30 |
@@ -263,4 +264,5 @@ If it is the same game as an existing entry, update that entry with the new sour
 | 2026-12-15 | `HTML5GameArchive/gfiles` — `games/` | 59 | 8 | 0 | Filename/folder-name comparison only. Leads: 1v1.LOL, BTD 4, Cluster Rush, Crossy Road, DOOM, Friday Night Funkin, Run 3, and Slither.io. No game files or offline behavior inspected. |
 | 2026-12-15 | `wangzifan396-wzf/mini-browser-games` — repository root | 59 | 0 | 0 | Compared the 125 root-level HTML game filenames against the 59 NOVA games needing replacements. No exact filename/title matches. No source contents, dependencies, or offline behavior inspected. |
 | 2026-12-15 | `Jannes-Br/OfflineArcade` — `games/` | 59 | 1 | 0 | Filename/folder-name comparison only. Possible Escape Road series lead at `games/escape-road/` for Escape Road 2; exact version/game identity, required files, and offline operation not verified. No game source inspected. |
+| 2026-12-15 | `CoolDude2349/Offline-HTML-Games-Pack` — `offline/` | 59 | 1 | 0 | Compared 352 filenames against the NOVA replacement list. Four filename matches: Learn to Fly 3, Hole.IO, Learn To Fly Idle, and YoHoHo.io. The first three were already candidate-verified from Gams-Offline, so this adds one new unique lead (YoHoHo.io) and three alternate filename sources. No source contents or offline behavior inspected. |
 | 2026-12-15 | `Hiberno/gameshub` — `offline/` | 59 | 10 | 0 | Compared the 300 filenames in `offline/` against the 59 NOVA games needing replacements. New filename-only leads: angry birds, Funny Shooter 2, Helix Jump, Territorial.io, FNAF 3, Drift Boss, Google Baseball, Snowball.io, Vex 7, and Happy Wheels. Also found alternate filename matches for three existing candidate-verified games and several existing leads. No source contents or offline behavior inspected. |
