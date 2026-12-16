@@ -11,12 +11,12 @@ _Last updated: 15 December 2026_
 | Total games tracked | **108** |
 | Already local in NOVA | **30** |
 | Still needing a replacement | **78** |
-| Games with at least one source lead | **38** |
-| Games without a recorded source lead | **40** |
+| Games with at least one source lead | **40** |
+| Games without a recorded source lead | **38** |
 | Candidate builds verified by file inspection | **4** |
 | Replacements tested and confirmed offline | **0** |
 
-**Current result:** 38 games have at least one possible source lead. Four candidates have passed file-level inspection. No replacement has yet been confirmed working offline.
+**Current result:** 40 games have at least one possible source lead. Four candidates have passed file-level inspection. No replacement has yet been confirmed working offline.
 
 ## Status guide
 
@@ -65,7 +65,7 @@ A local NOVA path does not, by itself, prove that every dependency works offline
 | Brawl Guys | Main library | `https://main.nova-7.pages.dev/website/games/brawl-guys/` | Local NOVA build | Already local | Existing local game folder/build |
 | Balatro | Main library | `https://55gms.com/misc/balatro/index.html` | Hosted / external | Not researched | Needs offline replacement |
 | Escape Road 3 | Main library | `/website/games/escape-road-3.html` | Local NOVA build | Already local | Existing local game folder/build |
-| Geo Dash | Main library | `https://web-dashers.github.io/` | Hosted / external | Lead found | Possible alias filename match in BenOg1/JZ3R0-Leening677: `geometry-dash.html`; whether it matches NOVA's Geo Dash build, required files, and offline operation are unverified. Existing possible folder lead in JeffreyHamilton6399/arcadia. |
+| Geo Dash | Main library | `https://web-dashers.github.io/` | Hosted / external | Lead found | Possible alias filename match in BenOg1/JZ3R0-Leening677: `geometry-dash.html`; whether it matches NOVA's Geo Dash build, required files, and offline operation are unverified. Additional possible folder alias in Trickiy/Offline_html5 (`games/geometrydash/index.html`). |
 | Minecraft 1.12.2 Void | Main library | `https://avoids.surge.sh/game.html` | Hosted / external | Not researched | Needs offline replacement |
 | StickWAR | Main library | `https://files.silvergames.com/flash/ruffle/player.php?id=382` | Hosted / external | Not researched | Needs offline replacement |
 | Speed stars | Main library | `https://main.nova-7.pages.dev/website/games/speed-stars/` | Local NOVA build | Already local | Existing local game folder/build |
@@ -87,28 +87,28 @@ A local NOVA path does not, by itself, prove that every dependency works offline
 | Funny Shooter 3D | Main library | `https://ubgwtf.gitlab.io/funny-shooter/` | Hosted / external | Not researched | Needs offline replacement |
 | Merge Fruit | Main library | `https://html5.gamedistribution.com/2dee9d404697435aa76111eb4015e1d5/` | Hosted / external | Not researched | Needs offline replacement |
 | Jetpack Joyride | Main library | `https://main.nova-7.pages.dev/website/games/jetpack-joyride/` | Local NOVA build | Already local | Existing local game folder/build |
-| DOOM | Main library | `https://arcader.com/roms/doom.html` | Hosted / external | Lead found | Filename matches in BenOg1/JZ3R0-Leening677 (`doom.html`) and folder match in HTML5GameArchive/gfiles; required files and offline operation not verified. |
+| DOOM | Main library | `https://arcader.com/roms/doom.html` | Hosted / external | Lead found | Filename matches in BenOg1/JZ3R0-Leening677 (`doom.html`) and folder matches in HTML5GameArchive/gfiles and Trickiy/Offline_html5 (`games/doom/index.html`); required files and offline operation not verified. |
 | FNAF 2 | Main library | `https://main.nova-7.pages.dev/website/games/fnaf-2/` | Local NOVA build | Already local | Existing local game folder/build |
 | FNAF 3 | Main library | `https://sussygamedeveloper.github.io/fnaf3/` | Hosted / external | Lead found | Filename matches in BenOg1/JZ3R0-Leening677 (`fnaf-3.html`), Hiberno/gameshub, and mtreasur0133-tech/gnmath-html-games; exact version, required files, and offline operation not verified. |
-| Run 3 | Main library | `https://www.coolmathgames.com/0-run-3/play` | Hosted / external | Lead found | Filename match in BenOg1/JZ3R0-Leening677 (`run-3.html`) plus folder matches in HTML5GameArchive/gfiles and JeffreyHamilton6399/arcadia; required files and offline operation not verified. |
+| Run 3 | Main library | `https://www.coolmathgames.com/0-run-3/play` | Hosted / external | Lead found | Filename match in BenOg1/JZ3R0-Leening677 (`run-3.html`) plus folder matches in HTML5GameArchive/gfiles JeffreyHamilton6399/arcadia, and Trickiy/Offline_html5 (`games/run3/index.html`); required files and offline operation not verified. |
 | Subway Surfers: San Francisco | Main library | `https://main.nova-7.pages.dev/website/games/subway-surfers/` | Local NOVA build | Already local | Existing local game folder/build |
 | Survivor.io | Main library | `https://html5.gamedistribution.com/rvvASMiM/f1c451e586c04b4c8cba01b0c50d9090/index.html` | Hosted / external | Not researched | Needs offline replacement |
 | Slope | Main library | `https://main.nova-7.pages.dev/website/games/slope/` | Local NOVA build | Already local | Existing local game folder/build |
 | Fortnite (Geforce NOW) | Main library | `https://play.geforcenow.com/mall/#/deeplink?game-id=46bfab06-d864-465d-9e56-2d9e45cdee0a` | Hosted / external | Not researched | Needs offline replacement |
-| 1v1.LOL | Main library | `https://1v1-lolunblocked.gitlab.io/file/` | Hosted / external | Lead found | Filename/folder match in HTML5GameArchive/gfiles: games/1v1lol/; not verified. |
+| 1v1.LOL | Main library | `https://1v1-lolunblocked.gitlab.io/file/` | Hosted / external | Lead found | Filename/folder matches in HTML5GameArchive/gfiles (`games/1v1lol/`) and Trickiy/Offline_html5 (`games/1v1lol/index.html`); not verified. |
 | Rocket Soccer | Main library | `https://main.nova-7.pages.dev/website/games/rocket-league/` | Local NOVA build | Already local | Existing local game folder/build |
 | Among Us | Main library | `https://main.nova-7.pages.dev/website/games/among-us/` | Local NOVA build | Already local | Existing local game folder/build |
 | Basket Random | Main library | `https://main.nova-7.pages.dev/website/games/basket-random/` | Local NOVA build | Already local | Existing local game folder/build |
 | Bitlife | Main library | `https://main.nova-7.pages.dev/website/games/bitlife/` | Local NOVA build | Already local | Existing local game folder/build |
-| BTD 4 | Main library | `https://en.gameslol.net/data/bloons-td-4/index.html` | Hosted / external | Lead found | Filename/folder match in HTML5GameArchive/gfiles: games/btd4/; not verified. |
+| BTD 4 | Main library | `https://en.gameslol.net/data/bloons-td-4/index.html` | Hosted / external | Lead found | Filename/folder matches in HTML5GameArchive/gfiles (`games/btd4/`) and Trickiy/Offline_html5 (`games/btd4/index.html`); not verified. |
 | Chess.com | Main library | `https://chess.com` | Hosted / external | Not researched | Needs offline replacement |
-| Cluster Rush | Main library | `https://clusterrush.io/game/cluster-rush/` | Hosted / external | Lead found | Filename/folder matches in HTML5GameArchive/gfiles (`games/clusterrush/`) and mtreasur0133-tech/gnmath-html-games (`games/Cluster Rush.html`); game identity, required files, and offline operation not verified. |
+| Cluster Rush | Main library | `https://clusterrush.io/game/cluster-rush/` | Hosted / external | Lead found | Filename/folder matches in HTML5GameArchive/gfiles (`games/clusterrush/`) and mtreasur0133-tech/gnmath-html-games (`games/Cluster Rush.html`) and Trickiy/Offline_html5 (`games/clusterrush/index.html`); game identity, required files, and offline operation not verified. |
 | Cookie Clicker | Main library | `https://main.nova-7.pages.dev/website/games/cookie-clicker/` | Local NOVA build | Already local | Existing local game folder/build |
-| Crossy Road | Main library | `https://azgames.io/game/crossy-road/` | Hosted / external | Lead found | Filename/folder matches in HTML5GameArchive/gfiles (`games/crossyroad/`), sausi-7/games (`games/arcade/crossy-road/`), and JeffreyHamilton6399/arcadia (`games/crossyroad/`); identity, required files, and offline operation not verified. |
+| Crossy Road | Main library | `https://azgames.io/game/crossy-road/` | Hosted / external | Lead found | Filename/folder matches in HTML5GameArchive/gfiles (`games/crossyroad/`), sausi-7/games (`games/arcade/crossy-road/`), JeffreyHamilton6399/arcadia (`games/crossyroad/`), and Trickiy/Offline_html5 (`games/crossyroad/index.html`); identity, required files, and offline operation not verified. |
 | Doge Miner | Main library | `https://dogeminer.se` | Hosted / external | Lead found | Filename match in BenOg1/JZ3R0-Leening677: `doge-miner.html`; game identity, required files, and offline operation not verified. |
 | Drift Boss | Main library | `https://www.mortgagecalculator.org/money-games/drift-boss/` | Hosted / external | Lead found | Filename matches in Hiberno/gameshub (`offline/driftboss.htm`) and mtreasur0133-tech/gnmath-html-games (`games/Drift Boss.html`); game identity, required files, and offline operation not verified. |
 | Fallout 2 | Main library | `https://jonasz-o.itch.io/fallout2remake3d` | Hosted / external | Not researched | Needs offline replacement |
-| Friday Night Funkin | Main library | `https://uploads.ungrounded.net/alternate/1528000/1528775_alternate_113347_r141.zip/` | Hosted / external | Lead found | Filename/folder match in HTML5GameArchive/gfiles: games/fridaynightfunkin/; not verified. |
+| Friday Night Funkin | Main library | `https://uploads.ungrounded.net/alternate/1528000/1528775_alternate_113347_r141.zip/` | Hosted / external | Lead found | Filename/folder match in HTML5GameArchive/gfiles: games/fridaynightfunkin/ plus Trickiy/Offline_html5 (`games/fridaynightfunkin/index.html`); not verified. |
 | FNF - Lofi Mod | Main library | `https://fnf.kdata1.com/lofi-funkin/2/` | Hosted / external | Not researched | Needs offline replacement |
 | FNF VS. Snorlax | Main library | `https://fnf.kdata1.com/snorlax/1/` | Hosted / external | Not researched | Needs offline replacement |
 | JustFall.LOL | Main library | `https://just-fall-online.github.io/file/` | Hosted / external | Not researched | Needs offline replacement |
@@ -122,7 +122,7 @@ A local NOVA path does not, by itself, prove that every dependency works offline
 | Pixel Shooter | Main library | `https://ubgwtf.gitlab.io/pixel-shooter/` | Hosted / external | Not researched | Needs offline replacement |
 | Google Baseball | Main library | `https://doodlebaseball.io/game/doodle-baseball/?v1` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/googlebaseball.html`; game identity, required files, and offline operation not verified. |
 | Deal or No Deal | Main library | `https://f.kbhgames.com/RS/game.php?r=//f.kbhgames.com/2018/swf/dondeal2.swf` | Hosted / external | Not researched | Needs offline replacement |
-| Slither.io | Main library | `https://slither.io/` | Hosted / external | Lead found | Filename match in BenOg1/JZ3R0-Leening677 (`Slither.io.html`) plus folder matches in HTML5GameArchive/gfiles and JeffreyHamilton6399/arcadia; required files and offline operation not verified. |
+| Slither.io | Main library | `https://slither.io/` | Hosted / external | Lead found | Filename match in BenOg1/JZ3R0-Leening677 (`Slither.io.html`) plus folder matches in HTML5GameArchive/gfiles JeffreyHamilton6399/arcadia, and Trickiy/Offline_html5 (`games/slitherio/index.html`); required files and offline operation not verified. |
 | Smash Karts | Main library | `https://smashkarts.io/` | Hosted / external | Not researched | Needs offline replacement |
 | Snowball.io | Main library | `https://games.crazygames.com/en_US/snowball-io/index.html` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/snowballio.html`; game identity, required files, and offline operation not verified. |
 | Stumble Guys | Main library | `https://www.stumbleguys.com/play` | Hosted / external | Not researched | Needs offline replacement |
@@ -131,7 +131,7 @@ A local NOVA path does not, by itself, prove that every dependency works offline
 | Kiomet | Main library | `https://kiomet.com` | Hosted / external | Not researched | Needs offline replacement |
 | Vex 7 | Main library | `https://vex7.gitlab.io/file/` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/vex7.htm`; game identity, required files, and offline operation not verified. |
 | Happy Wheels | Main library | `https://html5.gamedistribution.com/55084fdaacba49cbaeeead2464733b72/` | Hosted / external | Lead found | Filename matches in BenOg1/JZ3R0-Leening677 (`happywheels.html`) and Hiberno/gameshub; required files and offline operation not verified. |
-| Google Snake Modded | Main library | `https://googlesnakemods.com/v/current/` | Hosted / external | Not researched | Needs offline replacement |
+| Google Snake Modded | Main library | `https://googlesnakemods.com/v/current/` | Hosted / external | Lead found | Possible Google Snake title/alias match in Trickiy/Offline_html5: `games/googlesnake/index.html`; whether it matches NOVA's modded version is unverified. |
 | Idle Startup Tycoon | Main library | `https://www.mortgagecalculator.org/money-games/idle-startup-tycoon/` | Hosted / external | Not researched | Needs offline replacement |
 | Guess the Price | Main library | `https://guesstheprice.net/` | Hosted / external | Not researched | Needs offline replacement |
 | Omega Nugget Clicker | Main library | `https://script.google.com/macros/s/AKfycbzjgnGGeTNL2DTjJzVx3WGvsLjEyA47O6xYss-ijTLWWwrQv9siK9Gn_QqNDlDkrc27/exec` | Hosted / external | Not researched | Needs offline replacement |
@@ -140,20 +140,20 @@ A local NOVA path does not, by itself, prove that every dependency works offline
 | Ragdoll Hit | Gifted | https://game.azgame.io/ragdoll-hit-stickman/ | Gifted calendar — hosted / external | Not researched | Gifted-only NOVA game (NOVA: GIFTED day 2); added from `website/js/nova-gifted.js`. Needs offline/local replacement research. |
 | Krillion | Gifted | https://krillion.io/ | Gifted calendar — hosted / external | Not researched | Gifted-only NOVA game (NOVA: GIFTED day 3); added from `website/js/nova-gifted.js`. Needs offline/local replacement research. |
 | 17-0 | Gifted | https://perthirtysix.com/nfl/17-0 | Gifted calendar — hosted / external | Not researched | Gifted-only NOVA game (NOVA: GIFTED day 4); added from `website/js/nova-gifted.js`. Needs offline/local replacement research. |
-| Drive Mad | Gifted | https://play.fancade.com/5F084A0BCE06B710?max_w=999999&max_h=9999999&istart=1 | Gifted calendar — hosted / external | Not researched | Gifted-only NOVA game (NOVA: GIFTED day 5); added from `website/js/nova-gifted.js`. Needs offline/local replacement research. |
+| Drive Mad | Gifted | https://play.fancade.com/5F084A0BCE06B710?max_w=999999&max_h=9999999&istart=1 | Gifted calendar — hosted / external | Lead found | Gifted-only NOVA game (NOVA: GIFTED day 5); added from `website/js/nova-gifted.js`. Filename match in Trickiy/Offline_html5: `games/drivemad/index.html`; exact build and offline operation not verified. |
 | Mad Skills Motocross 2 | Gifted | https://pizzaedition.com/embed/madskillsmotocross2 | Gifted calendar — hosted / external | Not researched | Gifted-only NOVA game (NOVA: GIFTED day 6); added from `website/js/nova-gifted.js`. Needs offline/local replacement research. |
 | Plants vs. Zombies | Gifted | https://emupedia.net/emupedia-game-pvz/ | Gifted calendar — hosted / external | Lead found | Filename match in BenOg1/JZ3R0-Leening677: `plants-vs-zombies.html`; game identity, required files, and offline operation not verified. |
 | PolyTrack | Gifted | https://poly-track-online.github.io/polytrack/ | Gifted calendar — hosted / external | Not researched | Gifted-only NOVA game (NOVA: GIFTED day 8); added from `website/js/nova-gifted.js`. Needs offline/local replacement research. |
 | Pokémon Emerald | Gifted | https://mkgamesdev.github.io/MKGBA2.0/launcher.html#pokemonemerald | Gifted calendar — hosted / external | Not researched | Gifted-only NOVA game (NOVA: GIFTED day 9); added from `website/js/nova-gifted.js`. Needs offline/local replacement research. |
 | Undertale | Gifted | https://unblockedgames88.gitlab.io/u1/undertale-original/ | Gifted calendar — hosted / external | Not researched | Gifted-only NOVA game (NOVA: GIFTED day 10); added from `website/js/nova-gifted.js`. Needs offline/local replacement research. |
 | Ragdoll Archers | Gifted | https://ragdollarchersonline.io/play/ragdoll-archers/ | Gifted calendar — hosted / external | Not researched | Gifted-only NOVA game (NOVA: GIFTED day 11); added from `website/js/nova-gifted.js`. Needs offline/local replacement research. |
-| Doodle Jump | Gifted | https://doodlejump24.io/game/doodle-jump-gm/ | Gifted calendar — hosted / external | Lead found | Gifted-only NOVA game (NOVA: GIFTED day 12); added from `website/js/nova-gifted.js`. Filename match in stahllll/simple-games: `doodle-jump.html`; game identity, required files, and offline operation not verified. |
+| Doodle Jump | Gifted | https://doodlejump24.io/game/doodle-jump-gm/ | Gifted calendar — hosted / external | Lead found | Gifted-only NOVA game (NOVA: GIFTED day 12); added from `website/js/nova-gifted.js`. Filename matches in stahllll/simple-games (`doodle-jump.html`) and Trickiy/Offline_html5 (`games/doodlejump/index.html`); game identity, required files, and offline operation not verified. |
 | Pong | Gifted | https://freepong.org/ | Gifted calendar — hosted / external | Lead found | Gifted-only NOVA game (NOVA: GIFTED day 13); added from `website/js/nova-gifted.js`. Filename matches in stahllll/simple-games (`pong.html`) and bassdrum4/bored (`src/games/content/pong.html`); game identity, required files, and offline operation not verified. |
 | Connect 4 | Gifted | https://www.calculators.org/games/connect-4/game.php | Gifted calendar — hosted / external | Lead found | Gifted-only NOVA game (NOVA: GIFTED day 14); added from `website/js/nova-gifted.js`. Filename match in stahllll/simple-games: `connect-four.html`; game identity, required files, and offline operation not verified. |
-| Tetris | Gifted | https://www.edslap.com/amusements/Games/tetris/tetris.html | Gifted calendar — hosted / external | Lead found | Gifted-only NOVA game (NOVA: GIFTED day 15); added from `website/js/nova-gifted.js`. Filename matches in stahllll/simple-games (`tetris.html`) and bassdrum4/bored (`src/games/content/tetris.html`); game identity, required files, and offline operation not verified. |
+| Tetris | Gifted | https://www.edslap.com/amusements/Games/tetris/tetris.html | Gifted calendar — hosted / external | Lead found | Gifted-only NOVA game (NOVA: GIFTED day 15); added from `website/js/nova-gifted.js`. Filename matches in stahllll/simple-games (`tetris.html`) bassdrum4/bored (`src/games/content/tetris.html`), and Trickiy/Offline_html5 (`games/tetris/index.html`); game identity, required files, and offline operation not verified. |
 | Tic Tac Toe | Gifted | https://tictactoe.ee/play | Gifted calendar — hosted / external | Lead found | Gifted-only NOVA game (NOVA: GIFTED day 16); filename match in stahllll/simple-games (`tic-tac-toe.html`) and possible XO/title alias folder in linkingtechnologies/libre-arcade (`xo-world/public/index.html`). Exact game identity, required files, and offline operation not verified. |
-| 2048 | Gifted | https://play2048.co/ | Gifted calendar — hosted / external | Lead found | Gifted-only NOVA game (NOVA: GIFTED day 17); added from `website/js/nova-gifted.js`. Filename match in stahllll/simple-games: `2048.html`; game identity, required files, and offline operation not verified. |
-| Asteroids | Gifted | https://html5.gamedistribution.com/rvvASMiM/52e833fa4f2545428cee62a2163025ef/index.html | Gifted calendar — hosted / external | Lead found | Gifted-only NOVA game (NOVA: GIFTED day 18); filename match in stahllll/simple-games (`asteroids.html`) and possible title/variant folder match in linkingtechnologies/libre-arcade (`asteroids-infinity/public/index.html`) and filename match in bassdrum4/bored (`src/games/content/asteroids.html`). Exact game identity, required files, and offline operation not verified. |
+| 2048 | Gifted | https://play2048.co/ | Gifted calendar — hosted / external | Lead found | Gifted-only NOVA game (NOVA: GIFTED day 17); added from `website/js/nova-gifted.js`. Filename matches in stahllll/simple-games (`2048.html`) and Trickiy/Offline_html5 (`games/2048/index.html`); game identity, required files, and offline operation not verified. |
+| Asteroids | Gifted | https://html5.gamedistribution.com/rvvASMiM/52e833fa4f2545428cee62a2163025ef/index.html | Gifted calendar — hosted / external | Lead found | Gifted-only NOVA game (NOVA: GIFTED day 18); filename match in stahllll/simple-games (`asteroids.html`) and possible title/variant folder match in linkingtechnologies/libre-arcade (`asteroids-infinity/public/index.html`) and filename matches in bassdrum4/bored (`src/games/content/asteroids.html`) and Trickiy/Offline_html5 (`games/asteroids/index.html`). Exact game identity, required files, and offline operation not verified. |
 | Whack-a-Mole | Gifted | https://plays.org/game/whack-a-mole/ | Gifted calendar — hosted / external | Lead found | Gifted-only NOVA game (NOVA: GIFTED day 19); added from `website/js/nova-gifted.js`. Filename match in stahllll/simple-games: `whack-a-mole.html`; game identity, required files, and offline operation not verified. |
 
 ## Candidate source register
@@ -226,7 +226,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Kiomet | — | — | — | Not researched | Current NOVA URL: https://kiomet.com |
 | Vex 7 | — | — | — | Not researched | Current NOVA URL: https://vex7.gitlab.io/file/ |
 | Happy Wheels | Happy Wheels (filename match) | https://github.com/BenOg1/JZ3R0-Leening677/tree/main | `happywheels.html` | Lead found | Filename-only match; game identity/version, required files, dependencies, and offline operation not verified. |
-| Google Snake Modded | — | — | — | Not researched | Current NOVA URL: https://googlesnakemods.com/v/current/ |
+| Google Snake Modded | Google Snake (possible title/alias match) | https://github.com/Trickiy/Offline_html5/tree/master/games/googlesnake | `games/googlesnake/index.html` | Lead found | Possible Google Snake title/alias; whether it matches NOVA's modded version, includes required files, and works offline are unverified. |
 | Idle Startup Tycoon | — | — | — | Not researched | Current NOVA URL: https://www.mortgagecalculator.org/money-games/idle-startup-tycoon/ |
 | Guess the Price | — | — | — | Not researched | Current NOVA URL: https://guesstheprice.net/ |
 | Omega Nugget Clicker | — | — | — | Not researched | Current NOVA URL: https://script.google.com/macros/s/AKfycbzjgnGGeTNL2DTjJzVx3WGvsLjEyA47O6xYss-ijTLWWwrQv9siK9Gn_QqNDlDkrc27/exec |
@@ -246,7 +246,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Ragdoll Hit | — | — | — | Not researched | Gifted-only NOVA: GIFTED day 2. Current NOVA URL: https://game.azgame.io/ragdoll-hit-stickman/ |
 | Krillion | — | — | — | Not researched | Gifted-only NOVA: GIFTED day 3. Current NOVA URL: https://krillion.io/ |
 | 17-0 | — | — | — | Not researched | Gifted-only NOVA: GIFTED day 4. Current NOVA URL: https://perthirtysix.com/nfl/17-0 |
-| Drive Mad | — | — | — | Not researched | Gifted-only NOVA: GIFTED day 5. Current NOVA URL: https://play.fancade.com/5F084A0BCE06B710?max_w=999999&max_h=9999999&istart=1 |
+| Drive Mad | Drive Mad (folder/title match) | https://github.com/Trickiy/Offline_html5/tree/master/games/drivemad | `games/drivemad/index.html` | Lead found | Folder/title match for Gifted day 5; exact build identity, required files, and offline operation not verified. |
 | Mad Skills Motocross 2 | — | — | — | Not researched | Gifted-only NOVA: GIFTED day 6. Current NOVA URL: https://pizzaedition.com/embed/madskillsmotocross2 |
 | Plants vs. Zombies | Plants vs. Zombies (filename match) | https://github.com/BenOg1/JZ3R0-Leening677/tree/main | `plants-vs-zombies.html` | Lead found | Filename-only match; game identity/version, required files, dependencies, and offline operation not verified. |
 | PolyTrack | — | — | — | Not researched | Gifted-only NOVA: GIFTED day 8. Current NOVA URL: https://poly-track-online.github.io/polytrack/ |
@@ -269,7 +269,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Total games | 108 |
 | Already local | 30 |
 | Requiring replacement research | 78 |
-| Unique games with at least one source lead | 38 |
+| Unique games with at least one source lead | 40 |
 | Additional filename/title matches from `mtreasur0133-tech/gnmath-html-games` | 1 |
 | Filename/folder leads from `HTML5GameArchive/gfiles` | 8 |
 | Filename leads from `Hiberno/gameshub` | 10 |
@@ -278,7 +278,8 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Filename/title leads from `stahllll/simple-games` | 8 |
 | Additional possible alternate sources from `linkingtechnologies/libre-arcade` | 2 |
 | Additional possible source lead from `bassdrum4/bored` | 1 |
-| Games without a recorded source lead | 40 |
+| Filename/folder leads from `Trickiy/Offline_html5` | 2 |
+| Games without a recorded source lead | 38 |
 | Candidate matches verified by source-file inspection | 4 |
 | Offline replacements verified | **0** |
 
@@ -289,6 +290,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 
 | Date | Repository / source checked | Games reviewed | New unique leads | New verified replacements | Audit notes |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-15 | `Trickiy/Offline_html5` — complete recursive filename/folder audit | 78 | 2 | 0 | Compared all 78 outstanding NOVA games (59 main-library and 19 Gifted) against the complete recursive tree: 12,028 paths, 378 HTML files, and 144 game folders with `index.html`. New leads: Drive Mad (`games/drivemad/index.html`) and possible Google Snake Modded alias (`games/googlesnake/index.html`; modded-version identity unverified). Additional filename/folder sources for existing leads: 1v1.LOL, BTD 4, Cluster Rush, Crossy Road, DOOM, Friday Night Funkin, Geo Dash (possible alias), Run 3, Slither.io, 2048, Asteroids, Tetris, and Doodle Jump. Paths only; no source contents, assets, dependencies, licensing, or offline behavior inspected. |
 | 2026-12-15 | `bassdrum4/bored` — complete recursive filename audit | 78 | 1 | 0 | Compared all 78 outstanding NOVA games (59 main-library and 19 Gifted) against the complete recursive tree: 5,041 paths and 123 HTML files overall; 110 individual game-page HTML paths under `src/games/content/`. Matches: Asteroids (`src/games/content/asteroids.html`), Pong (`src/games/content/pong.html`), and Tetris (`src/games/content/tetris.html`) are alternate filename sources for existing Gifted leads; `src/games/content/8ball.html` is a possible alias lead for 8 Ball Pool (exact identity unverified). No game source contents, assets, dependencies, licensing, or offline behavior inspected. |
 | 2026-12-15 | `linkingtechnologies/libre-arcade` — complete recursive filename/folder audit | 78 | 0 | 0 | Compared all 78 NOVA games needing replacements (59 main-library and 19 Gifted) against the complete recursive tree: 16,328 paths and 66 top-level game folders. Two possible alternate filename/folder sources for existing Gifted leads: Asteroids (`asteroids-infinity/public/index.html`; possible variant, exact identity unverified) and Tic Tac Toe (`xo-world/public/index.html`; possible XO alias, exact identity unverified). No new unique game leads. Filename/folder-name audit only; no source contents, assets, dependencies, licensing, or offline behavior inspected. |
 | 2026-12-15 | `mtreasur0133-tech/gnmath-html-games` — `games/` filename-only recheck | 78 | 0 | 0 | Rechecked all 78 games needing replacements (regular NOVA plus Gifted) against the 45 entries directly under `games/` (44 HTML files and `ignore`). Exact matches already recorded: Angry Birds (`games/Angry Birds.html`), Cluster Rush (`games/Cluster Rush.html`), and Drift Boss (`games/Drift Boss.html`). Existing franchise/title alias leads also remain: FNAF 1 (`games/Five Nights at Freddy's.html`) and FNAF 3 (`games/Five Nights at Freddy's 3.html`). No new unique leads. Filename listing only; no source contents, dependencies, or offline behavior inspected. |
