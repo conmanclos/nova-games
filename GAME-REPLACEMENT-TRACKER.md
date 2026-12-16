@@ -66,14 +66,14 @@ Imported from [NOVA-8 website/data/games.json](https://github.com/conmanclos/nov
 | Brawl Guys | `https://main.nova-7.pages.dev/website/games/brawl-guys/` | Local NOVA build | Already local | Existing local game folder/build |
 | Balatro | `https://55gms.com/misc/balatro/index.html` | Hosted / external | Not researched | Needs offline replacement |
 | Escape Road 3 | `/website/games/escape-road-3.html` | Local NOVA build | Already local | Existing local game folder/build |
-| Geo Dash | `https://web-dashers.github.io/` | Hosted / external | Not researched | Needs offline replacement |
+| Geo Dash | `https://web-dashers.github.io/` | Hosted / external | Lead found | Possible title/alias match in JeffreyHamilton6399/arcadia: `games/geometrydash/`; exact game identity, required files, and offline operation not verified. |
 | Minecraft 1.12.2 Void | `https://avoids.surge.sh/game.html` | Hosted / external | Not researched | Needs offline replacement |
 | StickWAR | `https://files.silvergames.com/flash/ruffle/player.php?id=382` | Hosted / external | Not researched | Needs offline replacement |
 | Speed stars | `https://main.nova-7.pages.dev/website/games/speed-stars/` | Local NOVA build | Already local | Existing local game folder/build |
 | Funny Shooter 2 | `https://html5.gamedistribution.com/rvvASMiM/a1b7ac4025214a5cb0bd01a4f675513a/index.html?gd_sdk_referrer_url=https%3A%2F%2Fsay.games%2Fen%2Faction%2Ffunny-shooter-2%2F&gd_zone_config=eyJwYXJlbnRVUkwiOiJodHRwczovL3NheS5nYW1lcy9lbi9hY3Rpb24vZnVubnktc2hvb3Rlci0yLyIsInBhcmVudERvbWFpbiI6InNheS5nYW1lcyIsInRvcERvbWFpbiI6InNheS5nYW1lcyIsImhhc0ltcHJlc3Npb24iOnRydWUsImxvYWRlckVuYWJsZWQiOnRydWUsImhvc3QiOiJodG1sNS5nYW1lZGlzdHJpYnV0aW9uLmNvbSIsInZlcnNpb24iOiIxLjUuMTgifQ%253D%253D` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/funnyshooter2.html`; game identity, required files, and offline operation not verified. |
 | 8 Ball Pool | `https://prod-web-pool.miniclip.com/mc?localmc` | Hosted / external | Not researched | Needs offline replacement |
 | Coffee Shop | `https://culinaryschools.org/kids-games/coffee-shop/game.php` | Hosted / external | Not researched | Needs offline replacement |
-| Helix Jump | `https://html5.gamedistribution.com/630d7b91a96145949f86128ce8f1c4eb/` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/helixjump.html`; game identity, required files, and offline operation not verified. |
+| Helix Jump | `https://html5.gamedistribution.com/630d7b91a96145949f86128ce8f1c4eb/` | Hosted / external | Lead found | Filename match in Hiberno/gameshub (`offline/helixjump.html`) and folder match in JeffreyHamilton6399/arcadia (`games/helix/`); identity, required files, and offline operation not verified. |
 | Snow Rider 3D | `/website/games/snow-rider.htm` | Local NOVA build | Already local | Existing local game folder/build |
 | Territorial.io | `https://territorial.io` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/territorialio.html`; game identity, required files, and offline operation not verified. |
 | Stickman Hook | `https://main.nova-7.pages.dev/website/games/stickman-hook/` | Local NOVA build | Already local | Existing local game folder/build |
@@ -91,7 +91,7 @@ Imported from [NOVA-8 website/data/games.json](https://github.com/conmanclos/nov
 | DOOM | `https://arcader.com/roms/doom.html` | Hosted / external | Not researched | Lead found | Filename/folder match in HTML5GameArchive/gfiles: games/doom/; not verified. 
 | FNAF 2 | `https://main.nova-7.pages.dev/website/games/fnaf-2/` | Local NOVA build | Already local | Existing local game folder/build |
 | FNAF 3 | `https://sussygamedeveloper.github.io/fnaf3/` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/fnaf3.html`; game identity, required files, and offline operation not verified. |
-| Run 3 | `https://www.coolmathgames.com/0-run-3/play` | Hosted / external | Not researched | Lead found | Filename/folder match in HTML5GameArchive/gfiles: games/run3/; not verified. 
+| Run 3 | `https://www.coolmathgames.com/0-run-3/play` | Hosted / external | Not researched | Lead found | Filename/folder matches in HTML5GameArchive/gfiles (`games/run3/`) and JeffreyHamilton6399/arcadia (`games/run3/`); game identity, required files, and offline operation not verified. |
 | Subway Surfers: San Francisco | `https://main.nova-7.pages.dev/website/games/subway-surfers/` | Local NOVA build | Already local | Existing local game folder/build |
 | Survivor.io | `https://html5.gamedistribution.com/rvvASMiM/f1c451e586c04b4c8cba01b0c50d9090/index.html` | Hosted / external | Not researched | Needs offline replacement |
 | Slope | `https://main.nova-7.pages.dev/website/games/slope/` | Local NOVA build | Already local | Existing local game folder/build |
@@ -105,7 +105,7 @@ Imported from [NOVA-8 website/data/games.json](https://github.com/conmanclos/nov
 | Chess.com | `https://chess.com` | Hosted / external | Not researched | Needs offline replacement |
 | Cluster Rush | `https://clusterrush.io/game/cluster-rush/` | Hosted / external | Not researched | Lead found | Filename/folder match in HTML5GameArchive/gfiles: games/clusterrush/; not verified. 
 | Cookie Clicker | `https://main.nova-7.pages.dev/website/games/cookie-clicker/` | Local NOVA build | Already local | Existing local game folder/build |
-| Crossy Road | `https://azgames.io/game/crossy-road/` | Hosted / external | Not researched | Lead found | Filename/folder matches in HTML5GameArchive/gfiles (`games/crossyroad/`) and sausi-7/games (`games/arcade/crossy-road/`); identity, required files, and offline operation not verified. |
+| Crossy Road | `https://azgames.io/game/crossy-road/` | Hosted / external | Not researched | Lead found | Filename/folder matches in HTML5GameArchive/gfiles (`games/crossyroad/`), sausi-7/games (`games/arcade/crossy-road/`), and JeffreyHamilton6399/arcadia (`games/crossyroad/`); identity, required files, and offline operation not verified. |
 | Doge Miner | `https://dogeminer.se` | Hosted / external | Not researched | Needs offline replacement |
 | Drift Boss | `https://www.mortgagecalculator.org/money-games/drift-boss/` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/driftboss.htm`; game identity, required files, and offline operation not verified. |
 | Fallout 2 | `https://jonasz-o.itch.io/fallout2remake3d` | Hosted / external | Not researched | Needs offline replacement |
@@ -123,7 +123,7 @@ Imported from [NOVA-8 website/data/games.json](https://github.com/conmanclos/nov
 | Pixel Shooter | `https://ubgwtf.gitlab.io/pixel-shooter/` | Hosted / external | Not researched | Needs offline replacement |
 | Google Baseball | `https://doodlebaseball.io/game/doodle-baseball/?v1` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/googlebaseball.html`; game identity, required files, and offline operation not verified. |
 | Deal or No Deal | `https://f.kbhgames.com/RS/game.php?r=//f.kbhgames.com/2018/swf/dondeal2.swf` | Hosted / external | Not researched | Needs offline replacement |
-| Slither.io | `https://slither.io/` | Hosted / external | Not researched | Lead found | Filename/folder match in HTML5GameArchive/gfiles: games/slitherio/; not verified. 
+| Slither.io | `https://slither.io/` | Hosted / external | Not researched | Lead found | Filename/folder matches in HTML5GameArchive/gfiles (`games/slitherio/`) and JeffreyHamilton6399/arcadia (`games/slither/`); game identity, required files, and offline operation not verified. |
 | Smash Karts | `https://smashkarts.io/` | Hosted / external | Not researched | Needs offline replacement |
 | Snowball.io | `https://games.crazygames.com/en_US/snowball-io/index.html` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/snowballio.html`; game identity, required files, and offline operation not verified. |
 | Stumble Guys | `https://www.stumbleguys.com/play` | Hosted / external | Not researched | Needs offline replacement |
@@ -224,6 +224,9 @@ Add one row per NOVA game. Put multiple candidate repositories/sources in the sa
 | Snowball.io | Snowball.io (filename match) | https://github.com/Hiberno/gameshub/tree/master/offline | `offline/snowballio.html` | No | Not tested | Lead found | Filename-only match; game identity, required files, and offline operation not verified. |
 | Vex 7 | Vex 7 (filename match) | https://github.com/Hiberno/gameshub/tree/master/offline | `offline/vex7.htm` | No | Not tested | Lead found | Filename-only match; game identity, required files, and offline operation not verified. |
 | Happy Wheels | Happy Wheels (filename match) | https://github.com/Hiberno/gameshub/tree/master/offline | `offline/happywheels.html` | No | Not tested | Lead found | Filename-only match; game identity, required files, and offline operation not verified. |
+| Geo Dash | Geometry Dash (possible title/alias match) | https://github.com/JeffreyHamilton6399/arcadia/tree/main/games/geometrydash | `games/geometrydash/` | No | Not tested | Lead found | Folder name suggests Geometry Dash; whether this is the same game as NOVA's Geo Dash entry, and whether required files/offline operation are present, is unverified. |
+| Helix Jump | Helix (possible title match) | https://github.com/JeffreyHamilton6399/arcadia/tree/main/games/helix | `games/helix/` | No | Not tested | Lead found | Possible related title/folder match; exact game identity, required files, and offline operation not verified. |
+
 ## Duplicate check
 
 Before adding a candidate, compare:
@@ -240,10 +243,11 @@ If it is the same game as an existing entry, update that entry with the new sour
 |---|---:|
 | Total NOVA games inventoried | 89 |
 | Games needing replacement research | 59 |
-| Games with at least one recorded source lead | 24 |
+| Games with at least one recorded source lead | 25 |
 | Additional filename/folder leads from HTML5GameArchive/gfiles | 8 |
 | Additional filename leads from Hiberno/gameshub | 10 |
 | Additional filename leads from CoolDude2349/Offline-HTML-Games-Pack | 1 |
+| Additional filename/folder matches from JeffreyHamilton6399/arcadia | 1 |
 | Candidate matches verified | 4 |
 | Offline replacements verified | 0 |
 | Already local (excluded from new finds) | 30 |
@@ -268,4 +272,5 @@ If it is the same game as an existing entry, update that entry with the new sour
 | 2026-12-15 | `Hiberno/gameshub` — `offline/` | 59 | 10 | 0 | Compared the 300 filenames in `offline/` against the 59 NOVA games needing replacements. New filename-only leads: angry birds, Funny Shooter 2, Helix Jump, Territorial.io, FNAF 3, Drift Boss, Google Baseball, Snowball.io, Vex 7, and Happy Wheels. Also found alternate filename matches for three existing candidate-verified games and several existing leads. No source contents or offline behavior inspected. |
 | 2026-12-15 | `Gams-Offline/Gams` — `g/` filename-only recheck | 59 | 0 | 0 | Rechecked the 60 files and 1 subdirectory at `g/`, plus 18 entries inside `g/g/`. Matches already recorded: Learn to Fly 3 (`learntofly3.html`), Hole.IO (`holeio.html`), Learn To Fly Idle (`learntoflyidle.html`), and Burrito Bison (`burritobison/`). No new unique NOVA leads. No source contents or offline behavior inspected in this pass. |
 | 2026-12-15 | `christophersudario1122-web/600-game-compiled-offline-html-game-pack` — complete tracked tree | 59 | 0 | 0 | Recursive filename-only listing contained 45 tracked paths. No individual game HTML files or game directories were present; repository paths are primarily hub/launcher pages, scripts, docs, and metadata. No exact NOVA game filename/folder leads. No source contents, dependencies, or offline behavior inspected. |
+| 2026-12-15 | `JeffreyHamilton6399/arcadia` — `games/` recursive filename/folder audit | 59 | 1 | 0 | Recursive tree contained 70 paths, including 30 game folders with `index.html` entries. New possible lead: Geo Dash ↔ `games/geometrydash/` (possible title/alias match; exact identity unverified). Additional folder matches for existing leads: Crossy Road (`games/crossyroad/`), Run 3 (`games/run3/`), Slither.io (`games/slither/`), and Helix Jump (`games/helix/`; possible related title). Filename/folder listing only; no source contents, dependencies, or offline behavior inspected. |
 | 2026-12-15 | `sausi-7/games` — `games/` recursive filename/folder audit | 59 | 0 | 0 | Recursive tree contained 4,136 paths and 146 HTML files. One clear additional folder-name match for an already-recorded lead: Crossy Road at `games/arcade/crossy-road/` (existing lead from HTML5GameArchive/gfiles). Generic folders such as `chess`, `snake`, and `shooter` were not counted as exact game matches. No new unique NOVA leads; no source contents or offline behavior inspected. |
