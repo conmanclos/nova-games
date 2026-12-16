@@ -281,7 +281,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Total games | 108 |
 | Already local | 30 |
 | Requiring replacement research | 78 |
-| Unique games with at least one source lead | 45 |
+| Unique games with at least one source lead | 70 |
 | Additional filename/title matches from `mtreasur0133-tech/gnmath-html-games` | 1 |
 | Filename/folder leads from `HTML5GameArchive/gfiles` | 8 |
 | Filename leads from `Hiberno/gameshub` | 10 |
