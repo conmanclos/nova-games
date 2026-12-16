@@ -296,7 +296,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Additional filename/folder sources from `saiuttejr/GameBox` | 0 new unique leads |
 | Additional filename sources from `sslightly/Html5-games` | 0 new unique leads |
 | Additional possible source lead from `0J3lack0/Html5-games` | 1 |
-| Games without a recorded source lead | 33 |
+| Games without a recorded source lead | 8 |
 | Candidate matches verified by source-file inspection | 4 |
 | Offline replacements verified | **0** |
 
