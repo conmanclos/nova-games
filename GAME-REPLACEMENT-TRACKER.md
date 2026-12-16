@@ -16,7 +16,7 @@ _Last updated: 16 December 2026_
 | Candidate builds verified by file inspection | **4** |
 | Replacements tested and confirmed offline | **0** |
 
-**Current result:** 71 games have at least one possible source lead. Four candidates have passed file-level inspection. No replacement has yet been confirmed working offline.
+**Current result:** 71 games have at least one possible source lead. Four builds have passed file-level inspection, but all four are currently blocked pending redistribution permission. No replacement has yet been confirmed working offline.
 
 ## Status guide
 
