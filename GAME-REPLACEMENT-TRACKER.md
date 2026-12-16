@@ -144,7 +144,7 @@ Add one row per NOVA game. Put multiple candidate repositories/sources in the sa
 |---|---|---|---|---|---|---|---|
 | NOVA game to replace | Candidate game / match | Source repository or URL | Exact file / folder path | Already local in NOVA? | Offline test | Status | Notes / alternate sources |
 |---|---|---|---|---|---|---|---|
-| Burrito Bison | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://burritobisononline.gitlab.io/file/ |
+| Burrito Bison | Burrito Bison | https://github.com/Gams-Offline/Gams/tree/main | `g/g/burritobison/burritobison.html` plus bundled Unity data/scripts in `g/g/burritobison/` | No | Not tested | Candidate verified | Complete game-specific HTML and large bundled data/loader files are present; offline behavior not independently tested. |
 | Escape Road 2 | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://azgames.io/escape-road-2.embed |
 | Equinox | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://equinox.space/ |
 | Dune Dash | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://playgroundfree.github.io/dune/ |
@@ -163,7 +163,7 @@ Add one row per NOVA game. Put multiple candidate repositories/sources in the sa
 | Helix Jump | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://html5.gamedistribution.com/630d7b91a96145949f86128ce8f1c4eb/ |
 | Territorial.io | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://territorial.io |
 | Minecraft Classic | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://classic.minecraft.net |
-| Learn to Fly 3 | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://www.gameflare.com/embed/learn-to-fly-3/ |
+| Learn to Fly 3 | Learn to Fly 3 | https://github.com/Gams-Offline/Gams/tree/main | `g/learntofly3.html`; `g/g/Ruffle/swfs/learntofly3/data1.js`; `g/g/Ruffle/swfs/learntofly3/data2.js`; Ruffle player at `g/g/Ruffle/player.html` | No | Not tested | Candidate verified | Wrapper loads both bundled game-data scripts and launches the local Ruffle player. |
 | YoHoHo.io | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://yohoho.io/ |
 | Funny Shooter 3D | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://ubgwtf.gitlab.io/funny-shooter/ |
 | Merge Fruit | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://html5.gamedistribution.com/2dee9d404697435aa76111eb4015e1d5/ |
@@ -184,8 +184,8 @@ Add one row per NOVA game. Put multiple candidate repositories/sources in the sa
 | FNF - Lofi Mod | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://fnf.kdata1.com/lofi-funkin/2/ |
 | FNF VS. Snorlax | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://fnf.kdata1.com/snorlax/1/ |
 | JustFall.LOL | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://just-fall-online.github.io/file/ |
-| Hole.IO | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://hole-io.com/ |
-| Learn To Fly Idle | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://www.gameslol.net/data/waflash/index.php?g=635 |
+| Hole.IO | Hole.io | https://github.com/Gams-Offline/Gams/tree/main | `g/holeio.html` | No | Not tested | Candidate verified | A large standalone game HTML file (~24.7 MB) is present; offline behavior not independently tested. |
+| Learn To Fly Idle | Learn to Fly Idle | https://github.com/Gams-Offline/Gams/tree/main | `g/learntoflyidle.html`; `g/g/Ruffle/swfs/learntoflyidle.js`; Ruffle player at `g/g/Ruffle/player.html` | No | Not tested | Candidate verified | Wrapper loads the bundled game-data script and launches the local Ruffle player. |
 | Crazy Cattle | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://crazy-cattle.co/game/crazy-cattle/ |
 | Online Soccer M. | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://www.onlinesoccermanager.com/ |
 | Pixel Shooter | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://ubgwtf.gitlab.io/pixel-shooter/ |
@@ -219,9 +219,9 @@ If it is the same game as an existing entry, update that entry with the new sour
 | Metric | Count |
 |---|---:|
 | Total NOVA games inventoried | 89 |
-| Games researched | 0 |
-| Leads found | 0 |
-| Candidate matches verified | 0 |
+| Games researched | 59 |
+| Leads found | 4 |
+| Candidate matches verified | 4 |
 | Offline replacements verified | 0 |
 | Already local (excluded from new finds) | 30 |
 | No match found | 0 |
@@ -236,3 +236,4 @@ If it is the same game as an existing entry, update that entry with the new sour
 |---|---|---:|---:|---:|---|
 | 2026-12-15 | Project initialized | 0 | 0 | 0 | Clean restart. No previous findings imported. |
 | 2026-12-15 | `conmanclos/nova-8` — `website/data/games.json` | 89 | 0 | 0 | Imported current NOVA collection; 30 marked local and 59 without local flag. Platform launchers and Vote placeholder excluded. |
+| 2026-12-15 | `Gams-Offline/Gams` — `g/` | 59 | 4 | 0 | Found candidate files for Burrito Bison, Learn to Fly 3, Learn to Fly Idle, and Hole.io. BTD1/2/5 are not BTD4; 1on1 Soccer is not Online Soccer Manager. Offline execution not tested. |
