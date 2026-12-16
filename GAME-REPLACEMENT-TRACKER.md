@@ -5,10 +5,10 @@ This file is the source of truth for the project that finds offline/local versio
 ## Starting state
 
 - Games found: **0**
-- Games confirmed as already local in NOVA: **0 recorded in this tracker**
+- Games confirmed as already local in NOVA: **30**
 - Replacement candidates: **0**
 - Games verified and ready to replace: **0**
-- NOVA collection inventory: **not yet imported**
+- NOVA collection inventory: **89 games imported from `conmanclos/nova-8` (`website/data/games.json`, `main`)**
 - Research status: **just started**
 
 These are project-tracking counts, not claims about the actual size or current contents of the NOVA library. The NOVA collection inventory must be added before we can calculate coverage or how many games remain.
@@ -42,11 +42,99 @@ For every game in the NOVA collection, find a legally usable offline/local game 
 
 ## Collection inventory
 
-Import the actual NOVA game list here before calculating the total collection size.
+Imported from [NOVA-8 website/data/games.json](https://github.com/conmanclos/nova-8/blob/main/website/data/games.json) on 2026-12-15. This list excludes the Vote placeholder and non-game platform/directory launchers (Amazon Luna, Newgrounds, Steam, GeForce NOW, Two Player Games, Windows 96). The source marks 30 entries as `local: true`; 59 actual game entries do not have that flag and are the games needing offline/local replacement research. A local flag means NOVA has a local game URL/build in its own repository; it does not independently prove every dependency works offline.
 
 | NOVA game name / ID | Current NOVA source or path | Current implementation | Status | Notes |
 |---|---|---|---|---|
-| _Inventory not imported yet_ | — | — | Not researched | — |
+| Nova Eaglercraft | `https://main.nova-7.pages.dev/website/games/nova-eaglercraft/` | Local NOVA build | Already local | Existing local game folder/build |
+| Burrito Bison | `https://burritobisononline.gitlab.io/file/` | Hosted / external | Not researched | Needs offline replacement |
+| Escape Road 2 | `https://azgames.io/escape-road-2.embed` | Hosted / external | Not researched | Needs offline replacement |
+| Equinox | `https://equinox.space/` | Hosted / external | Not researched | Needs offline replacement |
+| Basket Bros | `https://main.nova-7.pages.dev/website/games/basket-bros/` | Local NOVA build | Already local | Existing local game folder/build |
+| Dune Dash | `https://playgroundfree.github.io/dune/` | Hosted / external | Not researched | Needs offline replacement |
+| Super Liquid Soccer | `https://main.nova-7.pages.dev/website/games/super-liquid-soccer/` | Local NOVA build | Already local | Existing local game folder/build |
+| Google Solitaire | `https://www.google.com/logos/fnbx/solitaire/standalone.4.html?hl=vi&origin=www.google.com` | Hosted / external | Not researched | Needs offline replacement |
+| Wrestle Bros | `https://main.nova-7.pages.dev/website/games/wrestle-bros/` | Local NOVA build | Already local | Existing local game folder/build |
+| FNAF 1 | `https://run3.io/popgame/fnaf/fnaf1/` | Hosted / external | Not researched | Needs offline replacement |
+| Baseball Bros | `https://main.nova-7.pages.dev/website/games/baseball-bros/` | Local NOVA build | Already local | Existing local game folder/build |
+| angry birds | `https://angrybirdsonline.gitlab.io/file/` | Hosted / external | Not researched | Needs offline replacement |
+| Hollow Knight | `https://unblockedgames88.gitlab.io/h2/hollow-knight/` | Hosted / external | Not researched | Needs offline replacement |
+| COD Zombies | `https://db.duck.theducklair.com/html/cod_zombies_portable/` | Hosted / external | Not researched | Needs offline replacement |
+| Brawl Stars | `https://main.nova-7.pages.dev/website/games/brawl-stars/` | Local NOVA build | Already local | Existing local game folder/build |
+| Brawl Guys | `https://main.nova-7.pages.dev/website/games/brawl-guys/` | Local NOVA build | Already local | Existing local game folder/build |
+| Balatro | `https://55gms.com/misc/balatro/index.html` | Hosted / external | Not researched | Needs offline replacement |
+| Escape Road 3 | `/website/games/escape-road-3.html` | Local NOVA build | Already local | Existing local game folder/build |
+| Geo Dash | `https://web-dashers.github.io/` | Hosted / external | Not researched | Needs offline replacement |
+| Minecraft 1.12.2 Void | `https://avoids.surge.sh/game.html` | Hosted / external | Not researched | Needs offline replacement |
+| StickWAR | `https://files.silvergames.com/flash/ruffle/player.php?id=382` | Hosted / external | Not researched | Needs offline replacement |
+| Speed stars | `https://main.nova-7.pages.dev/website/games/speed-stars/` | Local NOVA build | Already local | Existing local game folder/build |
+| Funny Shooter 2 | `https://html5.gamedistribution.com/rvvASMiM/a1b7ac4025214a5cb0bd01a4f675513a/index.html?gd_sdk_referrer_url=https%3A%2F%2Fsay.games%2Fen%2Faction%2Ffunny-shooter-2%2F&gd_zone_config=eyJwYXJlbnRVUkwiOiJodHRwczovL3NheS5nYW1lcy9lbi9hY3Rpb24vZnVubnktc2hvb3Rlci0yLyIsInBhcmVudERvbWFpbiI6InNheS5nYW1lcyIsInRvcERvbWFpbiI6InNheS5nYW1lcyIsImhhc0ltcHJlc3Npb24iOnRydWUsImxvYWRlckVuYWJsZWQiOnRydWUsImhvc3QiOiJodG1sNS5nYW1lZGlzdHJpYnV0aW9uLmNvbSIsInZlcnNpb24iOiIxLjUuMTgifQ%253D%253D` | Hosted / external | Not researched | Needs offline replacement |
+| 8 Ball Pool | `https://prod-web-pool.miniclip.com/mc?localmc` | Hosted / external | Not researched | Needs offline replacement |
+| Coffee Shop | `https://culinaryschools.org/kids-games/coffee-shop/game.php` | Hosted / external | Not researched | Needs offline replacement |
+| Helix Jump | `https://html5.gamedistribution.com/630d7b91a96145949f86128ce8f1c4eb/` | Hosted / external | Not researched | Needs offline replacement |
+| Snow Rider 3D | `/website/games/snow-rider.htm` | Local NOVA build | Already local | Existing local game folder/build |
+| Territorial.io | `https://territorial.io` | Hosted / external | Not researched | Needs offline replacement |
+| Stickman Hook | `https://main.nova-7.pages.dev/website/games/stickman-hook/` | Local NOVA build | Already local | Existing local game folder/build |
+| Tunnel Rush | `https://main.nova-7.pages.dev/website/games/tunnel-rush/` | Local NOVA build | Already local | Existing local game folder/build |
+| Tunnel Rush 2 | `https://main.nova-7.pages.dev/website/games/tunnel-rush-2/` | Local NOVA build | Already local | Existing local game folder/build |
+| Minecraft Classic | `https://classic.minecraft.net` | Hosted / external | Not researched | Needs offline replacement |
+| Learn to Fly | `https://main.nova-7.pages.dev/website/games/learn-to-fly/` | Local NOVA build | Already local | Existing local game folder/build |
+| Learn to Fly 3 | `https://www.gameflare.com/embed/learn-to-fly-3/` | Hosted / external | Not researched | Needs offline replacement |
+| YoHoHo.io | `https://yohoho.io/` | Hosted / external | Not researched | Needs offline replacement |
+| Time Shooter 2 | `https://main.nova-7.pages.dev/website/games/time-shooter-2/` | Local NOVA build | Already local | Existing local game folder/build |
+| Time Shooter 3: SWAT | `https://main.nova-7.pages.dev/website/games/time-shooter-3/` | Local NOVA build | Already local | Existing local game folder/build |
+| Funny Shooter 3D | `https://ubgwtf.gitlab.io/funny-shooter/` | Hosted / external | Not researched | Needs offline replacement |
+| Merge Fruit | `https://html5.gamedistribution.com/2dee9d404697435aa76111eb4015e1d5/` | Hosted / external | Not researched | Needs offline replacement |
+| Jetpack Joyride | `https://main.nova-7.pages.dev/website/games/jetpack-joyride/` | Local NOVA build | Already local | Existing local game folder/build |
+| DOOM | `https://arcader.com/roms/doom.html` | Hosted / external | Not researched | Needs offline replacement |
+| FNAF 2 | `https://main.nova-7.pages.dev/website/games/fnaf-2/` | Local NOVA build | Already local | Existing local game folder/build |
+| FNAF 3 | `https://sussygamedeveloper.github.io/fnaf3/` | Hosted / external | Not researched | Needs offline replacement |
+| Run 3 | `https://www.coolmathgames.com/0-run-3/play` | Hosted / external | Not researched | Needs offline replacement |
+| Subway Surfers: San Francisco | `https://main.nova-7.pages.dev/website/games/subway-surfers/` | Local NOVA build | Already local | Existing local game folder/build |
+| Survivor.io | `https://html5.gamedistribution.com/rvvASMiM/f1c451e586c04b4c8cba01b0c50d9090/index.html` | Hosted / external | Not researched | Needs offline replacement |
+| Slope | `https://main.nova-7.pages.dev/website/games/slope/` | Local NOVA build | Already local | Existing local game folder/build |
+| Fortnite (Geforce NOW) | `https://play.geforcenow.com/mall/#/deeplink?game-id=46bfab06-d864-465d-9e56-2d9e45cdee0a` | Hosted / external | Not researched | Needs offline replacement |
+| 1v1.LOL | `https://1v1-lolunblocked.gitlab.io/file/` | Hosted / external | Not researched | Needs offline replacement |
+| Rocket Soccer | `https://main.nova-7.pages.dev/website/games/rocket-league/` | Local NOVA build | Already local | Existing local game folder/build |
+| Among Us | `https://main.nova-7.pages.dev/website/games/among-us/` | Local NOVA build | Already local | Existing local game folder/build |
+| Basket Random | `https://main.nova-7.pages.dev/website/games/basket-random/` | Local NOVA build | Already local | Existing local game folder/build |
+| Bitlife | `https://main.nova-7.pages.dev/website/games/bitlife/` | Local NOVA build | Already local | Existing local game folder/build |
+| BTD 4 | `https://en.gameslol.net/data/bloons-td-4/index.html` | Hosted / external | Not researched | Needs offline replacement |
+| Chess.com | `https://chess.com` | Hosted / external | Not researched | Needs offline replacement |
+| Cluster Rush | `https://clusterrush.io/game/cluster-rush/` | Hosted / external | Not researched | Needs offline replacement |
+| Cookie Clicker | `https://main.nova-7.pages.dev/website/games/cookie-clicker/` | Local NOVA build | Already local | Existing local game folder/build |
+| Crossy Road | `https://azgames.io/game/crossy-road/` | Hosted / external | Not researched | Needs offline replacement |
+| Doge Miner | `https://dogeminer.se` | Hosted / external | Not researched | Needs offline replacement |
+| Drift Boss | `https://www.mortgagecalculator.org/money-games/drift-boss/` | Hosted / external | Not researched | Needs offline replacement |
+| Fallout 2 | `https://jonasz-o.itch.io/fallout2remake3d` | Hosted / external | Not researched | Needs offline replacement |
+| Friday Night Funkin | `https://uploads.ungrounded.net/alternate/1528000/1528775_alternate_113347_r141.zip/` | Hosted / external | Not researched | Needs offline replacement |
+| FNF - Lofi Mod | `https://fnf.kdata1.com/lofi-funkin/2/` | Hosted / external | Not researched | Needs offline replacement |
+| FNF VS. Snorlax | `https://fnf.kdata1.com/snorlax/1/` | Hosted / external | Not researched | Needs offline replacement |
+| JustFall.LOL | `https://just-fall-online.github.io/file/` | Hosted / external | Not researched | Needs offline replacement |
+| Hole.IO | `https://hole-io.com/` | Hosted / external | Not researched | Needs offline replacement |
+| Learn To Fly Idle | `https://www.gameslol.net/data/waflash/index.php?g=635` | Hosted / external | Not researched | Needs offline replacement |
+| Monkey Mart | `https://main.nova-7.pages.dev/website/games/monkey-mart/` | Local NOVA build | Already local | Existing local game folder/build |
+| Crazy Cattle | `https://crazy-cattle.co/game/crazy-cattle/` | Hosted / external | Not researched | Needs offline replacement |
+| Moto X3M | `https://main.nova-7.pages.dev/website/games/moto-x3m/` | Local NOVA build | Already local | Existing local game folder/build |
+| Online Soccer M. | `https://www.onlinesoccermanager.com/` | Hosted / external | Not researched | Needs offline replacement |
+| Paper.io 2 | `https://main.nova-7.pages.dev/website/games/paper-2-io/` | Local NOVA build | Already local | Existing local game folder/build |
+| Pixel Shooter | `https://ubgwtf.gitlab.io/pixel-shooter/` | Hosted / external | Not researched | Needs offline replacement |
+| Google Baseball | `https://doodlebaseball.io/game/doodle-baseball/?v1` | Hosted / external | Not researched | Needs offline replacement |
+| Deal or No Deal | `https://f.kbhgames.com/RS/game.php?r=//f.kbhgames.com/2018/swf/dondeal2.swf` | Hosted / external | Not researched | Needs offline replacement |
+| Slither.io | `https://slither.io/` | Hosted / external | Not researched | Needs offline replacement |
+| Smash Karts | `https://smashkarts.io/` | Hosted / external | Not researched | Needs offline replacement |
+| Snowball.io | `https://games.crazygames.com/en_US/snowball-io/index.html` | Hosted / external | Not researched | Needs offline replacement |
+| Stumble Guys | `https://www.stumbleguys.com/play` | Hosted / external | Not researched | Needs offline replacement |
+| Supply Chain Idle | `https://chat.kongregate.com/gamez/0027/1653/live/index.html` | Hosted / external | Not researched | Needs offline replacement |
+| Retro Bowl | `https://main.nova-7.pages.dev/website/games/retro-bowl/` | Local NOVA build | Already local | Existing local game folder/build |
+| Kiomet | `https://kiomet.com` | Hosted / external | Not researched | Needs offline replacement |
+| Vex 7 | `https://vex7.gitlab.io/file/` | Hosted / external | Not researched | Needs offline replacement |
+| Happy Wheels | `https://html5.gamedistribution.com/55084fdaacba49cbaeeead2464733b72/` | Hosted / external | Not researched | Needs offline replacement |
+| Google Snake Modded | `https://googlesnakemods.com/v/current/` | Hosted / external | Not researched | Needs offline replacement |
+| Idle Startup Tycoon | `https://www.mortgagecalculator.org/money-games/idle-startup-tycoon/` | Hosted / external | Not researched | Needs offline replacement |
+| Guess the Price | `https://guesstheprice.net/` | Hosted / external | Not researched | Needs offline replacement |
+| Omega Nugget Clicker | `https://script.google.com/macros/s/AKfycbzjgnGGeTNL2DTjJzVx3WGvsLjEyA47O6xYss-ijTLWWwrQv9siK9Gn_QqNDlDkrc27/exec` | Hosted / external | Not researched | Needs offline replacement |
+| Space Waves | `https://main.nova-7.pages.dev/website/games/space-waves/` | Local NOVA build | Already local | Existing local game folder/build |
 
 ## Replacement research log
 
@@ -54,7 +142,67 @@ Add one row per NOVA game. Put multiple candidate repositories/sources in the sa
 
 | NOVA game to replace | Candidate game / match | Source repository or URL | Exact file / folder path | Already local in NOVA? | Offline test | Status | Notes / alternate sources |
 |---|---|---|---|---|---|---|---|
-| _No entries yet_ | — | — | — | Unknown | Not tested | Not researched | — |
+| NOVA game to replace | Candidate game / match | Source repository or URL | Exact file / folder path | Already local in NOVA? | Offline test | Status | Notes / alternate sources |
+|---|---|---|---|---|---|---|---|
+| Burrito Bison | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://burritobisononline.gitlab.io/file/ |
+| Escape Road 2 | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://azgames.io/escape-road-2.embed |
+| Equinox | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://equinox.space/ |
+| Dune Dash | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://playgroundfree.github.io/dune/ |
+| Google Solitaire | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://www.google.com/logos/fnbx/solitaire/standalone.4.html?hl=vi&origin=www.google.com |
+| FNAF 1 | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://run3.io/popgame/fnaf/fnaf1/ |
+| angry birds | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://angrybirdsonline.gitlab.io/file/ |
+| Hollow Knight | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://unblockedgames88.gitlab.io/h2/hollow-knight/ |
+| COD Zombies | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://db.duck.theducklair.com/html/cod_zombies_portable/ |
+| Balatro | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://55gms.com/misc/balatro/index.html |
+| Geo Dash | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://web-dashers.github.io/ |
+| Minecraft 1.12.2 Void | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://avoids.surge.sh/game.html |
+| StickWAR | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://files.silvergames.com/flash/ruffle/player.php?id=382 |
+| Funny Shooter 2 | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://html5.gamedistribution.com/rvvASMiM/a1b7ac4025214a5cb0bd01a4f675513a/index.html?gd_sdk_referrer_url=https%3A%2F%2Fsay.games%2Fen%2Faction%2Ffunny-shooter-2%2F&gd_zone_config=eyJwYXJlbnRVUkwiOiJodHRwczovL3NheS5nYW1lcy9lbi9hY3Rpb24vZnVubnktc2hvb3Rlci0yLyIsInBhcmVudERvbWFpbiI6InNheS5nYW1lcyIsInRvcERvbWFpbiI6InNheS5nYW1lcyIsImhhc0ltcHJlc3Npb24iOnRydWUsImxvYWRlckVuYWJsZWQiOnRydWUsImhvc3QiOiJodG1sNS5nYW1lZGlzdHJpYnV0aW9uLmNvbSIsInZlcnNpb24iOiIxLjUuMTgifQ%253D%253D |
+| 8 Ball Pool | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://prod-web-pool.miniclip.com/mc?localmc |
+| Coffee Shop | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://culinaryschools.org/kids-games/coffee-shop/game.php |
+| Helix Jump | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://html5.gamedistribution.com/630d7b91a96145949f86128ce8f1c4eb/ |
+| Territorial.io | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://territorial.io |
+| Minecraft Classic | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://classic.minecraft.net |
+| Learn to Fly 3 | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://www.gameflare.com/embed/learn-to-fly-3/ |
+| YoHoHo.io | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://yohoho.io/ |
+| Funny Shooter 3D | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://ubgwtf.gitlab.io/funny-shooter/ |
+| Merge Fruit | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://html5.gamedistribution.com/2dee9d404697435aa76111eb4015e1d5/ |
+| DOOM | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://arcader.com/roms/doom.html |
+| FNAF 3 | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://sussygamedeveloper.github.io/fnaf3/ |
+| Run 3 | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://www.coolmathgames.com/0-run-3/play |
+| Survivor.io | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://html5.gamedistribution.com/rvvASMiM/f1c451e586c04b4c8cba01b0c50d9090/index.html |
+| Fortnite (Geforce NOW) | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://play.geforcenow.com/mall/#/deeplink?game-id=46bfab06-d864-465d-9e56-2d9e45cdee0a |
+| 1v1.LOL | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://1v1-lolunblocked.gitlab.io/file/ |
+| BTD 4 | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://en.gameslol.net/data/bloons-td-4/index.html |
+| Chess.com | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://chess.com |
+| Cluster Rush | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://clusterrush.io/game/cluster-rush/ |
+| Crossy Road | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://azgames.io/game/crossy-road/ |
+| Doge Miner | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://dogeminer.se |
+| Drift Boss | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://www.mortgagecalculator.org/money-games/drift-boss/ |
+| Fallout 2 | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://jonasz-o.itch.io/fallout2remake3d |
+| Friday Night Funkin | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://uploads.ungrounded.net/alternate/1528000/1528775_alternate_113347_r141.zip/ |
+| FNF - Lofi Mod | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://fnf.kdata1.com/lofi-funkin/2/ |
+| FNF VS. Snorlax | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://fnf.kdata1.com/snorlax/1/ |
+| JustFall.LOL | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://just-fall-online.github.io/file/ |
+| Hole.IO | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://hole-io.com/ |
+| Learn To Fly Idle | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://www.gameslol.net/data/waflash/index.php?g=635 |
+| Crazy Cattle | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://crazy-cattle.co/game/crazy-cattle/ |
+| Online Soccer M. | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://www.onlinesoccermanager.com/ |
+| Pixel Shooter | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://ubgwtf.gitlab.io/pixel-shooter/ |
+| Google Baseball | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://doodlebaseball.io/game/doodle-baseball/?v1 |
+| Deal or No Deal | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://f.kbhgames.com/RS/game.php?r=//f.kbhgames.com/2018/swf/dondeal2.swf |
+| Slither.io | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://slither.io/ |
+| Smash Karts | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://smashkarts.io/ |
+| Snowball.io | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://games.crazygames.com/en_US/snowball-io/index.html |
+| Stumble Guys | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://www.stumbleguys.com/play |
+| Supply Chain Idle | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://chat.kongregate.com/gamez/0027/1653/live/index.html |
+| Kiomet | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://kiomet.com |
+| Vex 7 | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://vex7.gitlab.io/file/ |
+| Happy Wheels | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://html5.gamedistribution.com/55084fdaacba49cbaeeead2464733b72/ |
+| Google Snake Modded | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://googlesnakemods.com/v/current/ |
+| Idle Startup Tycoon | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://www.mortgagecalculator.org/money-games/idle-startup-tycoon/ |
+| Guess the Price | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://guesstheprice.net/ |
+| Omega Nugget Clicker | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://script.google.com/macros/s/AKfycbzjgnGGeTNL2DTjJzVx3WGvsLjEyA47O6xYss-ijTLWWwrQv9siK9Gn_QqNDlDkrc27/exec |
 
 ## Duplicate check
 
@@ -70,12 +218,12 @@ If it is the same game as an existing entry, update that entry with the new sour
 
 | Metric | Count |
 |---|---:|
-| Total NOVA games inventoried | 0 |
+| Total NOVA games inventoried | 89 |
 | Games researched | 0 |
 | Leads found | 0 |
 | Candidate matches verified | 0 |
 | Offline replacements verified | 0 |
-| Already local (excluded from new finds) | 0 |
+| Already local (excluded from new finds) | 30 |
 | No match found | 0 |
 | Blocked | 0 |
 | **New replacement games found** | **0** |
@@ -87,3 +235,4 @@ If it is the same game as an existing entry, update that entry with the new sour
 | Date | Repositories / sources checked | NOVA games reviewed | New unique leads | New verified replacements | Notes |
 |---|---|---:|---:|---:|---|
 | 2026-12-15 | Project initialized | 0 | 0 | 0 | Clean restart. No previous findings imported. |
+| 2026-12-15 | `conmanclos/nova-8` — `website/data/games.json` | 89 | 0 | 0 | Imported current NOVA collection; 30 marked local and 59 without local flag. Platform launchers and Vote placeholder excluded. |
