@@ -2,16 +2,17 @@
 
 This file is the source of truth for the project that finds offline/local versions of games already present in the NOVA collection.
 
-## Starting state
+## Current research state
 
-- Games found: **0**
-- Games confirmed as already local in NOVA: **30**
-- Replacement candidates: **0**
-- Games verified and ready to replace: **0**
-- NOVA collection inventory: **89 games imported from `conmanclos/nova-8` (`website/data/games.json`, `main`)**
-- Research status: **just started**
+- NOVA games inventoried: **89**
+- Already local in NOVA: **30**
+- Games needing a replacement: **59**
+- Additional filename/folder leads from `HTML5GameArchive/gfiles`: **8**
+- Candidate matches verified from earlier source inspection: **4**
+- Offline replacements verified: **0**
 
-These are project-tracking counts, not claims about the actual size or current contents of the NOVA library. The NOVA collection inventory must be added before we can calculate coverage or how many games remain.
+The 8 `gfiles` matches are filename/folder leads only. They have not been inspected or tested, so they do not count as verified candidates or offline replacements. The 4 earlier candidate-verified entries are also not offline-verified.
+
 
 ## Goal
 
@@ -86,28 +87,28 @@ Imported from [NOVA-8 website/data/games.json](https://github.com/conmanclos/nov
 | Funny Shooter 3D | `https://ubgwtf.gitlab.io/funny-shooter/` | Hosted / external | Not researched | Needs offline replacement |
 | Merge Fruit | `https://html5.gamedistribution.com/2dee9d404697435aa76111eb4015e1d5/` | Hosted / external | Not researched | Needs offline replacement |
 | Jetpack Joyride | `https://main.nova-7.pages.dev/website/games/jetpack-joyride/` | Local NOVA build | Already local | Existing local game folder/build |
-| DOOM | `https://arcader.com/roms/doom.html` | Hosted / external | Not researched | Needs offline replacement |
+| DOOM | `https://arcader.com/roms/doom.html` | Hosted / external | Not researched | Lead found | Filename/folder match in HTML5GameArchive/gfiles: games/doom/; not verified. 
 | FNAF 2 | `https://main.nova-7.pages.dev/website/games/fnaf-2/` | Local NOVA build | Already local | Existing local game folder/build |
 | FNAF 3 | `https://sussygamedeveloper.github.io/fnaf3/` | Hosted / external | Not researched | Needs offline replacement |
-| Run 3 | `https://www.coolmathgames.com/0-run-3/play` | Hosted / external | Not researched | Needs offline replacement |
+| Run 3 | `https://www.coolmathgames.com/0-run-3/play` | Hosted / external | Not researched | Lead found | Filename/folder match in HTML5GameArchive/gfiles: games/run3/; not verified. 
 | Subway Surfers: San Francisco | `https://main.nova-7.pages.dev/website/games/subway-surfers/` | Local NOVA build | Already local | Existing local game folder/build |
 | Survivor.io | `https://html5.gamedistribution.com/rvvASMiM/f1c451e586c04b4c8cba01b0c50d9090/index.html` | Hosted / external | Not researched | Needs offline replacement |
 | Slope | `https://main.nova-7.pages.dev/website/games/slope/` | Local NOVA build | Already local | Existing local game folder/build |
 | Fortnite (Geforce NOW) | `https://play.geforcenow.com/mall/#/deeplink?game-id=46bfab06-d864-465d-9e56-2d9e45cdee0a` | Hosted / external | Not researched | Needs offline replacement |
-| 1v1.LOL | `https://1v1-lolunblocked.gitlab.io/file/` | Hosted / external | Not researched | Needs offline replacement |
+| 1v1.LOL | `https://1v1-lolunblocked.gitlab.io/file/` | Hosted / external | Not researched | Lead found | Filename/folder match in HTML5GameArchive/gfiles: games/1v1lol/; not verified. 
 | Rocket Soccer | `https://main.nova-7.pages.dev/website/games/rocket-league/` | Local NOVA build | Already local | Existing local game folder/build |
 | Among Us | `https://main.nova-7.pages.dev/website/games/among-us/` | Local NOVA build | Already local | Existing local game folder/build |
 | Basket Random | `https://main.nova-7.pages.dev/website/games/basket-random/` | Local NOVA build | Already local | Existing local game folder/build |
 | Bitlife | `https://main.nova-7.pages.dev/website/games/bitlife/` | Local NOVA build | Already local | Existing local game folder/build |
-| BTD 4 | `https://en.gameslol.net/data/bloons-td-4/index.html` | Hosted / external | Not researched | Needs offline replacement |
+| BTD 4 | `https://en.gameslol.net/data/bloons-td-4/index.html` | Hosted / external | Not researched | Lead found | Filename/folder match in HTML5GameArchive/gfiles: games/btd4/; not verified. 
 | Chess.com | `https://chess.com` | Hosted / external | Not researched | Needs offline replacement |
-| Cluster Rush | `https://clusterrush.io/game/cluster-rush/` | Hosted / external | Not researched | Needs offline replacement |
+| Cluster Rush | `https://clusterrush.io/game/cluster-rush/` | Hosted / external | Not researched | Lead found | Filename/folder match in HTML5GameArchive/gfiles: games/clusterrush/; not verified. 
 | Cookie Clicker | `https://main.nova-7.pages.dev/website/games/cookie-clicker/` | Local NOVA build | Already local | Existing local game folder/build |
-| Crossy Road | `https://azgames.io/game/crossy-road/` | Hosted / external | Not researched | Needs offline replacement |
+| Crossy Road | `https://azgames.io/game/crossy-road/` | Hosted / external | Not researched | Lead found | Filename/folder match in HTML5GameArchive/gfiles: games/crossyroad/; not verified. 
 | Doge Miner | `https://dogeminer.se` | Hosted / external | Not researched | Needs offline replacement |
 | Drift Boss | `https://www.mortgagecalculator.org/money-games/drift-boss/` | Hosted / external | Not researched | Needs offline replacement |
 | Fallout 2 | `https://jonasz-o.itch.io/fallout2remake3d` | Hosted / external | Not researched | Needs offline replacement |
-| Friday Night Funkin | `https://uploads.ungrounded.net/alternate/1528000/1528775_alternate_113347_r141.zip/` | Hosted / external | Not researched | Needs offline replacement |
+| Friday Night Funkin | `https://uploads.ungrounded.net/alternate/1528000/1528775_alternate_113347_r141.zip/` | Hosted / external | Not researched | Lead found | Filename/folder match in HTML5GameArchive/gfiles: games/fridaynightfunkin/; not verified. 
 | FNF - Lofi Mod | `https://fnf.kdata1.com/lofi-funkin/2/` | Hosted / external | Not researched | Needs offline replacement |
 | FNF VS. Snorlax | `https://fnf.kdata1.com/snorlax/1/` | Hosted / external | Not researched | Needs offline replacement |
 | JustFall.LOL | `https://just-fall-online.github.io/file/` | Hosted / external | Not researched | Needs offline replacement |
@@ -121,7 +122,7 @@ Imported from [NOVA-8 website/data/games.json](https://github.com/conmanclos/nov
 | Pixel Shooter | `https://ubgwtf.gitlab.io/pixel-shooter/` | Hosted / external | Not researched | Needs offline replacement |
 | Google Baseball | `https://doodlebaseball.io/game/doodle-baseball/?v1` | Hosted / external | Not researched | Needs offline replacement |
 | Deal or No Deal | `https://f.kbhgames.com/RS/game.php?r=//f.kbhgames.com/2018/swf/dondeal2.swf` | Hosted / external | Not researched | Needs offline replacement |
-| Slither.io | `https://slither.io/` | Hosted / external | Not researched | Needs offline replacement |
+| Slither.io | `https://slither.io/` | Hosted / external | Not researched | Lead found | Filename/folder match in HTML5GameArchive/gfiles: games/slitherio/; not verified. 
 | Smash Karts | `https://smashkarts.io/` | Hosted / external | Not researched | Needs offline replacement |
 | Snowball.io | `https://games.crazygames.com/en_US/snowball-io/index.html` | Hosted / external | Not researched | Needs offline replacement |
 | Stumble Guys | `https://www.stumbleguys.com/play` | Hosted / external | Not researched | Needs offline replacement |
@@ -186,6 +187,14 @@ Add one row per NOVA game. Put multiple candidate repositories/sources in the sa
 | JustFall.LOL | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://just-fall-online.github.io/file/ |
 | Hole.IO | Hole.io | https://github.com/Gams-Offline/Gams/tree/main | `g/holeio.html` | No | Not tested | Candidate verified | A large standalone game HTML file (~24.7 MB) is present; offline behavior not independently tested. |
 | Learn To Fly Idle | Learn to Fly Idle | https://github.com/Gams-Offline/Gams/tree/main | `g/learntoflyidle.html`; `g/g/Ruffle/swfs/learntoflyidle.js`; Ruffle player at `g/g/Ruffle/player.html` | No | Not tested | Candidate verified | Wrapper loads the bundled game-data script and launches the local Ruffle player. |
+| 1v1.LOL | 1v1.LOL (folder-name match) | https://github.com/HTML5GameArchive/gfiles/tree/master/games/1v1lol | `games/1v1lol/` | No | Not tested | Lead found | Directory-name match only; game identity, required files, and offline operation not verified. |
+| BTD 4 | BTD 4 (folder-name match) | https://github.com/HTML5GameArchive/gfiles/tree/master/games/btd4 | `games/btd4/` | No | Not tested | Lead found | Directory-name match only; game identity, required files, and offline operation not verified. |
+| Cluster Rush | Cluster Rush (folder-name match) | https://github.com/HTML5GameArchive/gfiles/tree/master/games/clusterrush | `games/clusterrush/` | No | Not tested | Lead found | Directory-name match only; game identity, required files, and offline operation not verified. |
+| Crossy Road | Crossy Road (folder-name match) | https://github.com/HTML5GameArchive/gfiles/tree/master/games/crossyroad | `games/crossyroad/` | No | Not tested | Lead found | Directory-name match only; game identity, required files, and offline operation not verified. |
+| DOOM | DOOM (folder-name match) | https://github.com/HTML5GameArchive/gfiles/tree/master/games/doom | `games/doom/` | No | Not tested | Lead found | Directory-name match only; game identity, required files, and offline operation not verified. |
+| Friday Night Funkin | Friday Night Funkin (folder-name match) | https://github.com/HTML5GameArchive/gfiles/tree/master/games/fridaynightfunkin | `games/fridaynightfunkin/` | No | Not tested | Lead found | Directory-name match only; game identity, required files, and offline operation not verified. |
+| Run 3 | Run 3 (folder-name match) | https://github.com/HTML5GameArchive/gfiles/tree/master/games/run3 | `games/run3/` | No | Not tested | Lead found | Directory-name match only; game identity, required files, and offline operation not verified. |
+| Slither.io | Slither.io (folder-name match) | https://github.com/HTML5GameArchive/gfiles/tree/master/games/slitherio | `games/slitherio/` | No | Not tested | Lead found | Directory-name match only; game identity, required files, and offline operation not verified. |
 | Crazy Cattle | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://crazy-cattle.co/game/crazy-cattle/ |
 | Online Soccer M. | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://www.onlinesoccermanager.com/ |
 | Pixel Shooter | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://ubgwtf.gitlab.io/pixel-shooter/ |
@@ -219,13 +228,15 @@ If it is the same game as an existing entry, update that entry with the new sour
 | Metric | Count |
 |---|---:|
 | Total NOVA games inventoried | 89 |
-| Games researched | 59 |
-| Leads found | 4 |
+| Games needing replacement research | 59 |
+| Games with at least one recorded source lead | 12 |
+| Additional filename/folder leads from HTML5GameArchive/gfiles | 8 |
 | Candidate matches verified | 4 |
 | Offline replacements verified | 0 |
 | Already local (excluded from new finds) | 30 |
 | No match found | 0 |
 | Blocked | 0 |
+| **New replacement games confirmed offline** | **0** |
 | **New replacement games found** | **0** |
 
 **Counting rule:** “New replacement games found” means unique NOVA games with a confirmed matching local/offline replacement. Leads, duplicate sources, and games already local do not increase this number.
@@ -237,3 +248,4 @@ If it is the same game as an existing entry, update that entry with the new sour
 | 2026-12-15 | Project initialized | 0 | 0 | 0 | Clean restart. No previous findings imported. |
 | 2026-12-15 | `conmanclos/nova-8` — `website/data/games.json` | 89 | 0 | 0 | Imported current NOVA collection; 30 marked local and 59 without local flag. Platform launchers and Vote placeholder excluded. |
 | 2026-12-15 | `Gams-Offline/Gams` — `g/` | 59 | 4 | 0 | Found candidate files for Burrito Bison, Learn to Fly 3, Learn to Fly Idle, and Hole.io. BTD1/2/5 are not BTD4; 1on1 Soccer is not Online Soccer Manager. Offline execution not tested. |
+| 2026-12-15 | `HTML5GameArchive/gfiles` — `games/` | 59 | 8 | 0 | Filename/folder-name comparison only. Leads: 1v1.LOL, BTD 4, Cluster Rush, Crossy Road, DOOM, Friday Night Funkin, Run 3, and Slither.io. No game files or offline behavior inspected. |
