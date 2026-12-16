@@ -262,6 +262,7 @@ If it is the same game as an existing entry, update that entry with the new sour
 
 | Date | Repositories / sources checked | NOVA games reviewed | New unique leads | New verified replacements | Notes |
 |---|---|---:|---:|---:|---|
+| 2026-12-15 | `N0zz/komyo.online` — `games/` recursive filename/folder audit | 59 | 0 | 0 | Recursive tree contained 196 paths under `games/`, representing 23 game folders with `index.html` builds. Compared folder names against the 59 NOVA games needing replacements; no exact pending NOVA game-title matches. Generic/nearby names such as `snake`, `flappy`, and `minesweeper` were not counted as matches. Filename/folder listing only; no source contents, dependencies, or offline behavior inspected. |
 | 2026-12-15 | Project initialized | 0 | 0 | 0 | Clean restart. No previous findings imported. |
 | 2026-12-15 | `conmanclos/nova-8` — `website/data/games.json` | 89 | 0 | 0 | Imported current NOVA collection; 30 marked local and 59 without local flag. Platform launchers and Vote placeholder excluded. |
 | 2026-12-15 | `Gams-Offline/Gams` — `g/` | 59 | 4 | 0 | Found candidate files for Burrito Bison, Learn to Fly 3, Learn to Fly Idle, and Hole.io. BTD1/2/5 are not BTD4; 1on1 Soccer is not Online Soccer Manager. Offline execution not tested. |
