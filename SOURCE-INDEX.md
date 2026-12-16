@@ -54,7 +54,7 @@ This is a readable index of upstream repositories identified during the NOVA gam
 | [`yahayuta/mini_games`](https://github.com/yahayuta/mini_games) | 2048, Tetris | Lead found |
 | [`Zotronix/Krillion-Static`](https://github.com/Zotronix/Krillion-Static) | Krillion | Blocked |
 
-| [`nexu-io/opengame`](https://github.com/nexu-io/opengame) | 20 independent local game templates: vehicle physics, snowball arena, fruit merge, rhythm, zombie/horde survival, parkour, launch arcade, tower defense, car combat, ski runner, bike, obstacle course, drift racing, voxel sandbox, idle tycoon, dungeon action, boxing, and archery | Imported (Apache-2.0 repository; per-file provenance declares MIT; all 20 local dependency scans passed) |
+| [`nexu-io/opengame`](https://github.com/nexu-io/opengame) | 27 independent local game templates: vehicle physics, snowball arena, fruit merge, rhythm, zombie/horde survival, parkour, launch arcade, tower defense, car combat, ski runner, bike, obstacle course, drift racing, voxel sandbox, idle tycoon, dungeon action, boxing, and archery | Imported (Apache-2.0 repository; per-file provenance declares MIT; all 27 local dependency scans passed) |
 | [`henshmi/Classic-Pool-Game`](https://github.com/henshmi/Classic-Pool-Game) | 8 Ball Pool alternative | Imported (MIT; Bossa Antigua CC BY 3.0 attribution preserved) |
 | [`dsidxavekko/openhole`](https://github.com/dsidxavekko/openhole) | Hole.IO alternative | Imported (MIT; Kenney CC0 models; Rubik SIL OFL 1.1; Godot Web export and headless tests passed) |
 | [`MohamedGamil/terra`](https://github.com/MohamedGamil/terra) | Territorial.io alternative | Imported (MIT; Vite static build and combat/diplomacy/progression tests passed) |
