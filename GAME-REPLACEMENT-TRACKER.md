@@ -11,12 +11,12 @@ _Last updated: 16 December 2026_
 | Total games tracked | **108** |
 | Already local in NOVA | **30** |
 | Still needing a replacement | **78** |
-| Games with at least one source lead | **54** |
-| Games without a recorded source lead | **24** |
+| Games with at least one source lead | **55** |
+| Games without a recorded source lead | **23** |
 | Candidate builds verified by file inspection | **4** |
 | Replacements tested and confirmed offline | **0** |
 
-**Current result:** 54 games have at least one possible source lead. Four candidates have passed file-level inspection. No replacement has yet been confirmed working offline.
+**Current result:** 55 games have at least one possible source lead. Four candidates have passed file-level inspection. No replacement has yet been confirmed working offline.
 
 ## Status guide
 
@@ -48,7 +48,7 @@ A local NOVA path does not, by itself, prove that every dependency works offline
 | Game | Collection | Current NOVA URL / path | Current setup | Status | Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Nova Eaglercraft | Main library | `https://main.nova-7.pages.dev/website/games/nova-eaglercraft/` | Local NOVA build | Already local | Existing local game folder/build |
-| Burrito Bison | Main library | `https://burritobisononline.gitlab.io/file/` | Hosted / external | Not researched | Needs offline replacement |
+| Burrito Bison | Main library | `https://burritobisononline.gitlab.io/file/` | Hosted / external | Candidate verified | Candidate repository `Gams-Offline/Gams`: `g/g/burritobison/burritobison.html` plus bundled Unity data/loader files. Complete game-specific build files inspected; offline behavior not independently tested. |
 | Escape Road 2 | Main library | `https://azgames.io/escape-road-2.embed` | Hosted / external | Lead found | Possible folder-name/franchise match in Jannes-Br/OfflineArcade (`games/escape-road/`) and exact filename match in sslightly/Html5-games (`escape_road_2.html`); game identity, required files, and offline operation not verified. |
 | Equinox | Main library | `https://equinox.space/` | Hosted / external | Lead found | Possible title/source match: Axcezz/Equinox is a solar-system MMORPG, but it is a full-stack Next.js/Prisma/PostgreSQL app with account/server dependencies and no repository license found; not a self-contained offline build. |
 | Basket Bros | Main library | `https://main.nova-7.pages.dev/website/games/basket-bros/` | Local NOVA build | Already local | Existing local game folder/build |
@@ -80,7 +80,7 @@ A local NOVA path does not, by itself, prove that every dependency works offline
 | Tunnel Rush 2 | Main library | `https://main.nova-7.pages.dev/website/games/tunnel-rush-2/` | Local NOVA build | Already local | Existing local game folder/build |
 | Minecraft Classic | Main library | `https://classic.minecraft.net` | Hosted / external | Not researched | Needs offline replacement |
 | Learn to Fly | Main library | `https://main.nova-7.pages.dev/website/games/learn-to-fly/` | Local NOVA build | Already local | Existing local game folder/build |
-| Learn to Fly 3 | Main library | `https://www.gameflare.com/embed/learn-to-fly-3/` | Hosted / external | Not researched | Needs offline replacement |
+| Learn to Fly 3 | Main library | `https://www.gameflare.com/embed/learn-to-fly-3/` | Hosted / external | Candidate verified | Candidate repository `Gams-Offline/Gams`: `g/learntofly3.html` plus bundled `data1.js`/`data2.js` and local Ruffle player. Wrapper and required local data paths inspected; offline behavior not independently tested. |
 | YoHoHo.io | Main library | `https://yohoho.io/` | Hosted / external | Lead found | Filename match in CoolDude2349/Offline-HTML-Games-Pack: `offline/yohoho-io.html`; game identity, required files, and offline operation not verified. |
 | Time Shooter 2 | Main library | `https://main.nova-7.pages.dev/website/games/time-shooter-2/` | Local NOVA build | Already local | Existing local game folder/build |
 | Time Shooter 3: SWAT | Main library | `https://main.nova-7.pages.dev/website/games/time-shooter-3/` | Local NOVA build | Already local | Existing local game folder/build |
@@ -112,8 +112,8 @@ A local NOVA path does not, by itself, prove that every dependency works offline
 | FNF - Lofi Mod | Main library | `https://fnf.kdata1.com/lofi-funkin/2/` | Hosted / external | Not researched | Needs offline replacement |
 | FNF VS. Snorlax | Main library | `https://fnf.kdata1.com/snorlax/1/` | Hosted / external | Not researched | Needs offline replacement |
 | JustFall.LOL | Main library | `https://just-fall-online.github.io/file/` | Hosted / external | Blocked | Complete Unity WebGL client files found in MarkoVityk/Osmium (`g/load/justfalllol/`: data, WASM, framework, loader, and wrapper). The wrapper still includes external ad SDKs and the multiplayer game requires online services; repository has no LICENSE file. Not approved for reuse. |
-| Hole.IO | Main library | `https://hole-io.com/` | Hosted / external | Not researched | Needs offline replacement |
-| Learn To Fly Idle | Main library | `https://www.gameslol.net/data/waflash/index.php?g=635` | Hosted / external | Not researched | Needs offline replacement |
+| Hole.IO | Main library | `https://hole-io.com/` | Hosted / external | Candidate verified | Candidate repository `Gams-Offline/Gams`: `g/holeio.html` is a large standalone game-specific HTML file (~24.7 MB). File presence/identity inspected; offline behavior not independently tested. Alternate MIT-licensed Godot source in `dsidxavekko/openhole` requires a Web export. |
+| Learn To Fly Idle | Main library | `https://www.gameslol.net/data/waflash/index.php?g=635` | Hosted / external | Candidate verified | Candidate repository `Gams-Offline/Gams`: `g/learntoflyidle.html` plus bundled game-data script and local Ruffle player. Wrapper and required local data paths inspected; offline behavior not independently tested. |
 | Monkey Mart | Main library | `https://main.nova-7.pages.dev/website/games/monkey-mart/` | Local NOVA build | Already local | Existing local game folder/build |
 | Crazy Cattle | Main library | `https://crazy-cattle.co/game/crazy-cattle/` | Hosted / external | Not researched | Needs offline replacement |
 | Moto X3M | Main library | `https://main.nova-7.pages.dev/website/games/moto-x3m/` | Local NOVA build | Already local | Existing local game folder/build |
