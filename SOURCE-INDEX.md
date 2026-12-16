@@ -31,6 +31,7 @@ This is a readable index of upstream repositories identified during the NOVA gam
 | [`Kaushik-hub306/dropzone-royale`](https://github.com/Kaushik-hub306/dropzone-royale) | Fortnite (Geforce NOW) | No match found |
 | [`kunjgit/GameZone`](https://github.com/kunjgit/GameZone) | Chess.com | Lead found |
 | [`laparda14/Ragdoll-archers`](https://github.com/laparda14/Ragdoll-archers) | Ragdoll Archers | Blocked |
+| [`levxyca/doodle-jump`](https://github.com/levxyca/doodle-jump) | Doodle Jump (CSS-shape local alternative) | Imported (MIT) |
 | [`linkingtechnologies/libre-arcade`](https://github.com/linkingtechnologies/libre-arcade) | Asteroids, Tic Tac Toe | Lead found |
 | [`ljy969/DEAL-OR-NO-DEAL`](https://github.com/ljy969/DEAL-OR-NO-DEAL) | Deal or No Deal (26-case independent recreation) | Imported (MIT) |
 | [`Lord1Egypt/offline-games`](https://github.com/Lord1Egypt/offline-games) | 2048, 8 Ball Pool, Tic Tac Toe | Lead found |
