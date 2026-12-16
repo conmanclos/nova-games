@@ -9,12 +9,12 @@ _Last updated: 16 December 2026_
 | Collection metric | Count |
 |:--|--:|
 | Total games tracked | **108** |
-| Already local in NOVA | **45** |
-| Still needing a replacement | **63** |
-| Games with at least one source lead | **56** |
+| Already local in NOVA | **46** |
+| Still needing a replacement | **62** |
+| Games with at least one source lead | **55** |
 | Games without a recorded source lead | **7** |
 | Candidate builds verified by file inspection | **4** |
-| Imported game builds (runtime testing pending) | **15** |
+| Imported game builds (runtime testing pending) | **16** |
 | Replacements tested and confirmed playable (local or online) | **0** |
 
 **Current result:** 13 distinct games have been imported into NOVA on `nova-games-local`: six main-library titles and seven Gifted titles. Of the remaining 65 games, 58 have at least one possible source lead. Four other builds have passed file-level inspection but remain blocked pending redistribution permission. The 13 imports have not yet been runtime-tested, so no replacement is marked playable verified. Online-hosted games remain acceptable when the launch path is reliable.
@@ -34,7 +34,7 @@ _Last updated: 16 December 2026_
 ## Research standards
 
 1. Each NOVA game appears once in the collection inventory. Gifted calendar games are included as separate entries.
-2. Every repository audit must compare against all **63 games still needing replacements**—both regular NOVA games and Gifted games.
+2. Every repository audit must compare against all **62 games still needing replacements**—both regular NOVA games and Gifted games.
 3. Record alternate repositories and paths on the existing game entry; do not inflate unique-game totals.
 4. Filename and folder matches are leads only. Confirm game identity and inspect required files before marking a candidate verified.
 5. Mark a replacement **Offline verified** only after a successful local test that does not depend on the original hosted game site.
@@ -294,9 +294,9 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Metric | Count |
 |:--|--:|
 | Total games | 108 |
-| Already local | 45 |
-| Requiring replacement research | 63 |
-| Unique games with at least one source lead | 56 |
+| Already local | 46 |
+| Requiring replacement research | 62 |
+| Unique games with at least one source lead | 55 |
 | Additional filename/title matches from `mtreasur0133-tech/gnmath-html-games` | 1 |
 | Filename/folder leads from `HTML5GameArchive/gfiles` | 8 |
 | Filename leads from `Hiberno/gameshub` | 10 |
@@ -313,6 +313,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Additional possible source lead from `0J3lack0/Html5-games` | 1 |
 | Games without a recorded source lead | 7 |
 | Candidate matches verified by source-file inspection | 4 |
+| Imported game builds (runtime testing pending) | 16 |
 | Imported game builds (runtime testing pending) | 15 |
 | Imported game builds (runtime testing pending) | 14 |
 | Offline replacements verified | **0** |
@@ -385,6 +386,8 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | 2026-12-16 | `angrybirdsjs/angrybirdsjs.github.io` — Angry Birds local import | 64 | 0 | 1 | Inspected the MIT LICENSE, README, and 91 KB single-file game. The page contains the full HTML/CSS/JavaScript game, localStorage progress, multiple levels, bird abilities, and responsive controls; no external URLs, network calls, or image/audio assets were found. Removed the missing favicon reference, added NOVA theme metadata, and imported to `website/games/angry-birds/`. Updated the main-library catalog route. Static dependency review only; gameplay, progress persistence, and NOVA launch pending. |
 
 | 2026-12-16 | `JeffreyHamilton6399/arcadia` — Run 3 local alternative import | 63 | 0 | 1 | Inspected the MIT root LICENSE and `games/run3/index.html` (5.8 KB). The page is a self-contained Canvas endless runner with double-jump, obstacles, distance/speed scaling, and localStorage best score; no external URLs or assets. Imported to `website/games/run3/`, applied NOVA black/ice-blue styling, and routed the main-library catalog entry locally. Scope is a 2D Run 3-inspired alternative, not the original 3D game. Static dependency review only; gameplay/NOVA launch pending. |
+
+| 2026-12-16 | `levxyca/doodle-jump` — Gifted day 12 local import | 62 | 0 | 1 | Inspected the MIT LICENSE, HTML, CSS, and JavaScript. The game uses CSS shapes for the player/platforms, generated platforms, gravity/bounce, left/right controls, score, and game-over; no external images, audio, URLs, or build step. Imported to `website/games/doodle-jump/`, applied NOVA palette, and wired Gifted day 12 to the local route while preserving the existing 18-day calendar. Static dependency review only; gameplay/NOVA launch pending. |
 
 ## Duplicate-control checklist
 
