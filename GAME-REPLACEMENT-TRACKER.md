@@ -8,6 +8,7 @@ This file is the source of truth for the project that finds offline/local versio
 - Already local in NOVA: **30**
 - Games needing a replacement: **59**
 - Additional filename/folder leads from `HTML5GameArchive/gfiles`: **8**
+- Additional filename/folder leads from `Jannes-Br/OfflineArcade`: **1**
 - Candidate matches verified from earlier source inspection: **4**
 - Offline replacements verified: **0**
 
@@ -49,7 +50,7 @@ Imported from [NOVA-8 website/data/games.json](https://github.com/conmanclos/nov
 |---|---|---|---|---|
 | Nova Eaglercraft | `https://main.nova-7.pages.dev/website/games/nova-eaglercraft/` | Local NOVA build | Already local | Existing local game folder/build |
 | Burrito Bison | `https://burritobisononline.gitlab.io/file/` | Hosted / external | Not researched | Needs offline replacement |
-| Escape Road 2 | `https://azgames.io/escape-road-2.embed` | Hosted / external | Not researched | Needs offline replacement |
+| Escape Road 2 | `https://azgames.io/escape-road-2.embed` | Hosted / external | Lead found | Possible folder-name/franchise match in Jannes-Br/OfflineArcade: `games/escape-road/`; game identity and offline operation not verified. |
 | Equinox | `https://equinox.space/` | Hosted / external | Not researched | Needs offline replacement |
 | Basket Bros | `https://main.nova-7.pages.dev/website/games/basket-bros/` | Local NOVA build | Already local | Existing local game folder/build |
 | Dune Dash | `https://playgroundfree.github.io/dune/` | Hosted / external | Not researched | Needs offline replacement |
@@ -146,7 +147,7 @@ Add one row per NOVA game. Put multiple candidate repositories/sources in the sa
 | NOVA game to replace | Candidate game / match | Source repository or URL | Exact file / folder path | Already local in NOVA? | Offline test | Status | Notes / alternate sources |
 |---|---|---|---|---|---|---|---|
 | Burrito Bison | Burrito Bison | https://github.com/Gams-Offline/Gams/tree/main | `g/g/burritobison/burritobison.html` plus bundled Unity data/scripts in `g/g/burritobison/` | No | Not tested | Candidate verified | Complete game-specific HTML and large bundled data/loader files are present; offline behavior not independently tested. |
-| Escape Road 2 | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://azgames.io/escape-road-2.embed |
+| Escape Road 2 | Escape Road (folder-name/franchise match) | https://github.com/Jannes-Br/OfflineArcade/tree/main/games/escape-road | `games/escape-road/` | No | Not tested | Lead found | Folder name suggests the Escape Road series; exact version/game identity, required files, and offline operation not verified. |
 | Equinox | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://equinox.space/ |
 | Dune Dash | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://playgroundfree.github.io/dune/ |
 | Google Solitaire | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://www.google.com/logos/fnbx/solitaire/standalone.4.html?hl=vi&origin=www.google.com |
@@ -229,7 +230,7 @@ If it is the same game as an existing entry, update that entry with the new sour
 |---|---:|
 | Total NOVA games inventoried | 89 |
 | Games needing replacement research | 59 |
-| Games with at least one recorded source lead | 12 |
+| Games with at least one recorded source lead | 13 |
 | Additional filename/folder leads from HTML5GameArchive/gfiles | 8 |
 | Candidate matches verified | 4 |
 | Offline replacements verified | 0 |
@@ -250,3 +251,4 @@ If it is the same game as an existing entry, update that entry with the new sour
 | 2026-12-15 | `Gams-Offline/Gams` — `g/` | 59 | 4 | 0 | Found candidate files for Burrito Bison, Learn to Fly 3, Learn to Fly Idle, and Hole.io. BTD1/2/5 are not BTD4; 1on1 Soccer is not Online Soccer Manager. Offline execution not tested. |
 | 2026-12-15 | `HTML5GameArchive/gfiles` — `games/` | 59 | 8 | 0 | Filename/folder-name comparison only. Leads: 1v1.LOL, BTD 4, Cluster Rush, Crossy Road, DOOM, Friday Night Funkin, Run 3, and Slither.io. No game files or offline behavior inspected. |
 | 2026-12-15 | `wangzifan396-wzf/mini-browser-games` — repository root | 59 | 0 | 0 | Compared the 125 root-level HTML game filenames against the 59 NOVA games needing replacements. No exact filename/title matches. No source contents, dependencies, or offline behavior inspected. |
+| 2026-12-15 | `Jannes-Br/OfflineArcade` — `games/` | 59 | 1 | 0 | Filename/folder-name comparison only. Possible Escape Road series lead at `games/escape-road/` for Escape Road 2; exact version/game identity, required files, and offline operation not verified. No game source inspected. |
