@@ -11,12 +11,12 @@ _Last updated: 15 December 2026_
 | Total games tracked | **108** |
 | Already local in NOVA | **30** |
 | Still needing a replacement | **78** |
-| Games with at least one source lead | **40** |
-| Games without a recorded source lead | **38** |
+| Games with at least one source lead | **42** |
+| Games without a recorded source lead | **36** |
 | Candidate builds verified by file inspection | **4** |
 | Replacements tested and confirmed offline | **0** |
 
-**Current result:** 40 games have at least one possible source lead. Four candidates have passed file-level inspection. No replacement has yet been confirmed working offline.
+**Current result:** 42 games have at least one possible source lead. Four candidates have passed file-level inspection. No replacement has yet been confirmed working offline.
 
 ## Status guide
 
@@ -101,7 +101,7 @@ A local NOVA path does not, by itself, prove that every dependency works offline
 | Basket Random | Main library | `https://main.nova-7.pages.dev/website/games/basket-random/` | Local NOVA build | Already local | Existing local game folder/build |
 | Bitlife | Main library | `https://main.nova-7.pages.dev/website/games/bitlife/` | Local NOVA build | Already local | Existing local game folder/build |
 | BTD 4 | Main library | `https://en.gameslol.net/data/bloons-td-4/index.html` | Hosted / external | Lead found | Filename/folder matches in HTML5GameArchive/gfiles (`games/btd4/`) and Trickiy/Offline_html5 (`games/btd4/index.html`); not verified. |
-| Chess.com | Main library | `https://chess.com` | Hosted / external | Not researched | Needs offline replacement |
+| Chess.com | Main library | `https://chess.com` | Hosted / external | Lead found | Possible folder-name match in kunjgit/GameZone: `Games/Chess.com`; game identity, required files, and offline operation not verified. |
 | Cluster Rush | Main library | `https://clusterrush.io/game/cluster-rush/` | Hosted / external | Lead found | Filename/folder matches in HTML5GameArchive/gfiles (`games/clusterrush/`) and mtreasur0133-tech/gnmath-html-games (`games/Cluster Rush.html`) and Trickiy/Offline_html5 (`games/clusterrush/index.html`); game identity, required files, and offline operation not verified. |
 | Cookie Clicker | Main library | `https://main.nova-7.pages.dev/website/games/cookie-clicker/` | Local NOVA build | Already local | Existing local game folder/build |
 | Crossy Road | Main library | `https://azgames.io/game/crossy-road/` | Hosted / external | Lead found | Filename/folder matches in HTML5GameArchive/gfiles (`games/crossyroad/`), sausi-7/games (`games/arcade/crossy-road/`), JeffreyHamilton6399/arcadia (`games/crossyroad/`), and Trickiy/Offline_html5 (`games/crossyroad/index.html`); identity, required files, and offline operation not verified. |
@@ -143,7 +143,7 @@ A local NOVA path does not, by itself, prove that every dependency works offline
 | Drive Mad | Gifted | https://play.fancade.com/5F084A0BCE06B710?max_w=999999&max_h=9999999&istart=1 | Gifted calendar — hosted / external | Lead found | Gifted-only NOVA game (NOVA: GIFTED day 5); added from `website/js/nova-gifted.js`. Filename match in Trickiy/Offline_html5: `games/drivemad/index.html`; exact build and offline operation not verified. |
 | Mad Skills Motocross 2 | Gifted | https://pizzaedition.com/embed/madskillsmotocross2 | Gifted calendar — hosted / external | Not researched | Gifted-only NOVA game (NOVA: GIFTED day 6); added from `website/js/nova-gifted.js`. Needs offline/local replacement research. |
 | Plants vs. Zombies | Gifted | https://emupedia.net/emupedia-game-pvz/ | Gifted calendar — hosted / external | Lead found | Filename matches in BenOg1/JZ3R0-Leening677 (`plants-vs-zombies.html`) and sslightly/Html5-games (`plants_vs_zombies.html`); game identity, required files, and offline operation not verified. |
-| PolyTrack | Gifted | https://poly-track-online.github.io/polytrack/ | Gifted calendar — hosted / external | Not researched | Gifted-only NOVA game (NOVA: GIFTED day 8); added from `website/js/nova-gifted.js`. Needs offline/local replacement research. |
+| PolyTrack | Gifted | https://poly-track-online.github.io/polytrack/ | Gifted calendar — hosted / external | Lead found | Gifted-only NOVA game (NOVA: GIFTED day 8); added from `website/js/nova-gifted.js`. Filename match in dev-ananta/games: `codepen.io/polytrack.html`; exact build and offline operation not verified. |
 | Pokémon Emerald | Gifted | https://mkgamesdev.github.io/MKGBA2.0/launcher.html#pokemonemerald | Gifted calendar — hosted / external | Not researched | Gifted-only NOVA game (NOVA: GIFTED day 9); added from `website/js/nova-gifted.js`. Needs offline/local replacement research. |
 | Undertale | Gifted | https://unblockedgames88.gitlab.io/u1/undertale-original/ | Gifted calendar — hosted / external | Not researched | Gifted-only NOVA game (NOVA: GIFTED day 10); added from `website/js/nova-gifted.js`. Needs offline/local replacement research. |
 | Ragdoll Archers | Gifted | https://ragdollarchersonline.io/play/ragdoll-archers/ | Gifted calendar — hosted / external | Not researched | Gifted-only NOVA game (NOVA: GIFTED day 11); added from `website/js/nova-gifted.js`. Needs offline/local replacement research. |
@@ -192,7 +192,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Fortnite (Geforce NOW) | — | — | — | Not researched | Current NOVA URL: https://play.geforcenow.com/mall/#/deeplink?game-id=46bfab06-d864-465d-9e56-2d9e45cdee0a |
 | 1v1.LOL | — | — | — | Not researched | Current NOVA URL: https://1v1-lolunblocked.gitlab.io/file/ |
 | BTD 4 | — | — | — | Not researched | Current NOVA URL: https://en.gameslol.net/data/bloons-td-4/index.html |
-| Chess.com | — | — | — | Not researched | Current NOVA URL: https://chess.com |
+| Chess.com | Chess.com (possible folder-name match) | https://github.com/kunjgit/GameZone/tree/main/Games/Chess.com | `Games/Chess.com/` | Lead found | Folder-name match only; exact game identity, required files, dependencies, and offline operation not verified. |
 | Cluster Rush | — | — | — | Not researched | Current NOVA URL: https://clusterrush.io/game/cluster-rush/ |
 | Crossy Road | — | — | — | Not researched | Current NOVA URL: https://azgames.io/game/crossy-road/ |
 | Doge Miner | Doge Miner (filename match) | https://github.com/BenOg1/JZ3R0-Leening677/tree/main | `doge-miner.html` | Lead found | Filename-only match; game identity/version, required files, dependencies, and offline operation not verified. |
@@ -249,7 +249,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Drive Mad | Drive Mad (folder/title match) | https://github.com/Trickiy/Offline_html5/tree/master/games/drivemad | `games/drivemad/index.html` | Lead found | Folder/title match for Gifted day 5; exact build identity, required files, and offline operation not verified. |
 | Mad Skills Motocross 2 | — | — | — | Not researched | Gifted-only NOVA: GIFTED day 6. Current NOVA URL: https://pizzaedition.com/embed/madskillsmotocross2 |
 | Plants vs. Zombies | Plants vs. Zombies (filename match) | https://github.com/BenOg1/JZ3R0-Leening677/tree/main | `plants-vs-zombies.html` | Lead found | Filename-only match; game identity/version, required files, dependencies, and offline operation not verified. |
-| PolyTrack | — | — | — | Not researched | Gifted-only NOVA: GIFTED day 8. Current NOVA URL: https://poly-track-online.github.io/polytrack/ |
+| PolyTrack | PolyTrack (filename match) | https://github.com/dev-ananta/games/tree/main/codepen.io/polytrack.html | `codepen.io/polytrack.html` | Lead found | Filename-only match; exact game build, required files, dependencies, and offline operation not verified. |
 | Pokémon Emerald | — | — | — | Not researched | Gifted-only NOVA: GIFTED day 9. Current NOVA URL: https://mkgamesdev.github.io/MKGBA2.0/launcher.html#pokemonemerald |
 | Undertale | — | — | — | Not researched | Gifted-only NOVA: GIFTED day 10. Current NOVA URL: https://unblockedgames88.gitlab.io/u1/undertale-original/ |
 | Ragdoll Archers | — | — | — | Not researched | Gifted-only NOVA: GIFTED day 11. Current NOVA URL: https://ragdollarchersonline.io/play/ragdoll-archers/ |
@@ -269,7 +269,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Total games | 108 |
 | Already local | 30 |
 | Requiring replacement research | 78 |
-| Unique games with at least one source lead | 40 |
+| Unique games with at least one source lead | 42 |
 | Additional filename/title matches from `mtreasur0133-tech/gnmath-html-games` | 1 |
 | Filename/folder leads from `HTML5GameArchive/gfiles` | 8 |
 | Filename leads from `Hiberno/gameshub` | 10 |
@@ -279,10 +279,11 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Additional possible alternate sources from `linkingtechnologies/libre-arcade` | 2 |
 | Additional possible source lead from `bassdrum4/bored` | 1 |
 | Filename/folder leads from `Trickiy/Offline_html5` | 2 |
+| Additional possible source leads from `kunjgit/GameZone` and `dev-ananta/games` | 2 |
 | Additional filename/folder sources from `wavde/games` | 0 new unique leads |
 | Additional filename/folder sources from `saiuttejr/GameBox` | 0 new unique leads |
 | Additional filename sources from `sslightly/Html5-games` | 0 new unique leads |
-| Games without a recorded source lead | 38 |
+| Games without a recorded source lead | 36 |
 | Candidate matches verified by source-file inspection | 4 |
 | Offline replacements verified | **0** |
 
@@ -291,6 +292,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 ## Research session history
 | 2026-12-15 | `BenOg1/JZ3R0-Leening677` — complete repository filename audit | 78 | 3 | 0 | Compared all 78 NOVA games needing replacements (59 main-library games and 19 Gifted games) against the complete recursive tree: 84 tracked paths. Ten filename/title matches: Doge Miner (`doge-miner.html`), Hollow Knight (`hollow-knight.html`), Plants vs. Zombies (`plants-vs-zombies.html`), FNAF 1 (`fnaf-1.html`), FNAF 3 (`fnaf-3.html`), Geo Dash / possible Geometry Dash alias (`geometry-dash.html`), DOOM (`doom.html`), Run 3 (`run-3.html`), Slither.io (`Slither.io.html`), and Happy Wheels (`happywheels.html`). Three new unique leads: Doge Miner, Hollow Knight, and Gifted Plants vs. Zombies; the other seven add alternate filename sources to existing leads. Filename-only audit; no game source, assets, dependencies, licensing, or offline behavior inspected. |
 
+| 2026-12-15 | `kunjgit/GameZone` and `dev-ananta/games` — complete recursive filename/folder audit | 78 | 2 | 0 | Compared all 78 outstanding NOVA games against both complete trees: kunjgit/GameZone (12,526 paths; 830 HTML files) and dev-ananta/games (189 paths; 44 HTML files). Two new possible unique leads: Chess.com (`Games/Chess.com/` folder in GameZone; exact game identity unverified) and Gifted PolyTrack (`codepen.io/polytrack.html` in dev-ananta/games). Additional matches that reinforce existing leads include Crossy Road, Doodle Jump, Pong, Connect 4, Tetris, Tic Tac Toe, 2048, Whack-a-Mole, and Drive Mad. No source contents, assets, dependencies, licensing, or offline behavior inspected. |
 | Date | Repository / source checked | Games reviewed | New unique leads | New verified replacements | Audit notes |
 | 2026-12-15 | `Trickiy/Offline_html5/tree/master/games` — games-directory recheck | 78 | 0 | 0 | Rechecked the complete repository tree (12,028 paths; 378 HTML files; 153 `index.html` paths across games and supporting directories) with focus on `games/`, against all 78 outstanding NOVA games. Existing recorded matches remain: 1v1.LOL, BTD 4, Cluster Rush, Crossy Road, DOOM, Friday Night Funkin, Geo Dash (possible alias), Run 3, Slither.io, 2048, Asteroids, Tetris, Doodle Jump, Drive Mad, and Google Snake Modded (possible alias). No new unique leads or inventory changes. Filename/folder names only; no source contents, assets, dependencies, licensing, or offline behavior inspected. |
 | 2026-12-15 | `sslightly/Html5-games` — complete recursive filename audit | 78 | 0 | 0 | Compared all 78 outstanding NOVA games (59 main-library and 19 Gifted) against the complete recursive tree: 136 tracked paths and 134 HTML files. Ten filename matches, all alternate sources for games already carrying leads: Escape Road 2 (`escape_road_2.html`), angry birds (`angry-birds.html`), Run 3 (`run_3.html`), 1v1.LOL (`1v1_lol.html`), Friday Night Funkin (`friday_night_funkin.html`), Vex 7 (`Vex 7.html`), Plants vs. Zombies (`plants_vs_zombies.html`), Doodle Jump (`doodle_jump.html`), Tetris (`tetris.html`), and 2048 (`2048.html`). No new unique game leads. Filename-only audit; no source contents, assets, dependencies, licensing, or offline behavior inspected. |
