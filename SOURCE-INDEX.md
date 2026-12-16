@@ -33,7 +33,8 @@ This is a readable index of upstream repositories identified during the NOVA gam
 | [`linkingtechnologies/libre-arcade`](https://github.com/linkingtechnologies/libre-arcade) | Asteroids, Tic Tac Toe | Lead found |
 | [`Lord1Egypt/offline-games`](https://github.com/Lord1Egypt/offline-games) | 2048, 8 Ball Pool, Tic Tac Toe | Lead found |
 | [`maomao1OvO1/maomao1OvO1.github.io`](https://github.com/maomao1OvO1/maomao1OvO1.github.io) | 2048 | Lead found |
-| [`nearbycoder/hapless-wheels`](https://github.com/nearbycoder/hapless-wheels) | Happy Wheels | Blocked |\n| [`pmaxhogan/pixel-shooter`](https://github.com/pmaxhogan/pixel-shooter) | Pixel Shooter (server-based alternative; exact identity unverified) | Blocked — AGPL-3.0; Node WebSocket server required |
+| [`nearbycoder/hapless-wheels`](https://github.com/nearbycoder/hapless-wheels) | Happy Wheels | Blocked |
+| [`pmaxhogan/pixel-shooter`](https://github.com/pmaxhogan/pixel-shooter) | Pixel Shooter (server-based alternative; exact identity unverified) | Blocked — AGPL-3.0; Node WebSocket server required |
 | [`NiharA17/17-0-game`](https://github.com/NiharA17/17-0-game) | 17-0 | Blocked |
 | [`saiuttejr/GameBox`](https://github.com/saiuttejr/GameBox) | 2048, Connect 4, Tetris, Tic Tac Toe, Whack-a-Mole | Lead found |
 | [`sathviktn/Guess-The-Price`](https://github.com/sathviktn/Guess-The-Price) | Guess the Price | Blocked |
