@@ -9,15 +9,15 @@ _Last updated: 16 December 2026_
 | Collection metric | Count |
 |:--|--:|
 | Total games tracked | **108** |
-| Already local in NOVA | **42** |
-| Still needing a replacement | **66** |
-| Games with at least one source lead | **59** |
+| Already local in NOVA | **43** |
+| Still needing a replacement | **65** |
+| Games with at least one source lead | **58** |
 | Games without a recorded source lead | **7** |
 | Candidate builds verified by file inspection | **4** |
-| Imported game builds (runtime testing pending) | **12** |
+| Imported game builds (runtime testing pending) | **13** |
 | Replacements tested and confirmed playable (local or online) | **0** |
 
-**Current result:** 12 distinct games have been imported into NOVA on `nova-games-local`: five main-library titles and seven Gifted titles. Of the remaining 66 games, 59 have at least one possible source lead. Four other builds have passed file-level inspection but remain blocked pending redistribution permission. The 12 imports have not yet been runtime-tested, so no replacement is marked playable verified. Online-hosted games remain acceptable when the launch path is reliable.
+**Current result:** 13 distinct games have been imported into NOVA on `nova-games-local`: six main-library titles and seven Gifted titles. Of the remaining 65 games, 58 have at least one possible source lead. Four other builds have passed file-level inspection but remain blocked pending redistribution permission. The 13 imports have not yet been runtime-tested, so no replacement is marked playable verified. Online-hosted games remain acceptable when the launch path is reliable.
 
 ## Status guide
 
@@ -34,7 +34,7 @@ _Last updated: 16 December 2026_
 ## Research standards
 
 1. Each NOVA game appears once in the collection inventory. Gifted calendar games are included as separate entries.
-2. Every repository audit must compare against all **66 games still needing replacements**—both regular NOVA games and Gifted games.
+2. Every repository audit must compare against all **65 games still needing replacements**—both regular NOVA games and Gifted games.
 3. Record alternate repositories and paths on the existing game entry; do not inflate unique-game totals.
 4. Filename and folder matches are leads only. Confirm game identity and inspect required files before marking a candidate verified.
 5. Mark a replacement **Offline verified** only after a successful local test that does not depend on the original hosted game site.
@@ -122,7 +122,7 @@ A local NOVA path does not, by itself, prove that every dependency works. Online
 | Paper.io 2 | Main library | `https://main.nova-7.pages.dev/website/games/paper-2-io/` | Local NOVA build | Already local | Existing local game folder/build |
 | Pixel Shooter | Main library | `https://ubgwtf.gitlab.io/pixel-shooter/` | Hosted / external | Blocked | `pmaxhogan/pixel-shooter` contains a browser client, maps, AI, and Node WebSocket server under AGPL-3.0. It requires a separate running server and AGPL source-offer compliance; exact identity with NOVA's UBG Pixel Shooter is not established, so it is not imported. |
 | Google Baseball | Main library | `https://doodlebaseball.io/game/doodle-baseball/?v1` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/googlebaseball.html`; game identity, required files, and offline operation not verified. |
-| Deal or No Deal | Main library | `https://f.kbhgames.com/RS/game.php?r=//f.kbhgames.com/2018/swf/dondeal2.swf` | Hosted / external | Blocked | Exact-title SWF lead: 55gms/assets contains `misc/deal-or-no-deal/dealornodeal.swf` (830 KB) and a wrapper, but the page loads the Ruffle/Flint runtime from jsDelivr. No game-asset license or redistribution permission found. |
+| Deal or No Deal | Main library | `website/games/deal-or-no-deal/` | Local NOVA build | Imported | Imported from `ljy969/DEAL-OR-NO-DEAL` (MIT, copyright MOX): full 26-case US-style client recreation with Banker offers, counter-offers, Switch finale, bilingual UI, local stats, and synthesized audio. All CSS/JS is local; no external assets or build step. NOVA palette and dark default applied. Gameplay/NOVA launch pending. |
 | Slither.io | Main library | website/games/slither/ | Local NOVA build | Imported | Imported from `bibhuticoder/snake.io` (`index.html`, `css/style.css`, and eight local JS modules; MIT). Mouse-directed snake, food, growth, and AI snakes; no backend or external runtime dependencies. Single-player Slither.io-inspired alternative, not the original multiplayer service. Runtime/gameplay pending. |
 | Smash Karts | Main library | `https://smashkarts.io/` | Hosted / external | Blocked | Complete Unity WebGL client assets exist in 55gms/assets (`misc/smashkarts/Build/`: multiple WASM/data chunks, framework, loader, and StreamingAssets). The current wrapper index still points to an external host, and the assets repository has no game-asset license; multiplayer/auth services also remain. Do not redistribute without permission. |
 | Snowball.io | Main library | `https://games.crazygames.com/en_US/snowball-io/index.html` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/snowballio.html`; game identity, required files, and offline operation not verified. |
@@ -218,7 +218,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Online Soccer M. | — | — | — | Not researched | Current NOVA URL: https://www.onlinesoccermanager.com/ |
 | Pixel Shooter | Server-based alternative (identity unverified) | https://github.com/pmaxhogan/pixel-shooter | `game.js`, `ws.js`, `maps/`, `AIs/` | Blocked | AGPL-3.0; browser game depends on a Node WebSocket server (`uws`) and cannot be deployed as a static NOVA Pages game. Keep as a technical lead, not a local import. |
 | Google Baseball | — | — | — | Not researched | Current NOVA URL: https://doodlebaseball.io/game/doodle-baseball/?v1 |
-| Deal or No Deal | — | — | — | Not researched | Current NOVA URL: https://f.kbhgames.com/RS/game.php?r=//f.kbhgames.com/2018/swf/dondeal2.swf |
+| Deal or No Deal | 26-case independent recreation | https://github.com/ljy969/DEAL-OR-NO-DEAL | `index.html`, `css/`, `js/` | Imported | MIT-licensed, complete client-side implementation with no external runtime dependencies; original show branding/assets not included. |
 | Slither.io | Slither.io-inspired local alternative | https://github.com/bibhuticoder/snake.io | `website/games/slither/` | Imported | MIT-licensed single-player clone with AI snakes; all local scripts/styles imported. Multiplayer service not included; runtime/gameplay pending. |
 | Smash Karts | — | — | — | Not researched | Current NOVA URL: https://smashkarts.io/ |
 | Snowball.io | — | — | — | Not researched | Current NOVA URL: https://games.crazygames.com/en_US/snowball-io/index.html |
@@ -294,9 +294,9 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Metric | Count |
 |:--|--:|
 | Total games | 108 |
-| Already local | 42 |
-| Requiring replacement research | 66 |
-| Unique games with at least one source lead | 59 |
+| Already local | 43 |
+| Requiring replacement research | 65 |
+| Unique games with at least one source lead | 58 |
 | Additional filename/title matches from `mtreasur0133-tech/gnmath-html-games` | 1 |
 | Filename/folder leads from `HTML5GameArchive/gfiles` | 8 |
 | Filename leads from `Hiberno/gameshub` | 10 |
@@ -313,6 +313,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Additional possible source lead from `0J3lack0/Html5-games` | 1 |
 | Games without a recorded source lead | 7 |
 | Candidate matches verified by source-file inspection | 4 |
+| Imported game builds (runtime testing pending) | 13 |
 | Imported game builds (runtime testing pending) | 12 |
 | Offline replacements verified | **0** |
 
@@ -378,6 +379,8 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | 2026-12-16 | `bibhuticoder/snake.io` — Slither.io local alternative import | 66 | 0 | 1 | Inspected the MIT LICENSE, README, and all referenced HTML/CSS/JavaScript modules. Imported the static client to NOVA `website/games/slither/`, preserving the upstream license and vendoring all referenced scripts/styles. Added NOVA black/ice-blue styling and routed the main-library Slither.io entry to the local development path. This is a single-player AI-snake alternative, not the original multiplayer service. Static dependency review only; runtime/gameplay and NOVA launch tests pending. |
 
 | 2026-12-16 | `pmaxhogan/pixel-shooter` — source/license/dependency inspection | 66 | 0 | 0 | Inspected README, AGPL-3.0 LICENSE, package.json, game.js, and ws.js. This is a multiplayer top-down browser shooter with server-authoritative state and a Node WebSocket server using `uws`; the static frontend alone is not a complete playable game. Requires separately hosted server and AGPL-3.0 compliance. Exact identity with NOVA's UBG Pixel Shooter remains unverified; no import performed and no new unique title lead counted. |
+
+| 2026-12-16 | `ljy969/DEAL-OR-NO-DEAL` — Deal or No Deal local import | 65 | 0 | 1 | Inspected the MIT LICENSE, full README, index, four CSS files, and six JavaScript modules. The 26-case US-style recreation is fully client-side, has no build step or external runtime references, and synthesizes audio in Web Audio. Imported all runtime files and license to `website/games/deal-or-no-deal/`, applied NOVA black/white/ice-blue tokens and dark default, and routed the main-library catalog entry to the local NOVA path. Static dependency review only; browser/gameplay, persistence, and NOVA proxy tests pending. |
 
 ## Duplicate-control checklist
 
