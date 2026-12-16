@@ -12,7 +12,8 @@ This is a readable index of upstream repositories identified during the NOVA gam
 | Upstream repository | NOVA title(s) associated with it | Recorded status |
 |:--|:--|:--|
 | [`bassdrum4/bored`](https://github.com/bassdrum4/bored) | 8 Ball Pool, Asteroids, Pong, Tetris | Lead found |
-| [`BenOg1/JZ3R0-Leening677`](https://github.com/BenOg1/JZ3R0-Leening677) | DOOM, Doge Miner, FNAF 1, FNAF 3, Geo Dash, Happy Wheels, Hollow Knight, Plants vs. Zombies, Run 3, Slither.io | Lead found |\n| [`bibhuticoder/snake.io`](https://github.com/bibhuticoder/snake.io) | Slither.io (single-player AI-snake alternative) | Imported (MIT) |
+| [`BenOg1/JZ3R0-Leening677`](https://github.com/BenOg1/JZ3R0-Leening677) | DOOM, Doge Miner, FNAF 1, FNAF 3, Geo Dash, Happy Wheels, Hollow Knight, Plants vs. Zombies, Run 3, Slither.io | Lead found |
+| [`bibhuticoder/snake.io`](https://github.com/bibhuticoder/snake.io) | Slither.io (single-player AI-snake alternative) | Imported (MIT) |
 | [`chirag127/games`](https://github.com/chirag127/games) | 2048, Tetris, Tic Tac Toe | Lead found |
 | [`CoolDude2349/Offline-HTML-Games-Pack`](https://github.com/CoolDude2349/Offline-HTML-Games-Pack) | YoHoHo.io | Lead found |
 | [`dev-ananta/games`](https://github.com/dev-ananta/games) | PolyTrack | Lead found |
