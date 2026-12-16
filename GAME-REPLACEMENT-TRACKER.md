@@ -219,7 +219,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Pixel Shooter | — | — | — | Not researched | Current NOVA URL: https://ubgwtf.gitlab.io/pixel-shooter/ |
 | Google Baseball | — | — | — | Not researched | Current NOVA URL: https://doodlebaseball.io/game/doodle-baseball/?v1 |
 | Deal or No Deal | — | — | — | Not researched | Current NOVA URL: https://f.kbhgames.com/RS/game.php?r=//f.kbhgames.com/2018/swf/dondeal2.swf |
-| Slither.io | — | — | — | Not researched | Current NOVA URL: https://slither.io/ |
+| Slither.io | Slither.io-inspired local alternative | https://github.com/bibhuticoder/snake.io | `website/games/slither/` | Imported | MIT-licensed single-player clone with AI snakes; all local scripts/styles imported. Multiplayer service not included; runtime/gameplay pending. |
 | Smash Karts | — | — | — | Not researched | Current NOVA URL: https://smashkarts.io/ |
 | Snowball.io | — | — | — | Not researched | Current NOVA URL: https://games.crazygames.com/en_US/snowball-io/index.html |
 | Stumble Guys | — | — | — | Not researched | Current NOVA URL: https://www.stumbleguys.com/play |
