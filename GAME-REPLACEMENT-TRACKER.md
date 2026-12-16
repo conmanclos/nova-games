@@ -11,12 +11,12 @@ _Last updated: 15 December 2026_
 | Total games tracked | **108** |
 | Already local in NOVA | **30** |
 | Still needing a replacement | **78** |
-| Games with at least one source lead | **37** |
-| Games without a recorded source lead | **41** |
+| Games with at least one source lead | **38** |
+| Games without a recorded source lead | **40** |
 | Candidate builds verified by file inspection | **4** |
 | Replacements tested and confirmed offline | **0** |
 
-**Current result:** 37 games have at least one possible source lead. Four candidates have passed file-level inspection. No replacement has yet been confirmed working offline.
+**Current result:** 38 games have at least one possible source lead. Four candidates have passed file-level inspection. No replacement has yet been confirmed working offline.
 
 ## Status guide
 
@@ -278,6 +278,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Filename/title leads from `stahllll/simple-games` | 8 |
 | Additional possible alternate sources from `linkingtechnologies/libre-arcade` | 2 |
 | Additional possible source lead from `bassdrum4/bored` | 1 |
+| Games without a recorded source lead | 40 |
 | Candidate matches verified by source-file inspection | 4 |
 | Offline replacements verified | **0** |
 
