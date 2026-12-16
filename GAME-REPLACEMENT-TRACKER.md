@@ -12,11 +12,11 @@ _Last updated: 15 December 2026_
 | Already local in NOVA | **30** |
 | Still needing a replacement | **78** |
 | Games with at least one source lead | **42** |
-| Games without a recorded source lead | **36** |
+| Games without a recorded source lead | **34** |
 | Candidate builds verified by file inspection | **4** |
 | Replacements tested and confirmed offline | **0** |
 
-**Current result:** 43 games have at least one possible source lead. Four candidates have passed file-level inspection. No replacement has yet been confirmed working offline.
+**Current result:** 44 games have at least one possible source lead. Four candidates have passed file-level inspection. No replacement has yet been confirmed working offline.
 
 ## Status guide
 
@@ -54,7 +54,7 @@ A local NOVA path does not, by itself, prove that every dependency works offline
 | Basket Bros | Main library | `https://main.nova-7.pages.dev/website/games/basket-bros/` | Local NOVA build | Already local | Existing local game folder/build |
 | Dune Dash | Main library | `https://playgroundfree.github.io/dune/` | Hosted / external | Not researched | Needs offline replacement |
 | Super Liquid Soccer | Main library | `https://main.nova-7.pages.dev/website/games/super-liquid-soccer/` | Local NOVA build | Already local | Existing local game folder/build |
-| Google Solitaire | Main library | `https://www.google.com/logos/fnbx/solitaire/standalone.4.html?hl=vi&origin=www.google.com` | Hosted / external | Not researched | Needs offline replacement |
+| Google Solitaire | Main library | `https://www.google.com/logos/fnbx/solitaire/standalone.4.html?hl=vi&origin=www.google.com` | Hosted / external | Lead found | Candidate repository fluchive/solitaire describes a Google Solitaire offline scrape and includes `standalone.html`; exact identity/build, required files, and offline behavior still need inspection. |
 | Wrestle Bros | Main library | `https://main.nova-7.pages.dev/website/games/wrestle-bros/` | Local NOVA build | Already local | Existing local game folder/build |
 | FNAF 1 | Main library | `https://run3.io/popgame/fnaf/fnaf1/` | Hosted / external | Lead found | Filename match in BenOg1/JZ3R0-Leening677: `fnaf-1.html`; exact game build, required files, and offline operation not verified. Existing possible lead in mtreasur0133-tech/gnmath-html-games remains. |
 | Baseball Bros | Main library | `https://main.nova-7.pages.dev/website/games/baseball-bros/` | Local NOVA build | Already local | Existing local game folder/build |
@@ -166,7 +166,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Escape Road 2 | Escape Road (folder-name/franchise match) | https://github.com/Jannes-Br/OfflineArcade/tree/main/games/escape-road | `games/escape-road/` | Lead found | Folder name suggests the Escape Road series; exact version/game identity, required files, and offline operation not verified. |
 | Equinox | — | — | — | Not researched | Current NOVA URL: https://equinox.space/ |
 | Dune Dash | — | — | — | Not researched | Current NOVA URL: https://playgroundfree.github.io/dune/ |
-| Google Solitaire | — | — | — | Not researched | Current NOVA URL: https://www.google.com/logos/fnbx/solitaire/standalone.4.html?hl=vi&origin=www.google.com |
+| Google Solitaire | Google Solitaire (offline scrape; title/source description match) | https://github.com/fluchive/solitaire | `standalone.html` | Lead found | Repository describes a Google Solitaire scrape for offline use; filename and repository description are promising, but game identity, asset completeness, and offline behavior have not been tested. |
 | FNAF 1 | FNAF 1 (filename match) | https://github.com/BenOg1/JZ3R0-Leening677/tree/main | `fnaf-1.html` | Lead found | Filename-only match; game identity/version, required files, dependencies, and offline operation not verified. |
 | angry birds | — | — | — | Not researched | Current NOVA URL: https://angrybirdsonline.gitlab.io/file/ |
 | Hollow Knight | Hollow Knight (filename match) | https://github.com/BenOg1/JZ3R0-Leening677/tree/main | `hollow-knight.html` | Lead found | Filename-only match; game identity/version, required files, dependencies, and offline operation not verified. |
@@ -269,7 +269,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Total games | 108 |
 | Already local | 30 |
 | Requiring replacement research | 78 |
-| Unique games with at least one source lead | 43 |
+| Unique games with at least one source lead | 44 |
 | Additional filename/title matches from `mtreasur0133-tech/gnmath-html-games` | 1 |
 | Filename/folder leads from `HTML5GameArchive/gfiles` | 8 |
 | Filename leads from `Hiberno/gameshub` | 10 |
@@ -283,7 +283,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Additional filename/folder sources from `wavde/games` | 0 new unique leads |
 | Additional filename/folder sources from `saiuttejr/GameBox` | 0 new unique leads |
 | Additional filename sources from `sslightly/Html5-games` | 0 new unique leads |
-| Games without a recorded source lead | 35 |
+| Games without a recorded source lead | 34 |
 | Candidate matches verified by source-file inspection | 4 |
 | Offline replacements verified | **0** |
 
@@ -294,6 +294,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 
 | 2026-12-15 | `kunjgit/GameZone` and `dev-ananta/games` — complete recursive filename/folder audit | 78 | 2 | 0 | Compared all 78 outstanding NOVA games against both complete trees: kunjgit/GameZone (12,526 paths; 830 HTML files) and dev-ananta/games (189 paths; 44 HTML files). Two new possible unique leads: Chess.com (`Games/Chess.com/` folder in GameZone; exact game identity unverified) and Gifted PolyTrack (`codepen.io/polytrack.html` in dev-ananta/games). Additional matches that reinforce existing leads include Crossy Road, Doodle Jump, Pong, Connect 4, Tetris, Tic Tac Toe, 2048, Whack-a-Mole, and Drive Mad. No source contents, assets, dependencies, licensing, or offline behavior inspected. |
 | 2026-12-15 | `games-hosting/GameHub` — complete recursive filename audit | 78 | 1 | 0 | Compared all 78 outstanding NOVA games against the complete repository tree (40 tracked paths; 40 HTML files). One new unique lead: Gifted Undertale (`undertale.html`). Other names such as `balatroo.html` were not counted as exact Balatro matches; no source contents, assets, dependencies, licensing, or offline behavior inspected. Additional targeted repository searches found no new exact matches in the other checked repositories; forks of previously audited CoolDude2349/Offline-HTML-Games-Pack were excluded from new-source counts. |
+| 2026-12-15 | `fluchive/solitaire` — complete recursive filename audit | 78 | 1 | 0 | Compared all 78 outstanding NOVA games against the complete repository tree (13 tracked paths; one HTML file: `standalone.html`). New possible source lead for Google Solitaire: repository description identifies it as a Google Solitaire scrape for offline use. This remains a lead pending inspection of the file and its assets; no source contents or offline behavior tested. |
 | Date | Repository / source checked | Games reviewed | New unique leads | New verified replacements | Audit notes |
 | 2026-12-15 | `Trickiy/Offline_html5/tree/master/games` — games-directory recheck | 78 | 0 | 0 | Rechecked the complete repository tree (12,028 paths; 378 HTML files; 153 `index.html` paths across games and supporting directories) with focus on `games/`, against all 78 outstanding NOVA games. Existing recorded matches remain: 1v1.LOL, BTD 4, Cluster Rush, Crossy Road, DOOM, Friday Night Funkin, Geo Dash (possible alias), Run 3, Slither.io, 2048, Asteroids, Tetris, Doodle Jump, Drive Mad, and Google Snake Modded (possible alias). No new unique leads or inventory changes. Filename/folder names only; no source contents, assets, dependencies, licensing, or offline behavior inspected. |
 | 2026-12-15 | `sslightly/Html5-games` — complete recursive filename audit | 78 | 0 | 0 | Compared all 78 outstanding NOVA games (59 main-library and 19 Gifted) against the complete recursive tree: 136 tracked paths and 134 HTML files. Ten filename matches, all alternate sources for games already carrying leads: Escape Road 2 (`escape_road_2.html`), angry birds (`angry-birds.html`), Run 3 (`run_3.html`), 1v1.LOL (`1v1_lol.html`), Friday Night Funkin (`friday_night_funkin.html`), Vex 7 (`Vex 7.html`), Plants vs. Zombies (`plants_vs_zombies.html`), Doodle Jump (`doodle_jump.html`), Tetris (`tetris.html`), and 2048 (`2048.html`). No new unique game leads. Filename-only audit; no source contents, assets, dependencies, licensing, or offline behavior inspected. |
