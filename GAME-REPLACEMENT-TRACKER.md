@@ -9,12 +9,12 @@ _Last updated: 16 December 2026_
 | Collection metric | Count |
 |:--|--:|
 | Total games tracked | **108** |
-| Already local in NOVA | **43** |
-| Still needing a replacement | **65** |
-| Games with at least one source lead | **58** |
+| Already local in NOVA | **44** |
+| Still needing a replacement | **64** |
+| Games with at least one source lead | **57** |
 | Games without a recorded source lead | **7** |
 | Candidate builds verified by file inspection | **4** |
-| Imported game builds (runtime testing pending) | **13** |
+| Imported game builds (runtime testing pending) | **14** |
 | Replacements tested and confirmed playable (local or online) | **0** |
 
 **Current result:** 13 distinct games have been imported into NOVA on `nova-games-local`: six main-library titles and seven Gifted titles. Of the remaining 65 games, 58 have at least one possible source lead. Four other builds have passed file-level inspection but remain blocked pending redistribution permission. The 13 imports have not yet been runtime-tested, so no replacement is marked playable verified. Online-hosted games remain acceptable when the launch path is reliable.
@@ -34,7 +34,7 @@ _Last updated: 16 December 2026_
 ## Research standards
 
 1. Each NOVA game appears once in the collection inventory. Gifted calendar games are included as separate entries.
-2. Every repository audit must compare against all **65 games still needing replacements**—both regular NOVA games and Gifted games.
+2. Every repository audit must compare against all **64 games still needing replacements**—both regular NOVA games and Gifted games.
 3. Record alternate repositories and paths on the existing game entry; do not inflate unique-game totals.
 4. Filename and folder matches are leads only. Confirm game identity and inspect required files before marking a candidate verified.
 5. Mark a replacement **Offline verified** only after a successful local test that does not depend on the original hosted game site.
@@ -59,7 +59,7 @@ A local NOVA path does not, by itself, prove that every dependency works. Online
 | Wrestle Bros | Main library | `https://main.nova-7.pages.dev/website/games/wrestle-bros/` | Local NOVA build | Already local | Existing local game folder/build |
 | FNAF 1 | Main library | `https://run3.io/popgame/fnaf/fnaf1/` | Hosted / external | Lead found | Filename match in BenOg1/JZ3R0-Leening677: `fnaf-1.html`; exact game build, required files, and offline operation not verified. Existing possible lead in mtreasur0133-tech/gnmath-html-games remains. |
 | Baseball Bros | Main library | `https://main.nova-7.pages.dev/website/games/baseball-bros/` | Local NOVA build | Already local | Existing local game folder/build |
-| angry birds | Main library | `https://angrybirdsonline.gitlab.io/file/` | Hosted / external | Lead found | Filename matches in Hiberno/gameshub (`offline/angrybirds.html`), mtreasur0133-tech/gnmath-html-games (`games/Angry Birds.html`), and sslightly/Html5-games (`angry-birds.html`); game identity, required files, and offline operation not verified. |
+| angry birds | Main library | `website/games/angry-birds/` | Local NOVA build | Imported | Imported from `angrybirdsjs/angrybirdsjs.github.io` (MIT, Valentyn Kolesnikov). Single-file HTML/CSS/JS game with slingshot physics, multiple levels, bird abilities, score/stars, responsive controls, and localStorage progress. No external runtime URLs, images, or audio dependencies. Independent implementation, not Rovio's original assets. Runtime/gameplay pending. |
 | Hollow Knight | Main library | `https://unblockedgames88.gitlab.io/h2/hollow-knight/` | Hosted / external | Lead found | Filename match in BenOg1/JZ3R0-Leening677: `hollow-knight.html`; game identity, required files, and offline operation not verified. |
 | COD Zombies | Main library | `https://db.duck.theducklair.com/html/cod_zombies_portable/` | Hosted / external | Blocked | Existing AyanOmer/COD-Zombies-Browser-Edition is incomplete for NOVA's needs and loads Three.js from cdnjs. Newer alternative `jaredhuntersmith/zombies` has fully playable solo Kino, a Moon quest, other explorable maps, and local assets; however, its `ASSET_NOTICE.md` states that MIT covers only original code/docs and excludes third-party maps, models, textures, animation, audio, names, and other game assets. Do not redistribute without permission. Keep the technical lead, but neither source is currently approved as a NOVA replacement. |
 | Brawl Stars | Main library | `https://main.nova-7.pages.dev/website/games/brawl-stars/` | Local NOVA build | Already local | Existing local game folder/build |
@@ -169,7 +169,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Dune Dash | — | — | — | Not researched | Current NOVA URL: https://playgroundfree.github.io/dune/ |
 | Google Solitaire | Google Solitaire (offline scrape; title/source description match) | https://github.com/fluchive/solitaire | `standalone.html` | Lead found | Repository describes a Google Solitaire scrape for offline use; filename and repository description are promising, but game identity, asset completeness, and offline behavior have not been tested. |
 | FNAF 1 | FNAF 1 (filename match) | https://github.com/BenOg1/JZ3R0-Leening677/tree/main | `fnaf-1.html` | Lead found | Filename-only match; game identity/version, required files, dependencies, and offline operation not verified. |
-| angry birds | — | — | — | Not researched | Current NOVA URL: https://angrybirdsonline.gitlab.io/file/ |
+| angry birds | Independent HTML5 slingshot clone | https://github.com/angrybirdsjs/angrybirdsjs.github.io | `index.html` | Imported | MIT license preserved; one local runtime file, no external dependencies or third-party media. Gameplay/NOVA launch pending. |
 | Hollow Knight | Hollow Knight (filename match) | https://github.com/BenOg1/JZ3R0-Leening677/tree/main | `hollow-knight.html` | Lead found | Filename-only match; game identity/version, required files, dependencies, and offline operation not verified. |
 | COD Zombies | Kino der Toten browser reconstruction | https://github.com/jaredhuntersmith/zombies | `index.html`; local exported map/model/audio assets; `npm ci` + local Node server | Blocked | New higher-completeness alternative to AyanOmer/COD-Zombies-Browser-Edition: README documents fully playable solo Kino, a Moon solo quest, and explorable Shangri-La, Call of the Dead, and Ascension. Browser assets are included locally and no CDN is needed at runtime. Requires Node.js 24 and `npm ci`; `file://` launch is unsupported. Critical rights blocker: `ASSET_NOTICE.md` explicitly limits MIT to original code/docs; maps, models, textures, animation, audio, names, and other game assets remain third-party property. Do not redistribute in NOVA without permission. |
 | Balatro | — | — | — | Not researched | Current NOVA URL: https://55gms.com/misc/balatro/index.html |
@@ -294,9 +294,9 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Metric | Count |
 |:--|--:|
 | Total games | 108 |
-| Already local | 43 |
-| Requiring replacement research | 65 |
-| Unique games with at least one source lead | 58 |
+| Already local | 44 |
+| Requiring replacement research | 64 |
+| Unique games with at least one source lead | 57 |
 | Additional filename/title matches from `mtreasur0133-tech/gnmath-html-games` | 1 |
 | Filename/folder leads from `HTML5GameArchive/gfiles` | 8 |
 | Filename leads from `Hiberno/gameshub` | 10 |
@@ -313,6 +313,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Additional possible source lead from `0J3lack0/Html5-games` | 1 |
 | Games without a recorded source lead | 7 |
 | Candidate matches verified by source-file inspection | 4 |
+| Imported game builds (runtime testing pending) | 14 |
 | Imported game builds (runtime testing pending) | 13 |
 | Imported game builds (runtime testing pending) | 12 |
 | Offline replacements verified | **0** |
@@ -381,6 +382,8 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | 2026-12-16 | `pmaxhogan/pixel-shooter` — source/license/dependency inspection | 66 | 0 | 0 | Inspected README, AGPL-3.0 LICENSE, package.json, game.js, and ws.js. This is a multiplayer top-down browser shooter with server-authoritative state and a Node WebSocket server using `uws`; the static frontend alone is not a complete playable game. Requires separately hosted server and AGPL-3.0 compliance. Exact identity with NOVA's UBG Pixel Shooter remains unverified; no import performed and no new unique title lead counted. |
 
 | 2026-12-16 | `ljy969/DEAL-OR-NO-DEAL` — Deal or No Deal local import | 65 | 0 | 1 | Inspected the MIT LICENSE, full README, index, four CSS files, and six JavaScript modules. The 26-case US-style recreation is fully client-side, has no build step or external runtime references, and synthesizes audio in Web Audio. Imported all runtime files and license to `website/games/deal-or-no-deal/`, applied NOVA black/white/ice-blue tokens and dark default, and routed the main-library catalog entry to the local NOVA path. Static dependency review only; browser/gameplay, persistence, and NOVA proxy tests pending. |
+
+| 2026-12-16 | `angrybirdsjs/angrybirdsjs.github.io` — Angry Birds local import | 64 | 0 | 1 | Inspected the MIT LICENSE, README, and 91 KB single-file game. The page contains the full HTML/CSS/JavaScript game, localStorage progress, multiple levels, bird abilities, and responsive controls; no external URLs, network calls, or image/audio assets were found. Removed the missing favicon reference, added NOVA theme metadata, and imported to `website/games/angry-birds/`. Updated the main-library catalog route. Static dependency review only; gameplay, progress persistence, and NOVA launch pending. |
 
 ## Duplicate-control checklist
 
