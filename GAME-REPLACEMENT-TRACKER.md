@@ -282,8 +282,6 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Candidate matches verified by source-file inspection | 4 |
 | Offline replacements verified | **0** |
 
-| Games without a recorded source lead | 40 |
-
 **Counting rule:** A game counts once toward the source-lead total, no matter how many repositories contain possible matches. Only successful offline tests count as confirmed replacements.
 
 ## Research session history
