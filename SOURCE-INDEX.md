@@ -12,6 +12,7 @@ This is a readable index of upstream repositories identified during the NOVA gam
 | Upstream repository | NOVA title(s) associated with it | Recorded status |
 |:--|:--|:--|
 | [`angrybirdsjs/angrybirdsjs.github.io`](https://github.com/angrybirdsjs/angrybirdsjs.github.io) | angry birds (single-file independent recreation) | Imported (MIT) |
+| [`AashishChakravarty/solitaire`](https://github.com/AashishChakravarty/solitaire) | Google Solitaire (independent Klondike alternative) | Imported (MIT) |
 | [`bassdrum4/bored`](https://github.com/bassdrum4/bored) | 8 Ball Pool, Asteroids, Pong, Tetris | Lead found |
 | [`BenOg1/JZ3R0-Leening677`](https://github.com/BenOg1/JZ3R0-Leening677) | DOOM, Doge Miner, FNAF 1, FNAF 3, Geo Dash, Happy Wheels, Hollow Knight, Plants vs. Zombies, Run 3, Slither.io | Lead found |
 | [`bibhuticoder/snake.io`](https://github.com/bibhuticoder/snake.io) | Slither.io (single-player AI-snake alternative) | Imported (MIT) |
