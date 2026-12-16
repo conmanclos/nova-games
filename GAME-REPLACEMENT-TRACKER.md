@@ -11,12 +11,12 @@ _Last updated: 16 December 2026_
 | Total games tracked | **108** |
 | Already local in NOVA | **30** |
 | Still needing a replacement | **78** |
-| Games with at least one source lead | **70** |
-| Games without a recorded source lead | **8** |
+| Games with at least one source lead | **71** |
+| Games without a recorded source lead | **7** |
 | Candidate builds verified by file inspection | **4** |
 | Replacements tested and confirmed offline | **0** |
 
-**Current result:** 70 games have at least one possible source lead. Four candidates have passed file-level inspection. No replacement has yet been confirmed working offline.
+**Current result:** 71 games have at least one possible source lead. Four candidates have passed file-level inspection. No replacement has yet been confirmed working offline.
 
 ## Status guide
 
@@ -177,7 +177,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | StickWAR | — | — | — | Not researched | Current NOVA URL: https://files.silvergames.com/flash/ruffle/player.php?id=382 |
 | Funny Shooter 2 | — | — | — | Not researched | Current NOVA URL: https://html5.gamedistribution.com/rvvASMiM/a1b7ac4025214a5cb0bd01a4f675513a/index.html?gd_sdk_referrer_url=https%3A%2F%2Fsay.games%2Fen%2Faction%2Ffunny-shooter-2%2F&gd_zone_config=eyJwYXJlbnRVUkwiOiJodHRwczovL3NheS5nYW1lcy9lbi9hY3Rpb24vZnVubnktc2hvb3Rlci0yLyIsInBhcmVudERvbWFpbiI6InNheS5nYW1lcyIsInRvcERvbWFpbiI6InNheS5nYW1lcyIsImhhc0ltcHJlc3Npb24iOnRydWUsImxvYWRlckVuYWJsZWQiOnRydWUsImhvc3QiOiJodG1sNS5nYW1lZGlzdHJpYnV0aW9uLmNvbSIsInZlcnNpb24iOiIxLjUuMTgifQ%253D%253D |
 | 8 Ball Pool | 8 Ball (possible title alias) | https://github.com/bassdrum4/bored ; https://github.com/Lord1Egypt/offline-games | `src/games/content/8ball.html`; `games/pool_8_pro/index.html` | Lead found | Filename suggests an 8-ball game; possible pool/8-ball title alias; whether it is specifically 8 Ball Pool, includes all required files, and works offline are unverified. &#124; Current NOVA URL: https://prod-web-pool.miniclip.com/mc?localmc |
-| Coffee Shop | — | — | — | Not researched | Current NOVA URL: https://culinaryschools.org/kids-games/coffee-shop/game.php |
+| Coffee Shop | Coffee Shop Game (same coffee-stand management loop; independent reimplementation) | https://github.com/theRealPadster/coffee-shop-game | `src/`; `vite.config.ts`; build output `dist/index.html` | Lead found | AGPL-3.0-licensed complete source; inventory/ingredient purchasing, recipe and price tuning, weather-driven demand, customer feedback, and daily reports closely match the NOVA Coffee Shop loop. Vite is configured with relative paths and `vite-plugin-singlefile`, producing a self-contained HTML build via `npm run build`. Not proven to be the original Café Calypso assets/game; no built artifact or offline launch tested. Preserve AGPL source-sharing obligations. |
 | Helix Jump | — | — | — | Not researched | Current NOVA URL: https://html5.gamedistribution.com/630d7b91a96145949f86128ce8f1c4eb/ |
 | Territorial.io | — | — | — | Not researched | Current NOVA URL: https://territorial.io |
 | Minecraft Classic | — | — | — | Not researched | Current NOVA URL: https://classic.minecraft.net |
@@ -189,7 +189,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | FNAF 3 | FNAF 3 (filename match) | https://github.com/BenOg1/JZ3R0-Leening677/tree/main | `fnaf-3.html` | Lead found | Filename-only match; game identity/version, required files, dependencies, and offline operation not verified. |
 | Run 3 | Run 3 (filename match) | https://github.com/BenOg1/JZ3R0-Leening677/tree/main | `run-3.html` | Lead found | Filename-only match; game identity/version, required files, dependencies, and offline operation not verified. |
 | Survivor.io | — | — | — | Not researched | Current NOVA URL: https://html5.gamedistribution.com/rvvASMiM/f1c451e586c04b4c8cba01b0c50d9090/index.html |
-| Fortnite (Geforce NOW) | — | — | — | Not researched | Current NOVA URL: https://play.geforcenow.com/mall/#/deeplink?game-id=46bfab06-d864-465d-9e56-2d9e45cdee0a |
+| Fortnite (Geforce NOW) | No exact Fortnite source found; Dropzone Royale is a genre substitute only | https://github.com/Kaushik-hub306/dropzone-royale | `index.html`; `game.js`; `style.css` | No match found | GeForce NOW is a cloud-streaming target, not a standalone game source. Dropzone Royale is a separate MIT-licensed 2D Canvas battle royale with 24 AI opponents and no server/build step; it is not Fortnite or a 3D equivalent. `index.html` references Google Fonts, which must be removed or vendored for strict offline operation. Not counted as a Fortnite source lead. |
 | 1v1.LOL | — | — | — | Not researched | Current NOVA URL: https://1v1-lolunblocked.gitlab.io/file/ |
 | BTD 4 | — | — | — | Not researched | Current NOVA URL: https://en.gameslol.net/data/bloons-td-4/index.html |
 | Chess.com | Chess.com (possible folder-name match) | https://github.com/kunjgit/GameZone/tree/main/Games/Chess.com | `Games/Chess.com/` | Lead found | Folder-name match only; exact game identity, required files, dependencies, and offline operation not verified. |
@@ -281,7 +281,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Total games | 108 |
 | Already local | 30 |
 | Requiring replacement research | 78 |
-| Unique games with at least one source lead | 70 |
+| Unique games with at least one source lead | 71 |
 | Additional filename/title matches from `mtreasur0133-tech/gnmath-html-games` | 1 |
 | Filename/folder leads from `HTML5GameArchive/gfiles` | 8 |
 | Filename leads from `Hiberno/gameshub` | 10 |
