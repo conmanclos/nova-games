@@ -31,6 +31,7 @@ This is a readable index of upstream repositories identified during the NOVA gam
 | [`kunjgit/GameZone`](https://github.com/kunjgit/GameZone) | Chess.com | Lead found |
 | [`laparda14/Ragdoll-archers`](https://github.com/laparda14/Ragdoll-archers) | Ragdoll Archers | Blocked |
 | [`linkingtechnologies/libre-arcade`](https://github.com/linkingtechnologies/libre-arcade) | Asteroids, Tic Tac Toe | Lead found |
+| [`ljy969/DEAL-OR-NO-DEAL`](https://github.com/ljy969/DEAL-OR-NO-DEAL) | Deal or No Deal (26-case independent recreation) | Imported (MIT) |
 | [`Lord1Egypt/offline-games`](https://github.com/Lord1Egypt/offline-games) | 2048, 8 Ball Pool, Tic Tac Toe | Lead found |
 | [`maomao1OvO1/maomao1OvO1.github.io`](https://github.com/maomao1OvO1/maomao1OvO1.github.io) | 2048 | Lead found |
 | [`nearbycoder/hapless-wheels`](https://github.com/nearbycoder/hapless-wheels) | Happy Wheels | Blocked |
