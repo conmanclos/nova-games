@@ -34,7 +34,7 @@ _Last updated: 16 December 2026_
 ## Research standards
 
 1. Each NOVA game appears once in the collection inventory. Gifted calendar games are included as separate entries.
-2. Every repository audit must compare against all **78 games needing replacements**—both regular NOVA games and Gifted games.
+2. Every repository audit must compare against all **66 games still needing replacements**—both regular NOVA games and Gifted games.
 3. Record alternate repositories and paths on the existing game entry; do not inflate unique-game totals.
 4. Filename and folder matches are leads only. Confirm game identity and inspect required files before marking a candidate verified.
 5. Mark a replacement **Offline verified** only after a successful local test that does not depend on the original hosted game site.
@@ -288,14 +288,15 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Vex 7 | Hiberno single-file offline archive | https://github.com/Hiberno/gameshub/tree/master/offline | `offline/vex7.htm` (~14.8 MB) | Blocked | Large single-file page includes embedded JSZip/pako code and likely bundled game data; runtime/offline launch not tested. Hiberno/gameshub has no declared license and the original Vex 7 game/assets are not cleared for redistribution. |
 | Happy Wheels | Hiberno single-file offline archive | https://github.com/Hiberno/gameshub/tree/master/offline | `offline/happywheels.html` (~12.7 MB) | Blocked | Large single-file page contains embedded JSZip/pako code and game payload. A URL to an unrelated Duck Life SWF appears in the source, so the exact game payload and runtime dependency set require further validation. Hiberno/gameshub has no declared license and Happy Wheels content is proprietary; no redistribution permission established. |
 | Funny Shooter 2 | Hiberno single-file offline archive | https://github.com/Hiberno/gameshub/tree/master/offline | `offline/funnyshooter2.html` (~92.9 MB; source exceeds GitHub connector response limit) | Blocked | Repository README describes the archive as 300 offline single-file games, but this exact file is too large for current file-content retrieval. No file-level dependency inspection completed. Hiberno/gameshub has no declared license and original Funny Shooter 2 content is proprietary; do not redistribute without permission. |
-| Happy Wheels | Hapless Wheels (original browser homage) | https://github.com/nearbycoder/hapless-wheels | `index.html`; `src/` (physics, characters, 14 levels, renderer, audio, UI); Vite build | Blocked | Strong independent browser-game fallback: five original ragdoll characters/vehicles, 14 original obstacle levels, physics, checkpoints, synthesized audio, touch/gamepad controls; assets are drawn/generated in code. It is not Happy Wheels itself and does not contain the original characters/levels. Repository has no declared license, so code reuse permission is not established. Keep as a promising lead to revisit if the author adds a license; do not bundle now. |\n## Progress breakdown
+| Happy Wheels | Hapless Wheels (original browser homage) | https://github.com/nearbycoder/hapless-wheels | `index.html`; `src/` (physics, characters, 14 levels, renderer, audio, UI); Vite build | Blocked | Strong independent browser-game fallback: five original ragdoll characters/vehicles, 14 original obstacle levels, physics, checkpoints, synthesized audio, touch/gamepad controls; assets are drawn/generated in code. It is not Happy Wheels itself and does not contain the original characters/levels. Repository has no declared license, so code reuse permission is not established. Keep as a promising lead to revisit if the author adds a license; do not bundle now. |
+## Progress breakdown
 
 | Metric | Count |
 |:--|--:|
 | Total games | 108 |
-| Already local | 30 |
-| Requiring replacement research | 78 |
-| Unique games with at least one source lead | 71 |
+| Already local | 42 |
+| Requiring replacement research | 66 |
+| Unique games with at least one source lead | 59 |
 | Additional filename/title matches from `mtreasur0133-tech/gnmath-html-games` | 1 |
 | Filename/folder leads from `HTML5GameArchive/gfiles` | 8 |
 | Filename leads from `Hiberno/gameshub` | 10 |
@@ -312,6 +313,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Additional possible source lead from `0J3lack0/Html5-games` | 1 |
 | Games without a recorded source lead | 7 |
 | Candidate matches verified by source-file inspection | 4 |
+| Imported game builds (runtime testing pending) | 12 |
 | Offline replacements verified | **0** |
 
 **Counting rule:** A game counts once toward the source-lead total, no matter how many repositories contain possible matches. Only successful offline tests count as confirmed replacements.
@@ -373,7 +375,9 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | 2026-12-15 | `JeffreyHamilton6399/arcadia` — `games/` recursive filename/folder audit | 59 | 1 | 0 | Recursive tree contained 70 paths, including 30 game folders with `index.html` entries. New possible lead: Geo Dash ↔ `games/geometrydash/` (possible title/alias match; exact identity unverified). Additional folder matches for existing leads: Crossy Road (`games/crossyroad/`), Run 3 (`games/run3/`), Slither.io (`games/slither/`), and Helix Jump (`games/helix/`; possible related title). Filename/folder listing only; no source contents, dependencies, or offline behavior inspected. |
 | 2026-12-15 | `sausi-7/games` — `games/` recursive filename/folder audit | 59 | 0 | 0 | Recursive tree contained 4,136 paths and 146 HTML files. One clear additional folder-name match for an already-recorded lead: Crossy Road at `games/arcade/crossy-road/` (existing lead from HTML5GameArchive/gfiles). Generic folders such as `chess`, `snake`, and `shooter` were not counted as exact game matches. No new unique NOVA leads; no source contents or offline behavior inspected. |
 
-| 2026-12-16 | `bibhuticoder/snake.io` — Slither.io local alternative import | 66 | 0 | 1 | Inspected the MIT LICENSE, README, and all referenced HTML/CSS/JavaScript modules. Imported the static client to NOVA `website/games/slither/`, preserving the upstream license and vendoring all referenced scripts/styles. Added NOVA black/ice-blue styling and routed the main-library Slither.io entry to the local development path. This is a single-player AI-snake alternative, not the original multiplayer service. Static dependency review only; runtime/gameplay and NOVA launch tests pending. |\n\n## Duplicate-control checklist
+| 2026-12-16 | `bibhuticoder/snake.io` — Slither.io local alternative import | 66 | 0 | 1 | Inspected the MIT LICENSE, README, and all referenced HTML/CSS/JavaScript modules. Imported the static client to NOVA `website/games/slither/`, preserving the upstream license and vendoring all referenced scripts/styles. Added NOVA black/ice-blue styling and routed the main-library Slither.io entry to the local development path. This is a single-player AI-snake alternative, not the original multiplayer service. Static dependency review only; runtime/gameplay and NOVA launch tests pending. |
+
+## Duplicate-control checklist
 
 Before adding a finding, compare:
 - NOVA game name and known aliases.
