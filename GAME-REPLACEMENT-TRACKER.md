@@ -2,7 +2,7 @@
 
 > **Objective:** Find legally usable, self-contained local builds for every game in NOVA so the library can operate without depending on third-party game-hosting websites.
 
-_Last updated: 15 December 2026_
+_Last updated: 16 December 2026_
 
 ## Dashboard
 
@@ -66,7 +66,7 @@ A local NOVA path does not, by itself, prove that every dependency works offline
 | Balatro | Main library | `https://55gms.com/misc/balatro/index.html` | Hosted / external | Not researched | Needs offline replacement |
 | Escape Road 3 | Main library | `/website/games/escape-road-3.html` | Local NOVA build | Already local | Existing local game folder/build |
 | Geo Dash | Main library | `https://web-dashers.github.io/` | Hosted / external | Lead found | Possible alias filename match in BenOg1/JZ3R0-Leening677: `geometry-dash.html`; whether it matches NOVA's Geo Dash build, required files, and offline operation are unverified. Additional possible folder alias in Trickiy/Offline_html5 (`games/geometrydash/index.html`). |
-| Minecraft 1.12.2 Void | Main library | `https://avoids.surge.sh/game.html` | Hosted / external | Not researched | Needs offline replacement |
+| Minecraft 1.12.2 Void | Main library | `https://avoids.surge.sh/game.html` | Hosted / external | Lead found | Possible Eaglercraft 1.12.2 source in XxFluffyAsherxX/Eaglercraft-1.12.2; client code/assets present, but wrapper uses a CDN base path, no license file, exact Void variant, and offline behavior are unverified. |
 | StickWAR | Main library | `https://files.silvergames.com/flash/ruffle/player.php?id=382` | Hosted / external | Not researched | Needs offline replacement |
 | Speed stars | Main library | `https://main.nova-7.pages.dev/website/games/speed-stars/` | Local NOVA build | Already local | Existing local game folder/build |
 | Funny Shooter 2 | Main library | `https://html5.gamedistribution.com/rvvASMiM/a1b7ac4025214a5cb0bd01a4f675513a/index.html?gd_sdk_referrer_url=https%3A%2F%2Fsay.games%2Fen%2Faction%2Ffunny-shooter-2%2F&gd_zone_config=eyJwYXJlbnRVUkwiOiJodHRwczovL3NheS5nYW1lcy9lbi9hY3Rpb24vZnVubnktc2hvb3Rlci0yLyIsInBhcmVudERvbWFpbiI6InNheS5nYW1lcyIsInRvcERvbWFpbiI6InNheS5nYW1lcyIsImhhc0ltcHJlc3Npb24iOnRydWUsImxvYWRlckVuYWJsZWQiOnRydWUsImhvc3QiOiJodG1sNS5nYW1lZGlzdHJpYnV0aW9uLmNvbSIsInZlcnNpb24iOiIxLjUuMTgifQ%253D%253D` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/funnyshooter2.html`; game identity, required files, and offline operation not verified. |
@@ -173,7 +173,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | COD Zombies | — | — | — | Not researched | Current NOVA URL: https://db.duck.theducklair.com/html/cod_zombies_portable/ |
 | Balatro | — | — | — | Not researched | Current NOVA URL: https://55gms.com/misc/balatro/index.html |
 | Geo Dash | Geometry Dash (possible title/alias filename match) | https://github.com/BenOg1/JZ3R0-Leening677/tree/main | `geometry-dash.html` | Lead found | Filename-only match; game identity/version, required files, dependencies, and offline operation not verified. |
-| Minecraft 1.12.2 Void | — | — | — | Not researched | Current NOVA URL: https://avoids.surge.sh/game.html |
+| Minecraft 1.12.2 Void | Eaglercraft 1.12.2 (possible version match; Void variant unconfirmed) | https://github.com/XxFluffyAsherxX/Eaglercraft-1.12.2/tree/main/Web | `Web/index.html`; `Web/classes.js`; `Web/assets.epk`; helper scripts | Lead found | Wrapper match in 0J3lack0/Html5-games (`minecraft_1_12_2.html`) points to this repo. Client code (~13.6 MB), asset bundle (~6.6 MB), and helper scripts are present. The wrapper uses a jsDelivr base URL, so files must be vendored and the base path rewritten for local use. Multiplayer relays remain external. No LICENSE file is present; legal permission is unresolved. Exact NOVA Void variant and offline operation are unverified. |
 | StickWAR | — | — | — | Not researched | Current NOVA URL: https://files.silvergames.com/flash/ruffle/player.php?id=382 |
 | Funny Shooter 2 | — | — | — | Not researched | Current NOVA URL: https://html5.gamedistribution.com/rvvASMiM/a1b7ac4025214a5cb0bd01a4f675513a/index.html?gd_sdk_referrer_url=https%3A%2F%2Fsay.games%2Fen%2Faction%2Ffunny-shooter-2%2F&gd_zone_config=eyJwYXJlbnRVUkwiOiJodHRwczovL3NheS5nYW1lcy9lbi9hY3Rpb24vZnVubnktc2hvb3Rlci0yLyIsInBhcmVudERvbWFpbiI6InNheS5nYW1lcyIsInRvcERvbWFpbiI6InNheS5nYW1lcyIsImhhc0ltcHJlc3Npb24iOnRydWUsImxvYWRlckVuYWJsZWQiOnRydWUsImhvc3QiOiJodG1sNS5nYW1lZGlzdHJpYnV0aW9uLmNvbSIsInZlcnNpb24iOiIxLjUuMTgifQ%253D%253D |
 | 8 Ball Pool | 8 Ball (possible title alias) | https://github.com/bassdrum4/bored ; https://github.com/Lord1Egypt/offline-games | `src/games/content/8ball.html`; `games/pool_8_pro/index.html` | Lead found | Filename suggests an 8-ball game; possible pool/8-ball title alias; whether it is specifically 8 Ball Pool, includes all required files, and works offline are unverified. &#124; Current NOVA URL: https://prod-web-pool.miniclip.com/mc?localmc |
@@ -281,7 +281,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Total games | 108 |
 | Already local | 30 |
 | Requiring replacement research | 78 |
-| Unique games with at least one source lead | 44 |
+| Unique games with at least one source lead | 45 |
 | Additional filename/title matches from `mtreasur0133-tech/gnmath-html-games` | 1 |
 | Filename/folder leads from `HTML5GameArchive/gfiles` | 8 |
 | Filename leads from `Hiberno/gameshub` | 10 |
@@ -295,13 +295,15 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Additional filename/folder sources from `wavde/games` | 0 new unique leads |
 | Additional filename/folder sources from `saiuttejr/GameBox` | 0 new unique leads |
 | Additional filename sources from `sslightly/Html5-games` | 0 new unique leads |
-| Games without a recorded source lead | 34 |
+| Additional possible source lead from `0J3lack0/Html5-games` | 1 |
+| Games without a recorded source lead | 33 |
 | Candidate matches verified by source-file inspection | 4 |
 | Offline replacements verified | **0** |
 
 **Counting rule:** A game counts once toward the source-lead total, no matter how many repositories contain possible matches. Only successful offline tests count as confirmed replacements.
 
 ## Research session history
+| 2026-12-16 | `0J3lack0/Html5-games` — complete recursive tree and Minecraft 1.12.2 wrapper inspection | 78 | 1 | 0 | Compared all 78 pending NOVA titles against the 83-path tree. New possible lead: Minecraft 1.12.2 Void via `minecraft_1_12_2.html`, which points to `XxFluffyAsherxX/Eaglercraft-1.12.2`; the referenced repo contains `Web/classes.js` (13,590,472 bytes), `Web/assets.epk` (6,626,841 bytes), and helper scripts. The wrapper uses a jsDelivr base URL; local vendoring/rewrite is required, multiplayer relays are external, and no LICENSE file is present. Exact Void variant, legal permission, and offline operation remain unverified. Other filename matches (Angry Birds, FNAF 3, Geometry Dash, 2048, Tetris) are alternate sources already recorded. |
 | 2026-12-15 | `bite-arcade/bite-arcade/tree/main/category` — focused category-directory audit | 78 | 0 | 0 | Inspected the 11 category directories (`action`, `adventure`, `arcade`, `horror`, `hypercasual`, `io`, `multiplayer`, `puzzle`, `racing`, `shooting`, `sports`): 29 direct HTML category/pagination pages. Filenames are only generic `index.html` and `page-N.html`, so no individual NOVA game titles can be identified from the requested directory listing. No new unique leads or alternate filename matches recorded. Filename/folder names only; category-page contents, game assets, dependencies, licensing, and offline behavior were not inspected. |
 | 2026-12-15 | `chirag127/games/tree/main/games` — focused directory recheck | 78 | 0 | 0 | Inspected all 14 direct entries in `games/`; 14 standalone HTML game pages. Exact outstanding-title filename matches: 2048 (`2048.html`), Connect 4 (`connect-four.html`), Tetris (`tetris.html`), and Tic Tac Toe (`tic-tac-toe.html`). These are alternate sources for games already carrying leads; no new unique NOVA leads. `breakout.html`, `chess.html`, `flappy-bird.html`, and other pages were not added because those titles are not among the current outstanding NOVA set. Filename-only review; no source contents, assets, dependencies, or offline behavior inspected. |
 | 2026-12-15 | `GameXp404/File-GameHub/tree/main/games` — focused directory recheck | 78 | 0 | 0 | Inspected all 34 direct entries in `games/` (27 standalone HTML game pages, one shared CSS file, and six subdirectories). Existing alternate filename leads confirmed by path: 2048 (`2048.html`), Asteroids (`asteroids.html`), Connect 4 (`connect4.html`), Pong (`pong.html`), Tetris (`tetris.html`), and Tic Tac Toe (`tictactoe.html`). No additional exact NOVA game matches. `whack.html`, `frog.html`, `brick.html`, `bubble.html`, and other generic names were not counted as Whack-a-Mole, Frogger, Breakout, etc. without title evidence. The six slot/PSX subdirectories were noted but not inspected internally. No new unique leads; all matches are alternate sources already recorded. |
