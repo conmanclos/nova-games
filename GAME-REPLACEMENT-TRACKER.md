@@ -59,7 +59,7 @@ Imported from [NOVA-8 website/data/games.json](https://github.com/conmanclos/nov
 | Wrestle Bros | `https://main.nova-7.pages.dev/website/games/wrestle-bros/` | Local NOVA build | Already local | Existing local game folder/build |
 | FNAF 1 | `https://run3.io/popgame/fnaf/fnaf1/` | Hosted / external | Not researched | Needs offline replacement |
 | Baseball Bros | `https://main.nova-7.pages.dev/website/games/baseball-bros/` | Local NOVA build | Already local | Existing local game folder/build |
-| angry birds | `https://angrybirdsonline.gitlab.io/file/` | Hosted / external | Not researched | Needs offline replacement |
+| angry birds | `https://angrybirdsonline.gitlab.io/file/` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/angrybirds.html`; game identity, required files, and offline operation not verified. |
 | Hollow Knight | `https://unblockedgames88.gitlab.io/h2/hollow-knight/` | Hosted / external | Not researched | Needs offline replacement |
 | COD Zombies | `https://db.duck.theducklair.com/html/cod_zombies_portable/` | Hosted / external | Not researched | Needs offline replacement |
 | Brawl Stars | `https://main.nova-7.pages.dev/website/games/brawl-stars/` | Local NOVA build | Already local | Existing local game folder/build |
@@ -70,12 +70,12 @@ Imported from [NOVA-8 website/data/games.json](https://github.com/conmanclos/nov
 | Minecraft 1.12.2 Void | `https://avoids.surge.sh/game.html` | Hosted / external | Not researched | Needs offline replacement |
 | StickWAR | `https://files.silvergames.com/flash/ruffle/player.php?id=382` | Hosted / external | Not researched | Needs offline replacement |
 | Speed stars | `https://main.nova-7.pages.dev/website/games/speed-stars/` | Local NOVA build | Already local | Existing local game folder/build |
-| Funny Shooter 2 | `https://html5.gamedistribution.com/rvvASMiM/a1b7ac4025214a5cb0bd01a4f675513a/index.html?gd_sdk_referrer_url=https%3A%2F%2Fsay.games%2Fen%2Faction%2Ffunny-shooter-2%2F&gd_zone_config=eyJwYXJlbnRVUkwiOiJodHRwczovL3NheS5nYW1lcy9lbi9hY3Rpb24vZnVubnktc2hvb3Rlci0yLyIsInBhcmVudERvbWFpbiI6InNheS5nYW1lcyIsInRvcERvbWFpbiI6InNheS5nYW1lcyIsImhhc0ltcHJlc3Npb24iOnRydWUsImxvYWRlckVuYWJsZWQiOnRydWUsImhvc3QiOiJodG1sNS5nYW1lZGlzdHJpYnV0aW9uLmNvbSIsInZlcnNpb24iOiIxLjUuMTgifQ%253D%253D` | Hosted / external | Not researched | Needs offline replacement |
+| Funny Shooter 2 | `https://html5.gamedistribution.com/rvvASMiM/a1b7ac4025214a5cb0bd01a4f675513a/index.html?gd_sdk_referrer_url=https%3A%2F%2Fsay.games%2Fen%2Faction%2Ffunny-shooter-2%2F&gd_zone_config=eyJwYXJlbnRVUkwiOiJodHRwczovL3NheS5nYW1lcy9lbi9hY3Rpb24vZnVubnktc2hvb3Rlci0yLyIsInBhcmVudERvbWFpbiI6InNheS5nYW1lcyIsInRvcERvbWFpbiI6InNheS5nYW1lcyIsImhhc0ltcHJlc3Npb24iOnRydWUsImxvYWRlckVuYWJsZWQiOnRydWUsImhvc3QiOiJodG1sNS5nYW1lZGlzdHJpYnV0aW9uLmNvbSIsInZlcnNpb24iOiIxLjUuMTgifQ%253D%253D` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/funnyshooter2.html`; game identity, required files, and offline operation not verified. |
 | 8 Ball Pool | `https://prod-web-pool.miniclip.com/mc?localmc` | Hosted / external | Not researched | Needs offline replacement |
 | Coffee Shop | `https://culinaryschools.org/kids-games/coffee-shop/game.php` | Hosted / external | Not researched | Needs offline replacement |
-| Helix Jump | `https://html5.gamedistribution.com/630d7b91a96145949f86128ce8f1c4eb/` | Hosted / external | Not researched | Needs offline replacement |
+| Helix Jump | `https://html5.gamedistribution.com/630d7b91a96145949f86128ce8f1c4eb/` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/helixjump.html`; game identity, required files, and offline operation not verified. |
 | Snow Rider 3D | `/website/games/snow-rider.htm` | Local NOVA build | Already local | Existing local game folder/build |
-| Territorial.io | `https://territorial.io` | Hosted / external | Not researched | Needs offline replacement |
+| Territorial.io | `https://territorial.io` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/territorialio.html`; game identity, required files, and offline operation not verified. |
 | Stickman Hook | `https://main.nova-7.pages.dev/website/games/stickman-hook/` | Local NOVA build | Already local | Existing local game folder/build |
 | Tunnel Rush | `https://main.nova-7.pages.dev/website/games/tunnel-rush/` | Local NOVA build | Already local | Existing local game folder/build |
 | Tunnel Rush 2 | `https://main.nova-7.pages.dev/website/games/tunnel-rush-2/` | Local NOVA build | Already local | Existing local game folder/build |
@@ -90,7 +90,7 @@ Imported from [NOVA-8 website/data/games.json](https://github.com/conmanclos/nov
 | Jetpack Joyride | `https://main.nova-7.pages.dev/website/games/jetpack-joyride/` | Local NOVA build | Already local | Existing local game folder/build |
 | DOOM | `https://arcader.com/roms/doom.html` | Hosted / external | Not researched | Lead found | Filename/folder match in HTML5GameArchive/gfiles: games/doom/; not verified. 
 | FNAF 2 | `https://main.nova-7.pages.dev/website/games/fnaf-2/` | Local NOVA build | Already local | Existing local game folder/build |
-| FNAF 3 | `https://sussygamedeveloper.github.io/fnaf3/` | Hosted / external | Not researched | Needs offline replacement |
+| FNAF 3 | `https://sussygamedeveloper.github.io/fnaf3/` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/fnaf3.html`; game identity, required files, and offline operation not verified. |
 | Run 3 | `https://www.coolmathgames.com/0-run-3/play` | Hosted / external | Not researched | Lead found | Filename/folder match in HTML5GameArchive/gfiles: games/run3/; not verified. 
 | Subway Surfers: San Francisco | `https://main.nova-7.pages.dev/website/games/subway-surfers/` | Local NOVA build | Already local | Existing local game folder/build |
 | Survivor.io | `https://html5.gamedistribution.com/rvvASMiM/f1c451e586c04b4c8cba01b0c50d9090/index.html` | Hosted / external | Not researched | Needs offline replacement |
@@ -107,7 +107,7 @@ Imported from [NOVA-8 website/data/games.json](https://github.com/conmanclos/nov
 | Cookie Clicker | `https://main.nova-7.pages.dev/website/games/cookie-clicker/` | Local NOVA build | Already local | Existing local game folder/build |
 | Crossy Road | `https://azgames.io/game/crossy-road/` | Hosted / external | Not researched | Lead found | Filename/folder match in HTML5GameArchive/gfiles: games/crossyroad/; not verified. 
 | Doge Miner | `https://dogeminer.se` | Hosted / external | Not researched | Needs offline replacement |
-| Drift Boss | `https://www.mortgagecalculator.org/money-games/drift-boss/` | Hosted / external | Not researched | Needs offline replacement |
+| Drift Boss | `https://www.mortgagecalculator.org/money-games/drift-boss/` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/driftboss.htm`; game identity, required files, and offline operation not verified. |
 | Fallout 2 | `https://jonasz-o.itch.io/fallout2remake3d` | Hosted / external | Not researched | Needs offline replacement |
 | Friday Night Funkin | `https://uploads.ungrounded.net/alternate/1528000/1528775_alternate_113347_r141.zip/` | Hosted / external | Not researched | Lead found | Filename/folder match in HTML5GameArchive/gfiles: games/fridaynightfunkin/; not verified. 
 | FNF - Lofi Mod | `https://fnf.kdata1.com/lofi-funkin/2/` | Hosted / external | Not researched | Needs offline replacement |
@@ -121,17 +121,17 @@ Imported from [NOVA-8 website/data/games.json](https://github.com/conmanclos/nov
 | Online Soccer M. | `https://www.onlinesoccermanager.com/` | Hosted / external | Not researched | Needs offline replacement |
 | Paper.io 2 | `https://main.nova-7.pages.dev/website/games/paper-2-io/` | Local NOVA build | Already local | Existing local game folder/build |
 | Pixel Shooter | `https://ubgwtf.gitlab.io/pixel-shooter/` | Hosted / external | Not researched | Needs offline replacement |
-| Google Baseball | `https://doodlebaseball.io/game/doodle-baseball/?v1` | Hosted / external | Not researched | Needs offline replacement |
+| Google Baseball | `https://doodlebaseball.io/game/doodle-baseball/?v1` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/googlebaseball.html`; game identity, required files, and offline operation not verified. |
 | Deal or No Deal | `https://f.kbhgames.com/RS/game.php?r=//f.kbhgames.com/2018/swf/dondeal2.swf` | Hosted / external | Not researched | Needs offline replacement |
 | Slither.io | `https://slither.io/` | Hosted / external | Not researched | Lead found | Filename/folder match in HTML5GameArchive/gfiles: games/slitherio/; not verified. 
 | Smash Karts | `https://smashkarts.io/` | Hosted / external | Not researched | Needs offline replacement |
-| Snowball.io | `https://games.crazygames.com/en_US/snowball-io/index.html` | Hosted / external | Not researched | Needs offline replacement |
+| Snowball.io | `https://games.crazygames.com/en_US/snowball-io/index.html` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/snowballio.html`; game identity, required files, and offline operation not verified. |
 | Stumble Guys | `https://www.stumbleguys.com/play` | Hosted / external | Not researched | Needs offline replacement |
 | Supply Chain Idle | `https://chat.kongregate.com/gamez/0027/1653/live/index.html` | Hosted / external | Not researched | Needs offline replacement |
 | Retro Bowl | `https://main.nova-7.pages.dev/website/games/retro-bowl/` | Local NOVA build | Already local | Existing local game folder/build |
 | Kiomet | `https://kiomet.com` | Hosted / external | Not researched | Needs offline replacement |
-| Vex 7 | `https://vex7.gitlab.io/file/` | Hosted / external | Not researched | Needs offline replacement |
-| Happy Wheels | `https://html5.gamedistribution.com/55084fdaacba49cbaeeead2464733b72/` | Hosted / external | Not researched | Needs offline replacement |
+| Vex 7 | `https://vex7.gitlab.io/file/` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/vex7.htm`; game identity, required files, and offline operation not verified. |
+| Happy Wheels | `https://html5.gamedistribution.com/55084fdaacba49cbaeeead2464733b72/` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/happywheels.html`; game identity, required files, and offline operation not verified. |
 | Google Snake Modded | `https://googlesnakemods.com/v/current/` | Hosted / external | Not researched | Needs offline replacement |
 | Idle Startup Tycoon | `https://www.mortgagecalculator.org/money-games/idle-startup-tycoon/` | Hosted / external | Not researched | Needs offline replacement |
 | Guess the Price | `https://guesstheprice.net/` | Hosted / external | Not researched | Needs offline replacement |
@@ -214,6 +214,16 @@ Add one row per NOVA game. Put multiple candidate repositories/sources in the sa
 | Guess the Price | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://guesstheprice.net/ |
 | Omega Nugget Clicker | — | — | — | No | Not tested | Not researched | Current NOVA URL: https://script.google.com/macros/s/AKfycbzjgnGGeTNL2DTjJzVx3WGvsLjEyA47O6xYss-ijTLWWwrQv9siK9Gn_QqNDlDkrc27/exec |
 
+| angry birds | angry birds (filename match) | https://github.com/Hiberno/gameshub/tree/master/offline | `offline/angrybirds.html` | No | Not tested | Lead found | Filename-only match; game identity, required files, and offline operation not verified. |
+| Funny Shooter 2 | Funny Shooter 2 (filename match) | https://github.com/Hiberno/gameshub/tree/master/offline | `offline/funnyshooter2.html` | No | Not tested | Lead found | Filename-only match; game identity, required files, and offline operation not verified. |
+| Helix Jump | Helix Jump (filename match) | https://github.com/Hiberno/gameshub/tree/master/offline | `offline/helixjump.html` | No | Not tested | Lead found | Filename-only match; game identity, required files, and offline operation not verified. |
+| Territorial.io | Territorial.io (filename match) | https://github.com/Hiberno/gameshub/tree/master/offline | `offline/territorialio.html` | No | Not tested | Lead found | Filename-only match; game identity, required files, and offline operation not verified. |
+| FNAF 3 | FNAF 3 (filename match) | https://github.com/Hiberno/gameshub/tree/master/offline | `offline/fnaf3.html` | No | Not tested | Lead found | Filename-only match; game identity, required files, and offline operation not verified. |
+| Drift Boss | Drift Boss (filename match) | https://github.com/Hiberno/gameshub/tree/master/offline | `offline/driftboss.htm` | No | Not tested | Lead found | Filename-only match; game identity, required files, and offline operation not verified. |
+| Google Baseball | Google Baseball (filename match) | https://github.com/Hiberno/gameshub/tree/master/offline | `offline/googlebaseball.html` | No | Not tested | Lead found | Filename-only match; game identity, required files, and offline operation not verified. |
+| Snowball.io | Snowball.io (filename match) | https://github.com/Hiberno/gameshub/tree/master/offline | `offline/snowballio.html` | No | Not tested | Lead found | Filename-only match; game identity, required files, and offline operation not verified. |
+| Vex 7 | Vex 7 (filename match) | https://github.com/Hiberno/gameshub/tree/master/offline | `offline/vex7.htm` | No | Not tested | Lead found | Filename-only match; game identity, required files, and offline operation not verified. |
+| Happy Wheels | Happy Wheels (filename match) | https://github.com/Hiberno/gameshub/tree/master/offline | `offline/happywheels.html` | No | Not tested | Lead found | Filename-only match; game identity, required files, and offline operation not verified. |
 ## Duplicate check
 
 Before adding a candidate, compare:
@@ -230,8 +240,9 @@ If it is the same game as an existing entry, update that entry with the new sour
 |---|---:|
 | Total NOVA games inventoried | 89 |
 | Games needing replacement research | 59 |
-| Games with at least one recorded source lead | 13 |
+| Games with at least one recorded source lead | 23 |
 | Additional filename/folder leads from HTML5GameArchive/gfiles | 8 |
+| Additional filename leads from Hiberno/gameshub | 10 |
 | Candidate matches verified | 4 |
 | Offline replacements verified | 0 |
 | Already local (excluded from new finds) | 30 |
@@ -252,3 +263,4 @@ If it is the same game as an existing entry, update that entry with the new sour
 | 2026-12-15 | `HTML5GameArchive/gfiles` — `games/` | 59 | 8 | 0 | Filename/folder-name comparison only. Leads: 1v1.LOL, BTD 4, Cluster Rush, Crossy Road, DOOM, Friday Night Funkin, Run 3, and Slither.io. No game files or offline behavior inspected. |
 | 2026-12-15 | `wangzifan396-wzf/mini-browser-games` — repository root | 59 | 0 | 0 | Compared the 125 root-level HTML game filenames against the 59 NOVA games needing replacements. No exact filename/title matches. No source contents, dependencies, or offline behavior inspected. |
 | 2026-12-15 | `Jannes-Br/OfflineArcade` — `games/` | 59 | 1 | 0 | Filename/folder-name comparison only. Possible Escape Road series lead at `games/escape-road/` for Escape Road 2; exact version/game identity, required files, and offline operation not verified. No game source inspected. |
+| 2026-12-15 | `Hiberno/gameshub` — `offline/` | 59 | 10 | 0 | Compared the 300 filenames in `offline/` against the 59 NOVA games needing replacements. New filename-only leads: angry birds, Funny Shooter 2, Helix Jump, Territorial.io, FNAF 3, Drift Boss, Google Baseball, Snowball.io, Vex 7, and Happy Wheels. Also found alternate filename matches for three existing candidate-verified games and several existing leads. No source contents or offline behavior inspected. |
