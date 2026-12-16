@@ -27,7 +27,7 @@ This is a readable index of upstream repositories identified during the NOVA gam
 | [`HTML5GameArchive/gfiles`](https://github.com/HTML5GameArchive/gfiles) | 1v1.LOL, BTD 4, Cluster Rush, Crossy Road, DOOM, Friday Night Funkin, Run 3, Slither.io | Blocked, Lead found |
 | [`Jannes-Br/OfflineArcade`](https://github.com/Jannes-Br/OfflineArcade) | Escape Road 2 | Lead found |
 | [`jaredhuntersmith/zombies`](https://github.com/jaredhuntersmith/zombies) | COD Zombies | Blocked |
-| [`JeffreyHamilton6399/arcadia`](https://github.com/JeffreyHamilton6399/arcadia) | Geo Dash, Helix Jump | Lead found |
+| [`JeffreyHamilton6399/arcadia`](https://github.com/JeffreyHamilton6399/arcadia) | Geo Dash, Helix Jump, Run 3 (2D alternative) | Imported (MIT) |
 | [`Kaushik-hub306/dropzone-royale`](https://github.com/Kaushik-hub306/dropzone-royale) | Fortnite (Geforce NOW) | No match found |
 | [`kunjgit/GameZone`](https://github.com/kunjgit/GameZone) | Chess.com | Lead found |
 | [`laparda14/Ragdoll-archers`](https://github.com/laparda14/Ragdoll-archers) | Ragdoll Archers | Blocked |
