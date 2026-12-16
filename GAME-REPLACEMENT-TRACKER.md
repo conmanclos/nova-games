@@ -314,8 +314,6 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 | Games without a recorded source lead | 7 |
 | Candidate matches verified by source-file inspection | 4 |
 | Imported game builds (runtime testing pending) | 14 |
-| Imported game builds (runtime testing pending) | 13 |
-| Imported game builds (runtime testing pending) | 12 |
 | Offline replacements verified | **0** |
 
 **Counting rule:** A game counts once toward the source-lead total, no matter how many repositories contain possible matches. Only successful NOVA browser-launch and gameplay tests count as confirmed replacements (local or online); offline verification is tracked separately.
