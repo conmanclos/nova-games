@@ -11,30 +11,31 @@ This is a readable index of upstream repositories identified during the NOVA ori
 
 | Upstream repository | NOVA title(s) associated with it | Recorded status |
 |:--|:--|:--|
-| [`angrybirdsjs/angrybirdsjs.github.io`](https://github.com/angrybirdsjs/angrybirdsjs.github.io) | angry birds (single-file independent recreation) | Imported (MIT) |
-| [`AashishChakravarty/solitaire`](https://github.com/AashishChakravarty/solitaire) | Google Solitaire (independent Klondike alternative) | Imported (MIT) |
+| [`angrybirdsjs/angrybirdsjs.github.io`](https://github.com/angrybirdsjs/angrybirdsjs.github.io) | angry birds (independent recreation) | Rejected — not the original Rovio game |
+| [`AashishChakravarty/solitaire`](https://github.com/AashishChakravarty/solitaire) | Google Solitaire (independent Klondike alternative) | Rejected — not Google's game |
 | [`bassdrum4/bored`](https://github.com/bassdrum4/bored) | 8 Ball Pool, Asteroids, Pong, Tetris | Lead found |
 | [`BenOg1/JZ3R0-Leening677`](https://github.com/BenOg1/JZ3R0-Leening677) | DOOM, Doge Miner, FNAF 1, FNAF 3, Geo Dash, Happy Wheels, Hollow Knight, Plants vs. Zombies, Run 3, Slither.io | Lead found |
-| [`bibhuticoder/snake.io`](https://github.com/bibhuticoder/snake.io) | Slither.io (single-player AI-snake alternative) | Imported (MIT) |
+| [`bibhuticoder/snake.io`](https://github.com/bibhuticoder/snake.io) | Slither.io (single-player AI-snake alternative) | Rejected — not the original multiplayer game |
 | [`chirag127/games`](https://github.com/chirag127/games) | 2048, Tetris, Tic Tac Toe | Lead found |
 | [`CoolDude2349/Offline-HTML-Games-Pack`](https://github.com/CoolDude2349/Offline-HTML-Games-Pack) | YoHoHo.io | Lead found |
 | [`dev-ananta/games`](https://github.com/dev-ananta/games) | PolyTrack | Lead found |
 | [`fluchive/solitaire`](https://github.com/fluchive/solitaire) | Google Solitaire | Lead found |
 | [`games-hosting/GameHub`](https://github.com/games-hosting/GameHub) | Undertale | Lead found |
 | [`GameXp404/File-GameHub`](https://github.com/GameXp404/File-GameHub) | 2048, Asteroids, Connect 4, Pong, Tetris, Tic Tac Toe | Lead found |
-| [`Gams-Offline/Gams`](https://github.com/Gams-Offline/Gams) | Hole.IO, Learn To Fly Idle, Learn to Fly 3 | Blocked |
-| [`genizy/fnaf`](https://github.com/genizy/fnaf) | FNAF 1, FNAF 3 | Blocked |
-| [`Hiberno/gameshub`](https://github.com/Hiberno/gameshub) | Drift Boss, FNAF 3, Funny Shooter 2, Google Baseball, Happy Wheels, Helix Jump, Snowball.io, Territorial.io, Vex 7, angry birds | Blocked, Lead found |
+| [`Gams-Offline/Gams`](https://github.com/Gams-Offline/Gams) | Burrito Bison, Hole.IO, Learn To Fly Idle, Learn to Fly 3 | Imported — Burrito Bison and Learn to Fly 3 originals imported; remaining titles are source candidates |
+| [`genizy/fnaf`](https://github.com/genizy/fnaf) | FNAF 1, FNAF 3 | Lead found — complete original game resource chunks identified; NOVA import still pending |
+| [`hilfig3r/lolshooter2`](https://github.com/hilfig3r/lolshooter2) | Funny Shooter 2 (GoGoMan v1.0.1 Unity WebGL) | Imported — original Unity loader, framework, WASM, data, and local SDK files copied into NOVA |
+| [`Hiberno/gameshub`](https://github.com/Hiberno/gameshub) | Drift Boss, FNAF 3, Funny Shooter 2, Google Baseball, Happy Wheels, Snowball.io, Territorial.io, Vex 7, angry birds | Lead found — exact file matches require build/runtime validation; some rows are wrappers with external assets |
 | [`HTML5GameArchive/gfiles`](https://github.com/HTML5GameArchive/gfiles) | 1v1.LOL, BTD 4, Cluster Rush, Crossy Road, DOOM, Friday Night Funkin, Run 3, Slither.io | Blocked, Lead found |
 | [`Jannes-Br/OfflineArcade`](https://github.com/Jannes-Br/OfflineArcade) | Escape Road 2 | Lead found |
 | [`jaredhuntersmith/zombies`](https://github.com/jaredhuntersmith/zombies) | COD Zombies | Blocked |
-| [`JeffreyHamilton6399/arcadia`](https://github.com/JeffreyHamilton6399/arcadia) | Geo Dash, Helix Jump, Run 3 (2D alternative) | Imported (MIT) |
+| [`JeffreyHamilton6399/arcadia`](https://github.com/JeffreyHamilton6399/arcadia) | Geo Dash, Helix Jump, Run 3 (2D alternative) | Rejected — lookalike builds, not the original games |
 | [`Kaushik-hub306/dropzone-royale`](https://github.com/Kaushik-hub306/dropzone-royale) | Fortnite (Geforce NOW) | No match found |
 | [`kunjgit/GameZone`](https://github.com/kunjgit/GameZone) | Chess.com | Lead found |
 | [`laparda14/Ragdoll-archers`](https://github.com/laparda14/Ragdoll-archers) | Ragdoll Archers | Blocked |
-| [`levxyca/doodle-jump`](https://github.com/levxyca/doodle-jump) | Doodle Jump (CSS-shape local alternative) | Imported (MIT) |
+| [`levxyca/doodle-jump`](https://github.com/levxyca/doodle-jump) | Doodle Jump (CSS-shape local alternative) | Rejected — not the original game |
 | [`linkingtechnologies/libre-arcade`](https://github.com/linkingtechnologies/libre-arcade) | Asteroids, Tic Tac Toe | Lead found |
-| [`ljy969/DEAL-OR-NO-DEAL`](https://github.com/ljy969/DEAL-OR-NO-DEAL) | Deal or No Deal (26-case independent recreation) | Imported (MIT) |
+| [`ljy969/DEAL-OR-NO-DEAL`](https://github.com/ljy969/DEAL-OR-NO-DEAL) | Deal or No Deal (26-case independent recreation) | Rejected — independent recreation, not the original game |
 | [`Lord1Egypt/offline-games`](https://github.com/Lord1Egypt/offline-games) | 2048, 8 Ball Pool, Tic Tac Toe | Lead found |
 | [`maomao1OvO1/maomao1OvO1.github.io`](https://github.com/maomao1OvO1/maomao1OvO1.github.io) | 2048 | Lead found |
 | [`md-abu-kayser/drive-mad`](https://github.com/md-abu-kayser/drive-mad) | Drive Mad (wrapper candidate) | Blocked — game WASM/data loaded from external OpenProcessing URLs |
@@ -46,7 +47,7 @@ This is a readable index of upstream repositories identified during the NOVA ori
 | [`sausi-7/games`](https://github.com/sausi-7/games) | Crossy Road | Lead found |
 | [`SoftbearStudios/kiomet`](https://github.com/SoftbearStudios/kiomet) | Kiomet | Blocked |
 | [`stahllll/simple-games`](https://github.com/stahllll/simple-games) | 2048, Asteroids, Connect 4, Doodle Jump, Pong, Tetris, Tic Tac Toe, Whack-a-Mole | Lead found |
-| [`theRealPadster/coffee-shop-game`](https://github.com/theRealPadster/coffee-shop-game) | Coffee Shop | Lead found |
+| [`theRealPadster/coffee-shop-game`](https://github.com/theRealPadster/coffee-shop-game) | Coffee Shop (independent reimplementation) | Rejected — not the NOVA target game |
 | [`Trickiy/Offline_html5`](https://github.com/Trickiy/Offline_html5) | 2048, Drive Mad, Google Snake Modded | Lead found |
 | [`tripplyons/pokeemerald-wasm`](https://github.com/tripplyons/pokeemerald-wasm) | Pokémon Emerald | Blocked |
 | [`wavde/games`](https://github.com/wavde/games) | 2048, Tic Tac Toe | Lead found |
@@ -54,10 +55,10 @@ This is a readable index of upstream repositories identified during the NOVA ori
 | [`yahayuta/mini_games`](https://github.com/yahayuta/mini_games) | 2048, Tetris | Lead found |
 | [`Zotronix/Krillion-Static`](https://github.com/Zotronix/Krillion-Static) | Krillion | Blocked |
 
-| [`nexu-io/opengame`](https://github.com/nexu-io/opengame) | 27 independent local game templates: vehicle physics, snowball arena, fruit merge, rhythm, zombie/horde survival, parkour, launch arcade, tower defense, car combat, ski runner, bike, obstacle course, drift racing, voxel sandbox, idle tycoon, dungeon action, boxing, and archery | Imported (Apache-2.0 repository; per-file provenance declares MIT; all 27 local dependency scans passed) |
-| [`henshmi/Classic-Pool-Game`](https://github.com/henshmi/Classic-Pool-Game) | 8 Ball Pool alternative | Imported (MIT; Bossa Antigua CC BY 3.0 attribution preserved) |
-| [`dsidxavekko/openhole`](https://github.com/dsidxavekko/openhole) | Hole.IO alternative | Imported (MIT; Kenney CC0 models; Rubik SIL OFL 1.1; Godot Web export and headless tests passed) |
-| [`MohamedGamil/terra`](https://github.com/MohamedGamil/terra) | Territorial.io alternative | Imported (MIT; Vite static build and combat/diplomacy/progression tests passed) |
+| [`nexu-io/opengame`](https://github.com/nexu-io/opengame) | 27 independent local game templates mapped to NOVA titles | Rejected — genre lookalikes, not the original NOVA games; removed from nova-8 |
+| [`henshmi/Classic-Pool-Game`](https://github.com/henshmi/Classic-Pool-Game) | 8 Ball Pool alternative | Rejected — not Miniclip's original game |
+| [`dsidxavekko/openhole`](https://github.com/dsidxavekko/openhole) | Hole.IO alternative | Rejected — not Voodoo's original game |
+| [`MohamedGamil/terra`](https://github.com/MohamedGamil/terra) | Territorial.io alternative | Rejected — not the original Territorial.io game |
 
 ## Original-game import standard
 
