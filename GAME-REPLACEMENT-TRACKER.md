@@ -9,8 +9,8 @@ _Last updated: 17 December 2026_
 | Collection metric | Count |
 |:--|--:|
 | Total games tracked | **108** |
-| Already local in NOVA | **57** |
-| Still needing a replacement | **51** |
+| Already local in NOVA | **45** |
+| Still needing a replacement | **63** |
 | Games with at least one source lead | **55** |
 | Games without a recorded source lead | **7** |
 | Candidate builds verified by file inspection | **0** |
@@ -34,7 +34,7 @@ _Last updated: 17 December 2026_
 ## Research standards
 
 1. Each NOVA game appears once in the collection inventory. Gifted calendar games are included as separate entries.
-2. Every repository audit must compare against all **51 games still needing replacements**—both regular NOVA games and Gifted games.
+2. Every repository audit must compare against all **63 games still needing replacements**—both regular NOVA games and Gifted games.
 3. Record alternate repositories and paths on the existing game entry; do not inflate unique-game totals.
 4. Filename and folder matches are leads only. Confirm game identity and inspect required files before marking a candidate verified. Similar-looking games and independent reimplementations are not replacements.
 5. Mark a replacement **Offline verified** only after a successful local test that does not depend on the original hosted game site.
