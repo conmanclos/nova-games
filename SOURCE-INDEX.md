@@ -13,15 +13,15 @@ This is a readable index of upstream repositories identified during the NOVA ori
 |:--|:--|:--|
 | [`angrybirdsjs/angrybirdsjs.github.io`](https://github.com/angrybirdsjs/angrybirdsjs.github.io) | angry birds (independent recreation) | Rejected — not the original Rovio game |
 | [`AashishChakravarty/solitaire`](https://github.com/AashishChakravarty/solitaire) | Google Solitaire (independent Klondike alternative) | Rejected — not Google's game |
-| [`bassdrum4/bored`](https://github.com/bassdrum4/bored) | 8 Ball Pool, Asteroids, Pong, Tetris | Lead found |
+| [`bassdrum4/bored`](https://github.com/bassdrum4/bored) | 8 Ball Pool, Asteroids, Pong, Tetris | Rejected generic game clones; 8 Ball Pool identity still unverified |
 | [`BenOg1/JZ3R0-Leening677`](https://github.com/BenOg1/JZ3R0-Leening677) | DOOM, Doge Miner, FNAF 1, FNAF 3, Geo Dash, Happy Wheels, Hollow Knight, Plants vs. Zombies, Run 3, Slither.io | Lead found |
 | [`bibhuticoder/snake.io`](https://github.com/bibhuticoder/snake.io) | Slither.io (single-player AI-snake alternative) | Rejected — not the original multiplayer game |
-| [`chirag127/games`](https://github.com/chirag127/games) | 2048, Tetris, Tic Tac Toe | Lead found |
+| [`chirag127/games`](https://github.com/chirag127/games) | 2048, Tetris, Tic Tac Toe | Rejected — independent implementations, not original game builds |
 | [`CoolDude2349/Offline-HTML-Games-Pack`](https://github.com/CoolDude2349/Offline-HTML-Games-Pack) | YoHoHo.io | Lead found |
 | [`dev-ananta/games`](https://github.com/dev-ananta/games) | PolyTrack | Lead found |
 | [`fluchive/solitaire`](https://github.com/fluchive/solitaire) | Google Solitaire | Lead found |
 | [`games-hosting/GameHub`](https://github.com/games-hosting/GameHub) | Undertale | Lead found |
-| [`GameXp404/File-GameHub`](https://github.com/GameXp404/File-GameHub) | 2048, Asteroids, Connect 4, Pong, Tetris, Tic Tac Toe | Lead found |
+| [`GameXp404/File-GameHub`](https://github.com/GameXp404/File-GameHub) | 2048, Asteroids, Connect 4, Pong, Tetris, Tic Tac Toe | Rejected — generic independent implementations, not original game builds |
 | [`Gams-Offline/Gams`](https://github.com/Gams-Offline/Gams) | Burrito Bison, Hole.IO, Learn To Fly Idle, Learn to Fly 3 | Imported — all four original builds imported into NOVA; runtime testing pending |
 | [`genizy/google-doodles`](https://github.com/genizy/google-doodles) | Google Doodle Baseball original assets (`baseball/`) | Imported — original Doodle assets copied locally from pinned commit 40ec0a87ee9f32365afcf40edc257ae8afacde26 |
 | [`genizy/fnaf`](https://github.com/genizy/fnaf) | FNAF 1, FNAF 3 | Lead found — complete original game resource chunks identified; NOVA import still pending |
@@ -35,25 +35,25 @@ This is a readable index of upstream repositories identified during the NOVA ori
 | [`kunjgit/GameZone`](https://github.com/kunjgit/GameZone) | Chess.com | Lead found |
 | [`laparda14/Ragdoll-archers`](https://github.com/laparda14/Ragdoll-archers) | Ragdoll Archers | Blocked |
 | [`levxyca/doodle-jump`](https://github.com/levxyca/doodle-jump) | Doodle Jump (CSS-shape local alternative) | Rejected — not the original game |
-| [`linkingtechnologies/libre-arcade`](https://github.com/linkingtechnologies/libre-arcade) | Asteroids, Tic Tac Toe | Lead found |
+| [`linkingtechnologies/libre-arcade`](https://github.com/linkingtechnologies/libre-arcade) | Asteroids, Tic Tac Toe | Rejected — independent generic implementations, not original game builds |
 | [`ljy969/DEAL-OR-NO-DEAL`](https://github.com/ljy969/DEAL-OR-NO-DEAL) | Deal or No Deal (26-case independent recreation) | Rejected — independent recreation, not the original game |
-| [`Lord1Egypt/offline-games`](https://github.com/Lord1Egypt/offline-games) | 2048, 8 Ball Pool, Tic Tac Toe | Lead found |
+| [`Lord1Egypt/offline-games`](https://github.com/Lord1Egypt/offline-games) | 2048, 8 Ball Pool, Tic Tac Toe | Rejected generic implementations; exact 8 Ball Pool identity not verified |
 | [`maomao1OvO1/maomao1OvO1.github.io`](https://github.com/maomao1OvO1/maomao1OvO1.github.io) | 2048 | Lead found |
 | [`md-abu-kayser/drive-mad`](https://github.com/md-abu-kayser/drive-mad) | Drive Mad (wrapper candidate) | Blocked — game WASM/data loaded from external OpenProcessing URLs |
 | [`nearbycoder/hapless-wheels`](https://github.com/nearbycoder/hapless-wheels) | Happy Wheels | Blocked |
 | [`pmaxhogan/pixel-shooter`](https://github.com/pmaxhogan/pixel-shooter) | Pixel Shooter (server-based alternative; exact identity unverified) | Blocked — AGPL-3.0; Node WebSocket server required |
 | [`NiharA17/17-0-game`](https://github.com/NiharA17/17-0-game) | 17-0 | Blocked |
-| [`saiuttejr/GameBox`](https://github.com/saiuttejr/GameBox) | 2048, Connect 4, Tetris, Tic Tac Toe, Whack-a-Mole | Lead found |
+| [`saiuttejr/GameBox`](https://github.com/saiuttejr/GameBox) | 2048, Connect 4, Tetris, Tic Tac Toe, Whack-a-Mole | Rejected — generic independent implementations, not original game builds |
 | [`sathviktn/Guess-The-Price`](https://github.com/sathviktn/Guess-The-Price) | Guess the Price | Blocked |
 | [`sausi-7/games`](https://github.com/sausi-7/games) | Crossy Road (independent clone) | Rejected — not the original Hipster Whale game |
 | [`SoftbearStudios/kiomet`](https://github.com/SoftbearStudios/kiomet) | Kiomet | Blocked |
-| [`stahllll/simple-games`](https://github.com/stahllll/simple-games) | 2048, Asteroids, Connect 4, Doodle Jump, Pong, Tetris, Tic Tac Toe, Whack-a-Mole | Lead found |
+| [`stahllll/simple-games`](https://github.com/stahllll/simple-games) | 2048, Asteroids, Connect 4, Doodle Jump, Pong, Tetris, Tic Tac Toe, Whack-a-Mole | Rejected — generic independent implementations, not original game builds |
 | [`theRealPadster/coffee-shop-game`](https://github.com/theRealPadster/coffee-shop-game) | Coffee Shop (independent reimplementation) | Rejected — not the NOVA target game |
-| [`Trickiy/Offline_html5`](https://github.com/Trickiy/Offline_html5) | 2048, Drive Mad, Google Snake Modded | Lead found |
+| [`Trickiy/Offline_html5`](https://github.com/Trickiy/Offline_html5) | 2048, Drive Mad, Google Snake Modded | Rejected — independent alternatives, not the original named games |
 | [`tripplyons/pokeemerald-wasm`](https://github.com/tripplyons/pokeemerald-wasm) | Pokémon Emerald | Blocked |
-| [`wavde/games`](https://github.com/wavde/games) | 2048, Tic Tac Toe | Lead found |
+| [`wavde/games`](https://github.com/wavde/games) | 2048, Tic Tac Toe | Rejected — generic independent implementations, not original game builds |
 | [`XxFluffyAsherxX/Eaglercraft-1.12.2`](https://github.com/XxFluffyAsherxX/Eaglercraft-1.12.2) | Minecraft 1.12.2 Void | Lead found |
-| [`yahayuta/mini_games`](https://github.com/yahayuta/mini_games) | 2048, Tetris | Lead found |
+| [`yahayuta/mini_games`](https://github.com/yahayuta/mini_games) | 2048, Tetris | Rejected — generic independent implementations, not original game builds |
 | [`Zotronix/Krillion-Static`](https://github.com/Zotronix/Krillion-Static) | Krillion | Blocked |
 
 | [`nexu-io/opengame`](https://github.com/nexu-io/opengame) | 27 independent local game templates mapped to NOVA titles | Rejected — genre lookalikes, not the original NOVA games; removed from nova-8 |
