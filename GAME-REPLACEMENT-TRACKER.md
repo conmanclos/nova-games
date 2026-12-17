@@ -9,12 +9,12 @@ _Last updated: 17 December 2026_
 | Collection metric | Count |
 |:--|--:|
 | Total games tracked | **108** |
-| Already local in NOVA | **48** |
-| Still needing a replacement | **60** |
+| Already local in NOVA | **52** |
+| Still needing a replacement | **56** |
 | Games with at least one source lead | **55** |
 | Games without a recorded source lead | **7** |
 | Candidate builds verified by file inspection | **0** |
-| Imported game builds (runtime testing pending) | **5** |
+| Imported game builds (runtime testing pending) | **9** |
 | Replacements tested and confirmed playable (local or online) | **0** |
 
 **Import policy update (17 December 2026):** The user has confirmed that required permissions are handled for this project. Do not block a game import because an upstream repository lacks a LICENSE file or because third-party asset notices exist. Preserve source attribution and notices, but focus on obtaining the actual original game files and resolving technical dependencies. Historical licensing notes below are audit history, not active reasons to substitute another game.
@@ -34,7 +34,7 @@ _Last updated: 17 December 2026_
 ## Research standards
 
 1. Each NOVA game appears once in the collection inventory. Gifted calendar games are included as separate entries.
-2. Every repository audit must compare against all **60 games still needing replacements**—both regular NOVA games and Gifted games.
+2. Every repository audit must compare against all **56 games still needing replacements**—both regular NOVA games and Gifted games.
 3. Record alternate repositories and paths on the existing game entry; do not inflate unique-game totals.
 4. Filename and folder matches are leads only. Confirm game identity and inspect required files before marking a candidate verified. Similar-looking games and independent reimplementations are not replacements.
 5. Mark a replacement **Offline verified** only after a successful local test that does not depend on the original hosted game site.
@@ -57,7 +57,7 @@ A local NOVA path does not, by itself, prove that every dependency works. Online
 | Super Liquid Soccer | Main library | `https://main.nova-7.pages.dev/website/games/super-liquid-soccer/` | Local NOVA build | Already local | Existing local game folder/build |
 | Google Solitaire | Main library | `https://www.google.com/logos/fnbx/solitaire/standalone.4.html?hl=vi&origin=www.google.com` | Hosted / external | Lead found | Candidate repository fluchive/solitaire describes a Google Solitaire offline scrape and includes `standalone.html`; exact identity/build, required files, and offline behavior still need inspection. |
 | Wrestle Bros | Main library | `https://main.nova-7.pages.dev/website/games/wrestle-bros/` | Local NOVA build | Already local | Existing local game folder/build |
-| FNAF 1 | Main library | `https://run3.io/popgame/fnaf/fnaf1/` | Hosted / external | Lead found | The NOVA local wrapper was incomplete: it referenced split `resources.zip` archives that were not present in the folder. The incomplete local wrapper has been removed; keep the real hosted destination until all original resource chunks are imported. |
+| FNAF 1 | Main library | `website/games/fnaf-1/` | Local NOVA build | Imported | Original single-file FNAF 1 game imported from `Hiberno/gameshub/offline/fnaf.html` (19.6 MB); complete game file stored locally. Runtime/gameplay testing pending. |
 | Baseball Bros | Main library | `https://main.nova-7.pages.dev/website/games/baseball-bros/` | Local NOVA build | Already local | Existing local game folder/build |
 | angry birds | Main library | — | No verified original build | Lead found | The prior imported build was an independent clone/reimplementation, not the named original game. It has been removed from NOVA and is not counted as a replacement. |
 | Hollow Knight | Main library | `https://unblockedgames88.gitlab.io/h2/hollow-knight/` | Hosted / external | Lead found | Filename match in BenOg1/JZ3R0-Leening677: `hollow-knight.html`; game identity, required files, and offline operation not verified. |
@@ -90,7 +90,7 @@ A local NOVA path does not, by itself, prove that every dependency works. Online
 | Jetpack Joyride | Main library | `https://main.nova-7.pages.dev/website/games/jetpack-joyride/` | Local NOVA build | Already local | Existing local game folder/build |
 | DOOM | Main library | `https://arcader.com/roms/doom.html` | Hosted / external | Lead found | Filename matches in BenOg1/JZ3R0-Leening677 (`doom.html`) and folder matches in HTML5GameArchive/gfiles and Trickiy/Offline_html5 (`games/doom/index.html`); required files and offline operation not verified. |
 | FNAF 2 | Main library | `https://main.nova-7.pages.dev/website/games/fnaf-2/` | Local NOVA build | Already local | Existing local game folder/build |
-| FNAF 3 | Main library | `https://sussygamedeveloper.github.io/fnaf3/` | Hosted / external | Lead found | The NOVA local wrapper was incomplete: it referenced split `resources.zip` archives that were not present in the folder. The incomplete local wrapper has been removed; keep the real hosted destination until all original resource chunks are imported. |
+| FNAF 3 | Main library | `website/games/fnaf-3/` | Local NOVA build | Imported | Original single-file FNAF 3 game imported from `Hiberno/gameshub/offline/fnaf3.html` (26.3 MB), split into three local chunks under the static-host file-size limit and reconstructed with `srcdoc`. Runtime/gameplay testing pending. |
 | Run 3 | Main library | `https://run3.io/` | Hosted / external | Lead found | The prior NOVA `run3/` folder was a 2D runner reimplementation, not the original 3D Run 3 game; that substitute has been removed. Continue sourcing the original 3D game build. |
 | Subway Surfers: San Francisco | Main library | `https://main.nova-7.pages.dev/website/games/subway-surfers/` | Local NOVA build | Already local | Existing local game folder/build |
 | Survivor.io | Main library | `https://html5.gamedistribution.com/rvvASMiM/f1c451e586c04b4c8cba01b0c50d9090/index.html` | Hosted / external | Blocked | Full Unity WebGL clone/build lead: webunity/webgl_game2d_survivorIO_clone contains local `index.html`, loader, framework, 40 MB data, and 23 MB WASM. No LICENSE file found; do not reuse until rights are established. |
@@ -121,7 +121,7 @@ A local NOVA path does not, by itself, prove that every dependency works. Online
 | Online Soccer M. | Main library | `https://www.onlinesoccermanager.com/` | Hosted / external | Lead found | Self-hosted alternative: delight-im/OpenSoccer is a complete online football-manager game under GPL-3.0, with PHP source, MySQL schema/data, and documented cron jobs. It is not the commercial OSM game; it requires a PHP/MySQL server and scheduled tasks. |
 | Paper.io 2 | Main library | `https://main.nova-7.pages.dev/website/games/paper-2-io/` | Local NOVA build | Already local | Existing local game folder/build |
 | Pixel Shooter | Main library | `https://ubgwtf.gitlab.io/pixel-shooter/` | Hosted / external | Blocked | `pmaxhogan/pixel-shooter` contains a browser client, maps, AI, and Node WebSocket server under AGPL-3.0. It requires a separate running server and AGPL source-offer compliance; exact identity with NOVA's UBG Pixel Shooter is not established, so it is not imported. |
-| Google Baseball | Main library | `https://doodlebaseball.io/game/doodle-baseball/?v1` | Hosted / external | Lead found | Filename match in Hiberno/gameshub: `offline/googlebaseball.html`; game identity, required files, and offline operation not verified. |
+| Google Baseball | Main library | `website/games/google-baseball/` | Local NOVA build | Imported | Original Google Doodle Baseball game imported from `Hiberno/gameshub/offline/googlebaseball.html`; all original `genizy/google-doodles/baseball/` assets are local and the base URL is rewritten to the local asset folder. Runtime/gameplay testing pending. |
 | Deal or No Deal | Main library | — | No verified original build | No match found | The prior imported build was an independent clone/reimplementation, not the named original game. It has been removed from NOVA and is not counted as a replacement. |
 | Slither.io | Main library | — | No verified original build | Lead found | The prior imported build was an independent clone/reimplementation, not the named original game. It has been removed from NOVA and is not counted as a replacement. |
 | Smash Karts | Main library | `https://smashkarts.io/` | Hosted / external | Blocked | Complete Unity WebGL client assets exist in 55gms/assets (`misc/smashkarts/Build/`: multiple WASM/data chunks, framework, loader, and StreamingAssets). The current wrapper index still points to an external host, and the assets repository has no game-asset license; multiplayer/auth services also remain. Do not redistribute without permission. |
@@ -130,7 +130,7 @@ A local NOVA path does not, by itself, prove that every dependency works. Online
 | Supply Chain Idle | Main library | `https://chat.kongregate.com/gamez/0027/1653/live/index.html` | Hosted / external | Blocked | Exact-title alternative source in khalecl/supply-chain-idle contains a complete React/Three.js 3D management game and local GLB models, but its README describes a different MVP simulation rather than the original Kongregate game, and the repository has no LICENSE. Do not reuse without permission; not verified as the same game. |
 | Retro Bowl | Main library | `https://main.nova-7.pages.dev/website/games/retro-bowl/` | Local NOVA build | Already local | Existing local game folder/build |
 | Kiomet | Main library | `https://kiomet.com` | Hosted / external | Lead found | Official source repository SoftbearStudios/kiomet includes Rust client, common game logic, server, assets, and AGPL-3.0 license. README documents a self-hosted browser build (`trunk` WebAssembly client + Rust server); setup currently warns its downloaded Makefiles need debugging. It is online multiplayer, and the open-source client is prohibited from connecting to official servers; self-hosting is required. |
-| Vex 7 | Main library | `https://vex7.gitlab.io/file/` | Hosted / external | Lead found | Filename matches in Hiberno/gameshub (`offline/vex7.htm`) and sslightly/Html5-games (`Vex 7.html`); game identity, required files, and offline operation not verified. |
+| Vex 7 | Main library | `website/games/vex-7/` | Local NOVA build | Imported | Original Vex 7 single-file game imported from `Hiberno/gameshub/offline/vex7.htm` (14.8 MB). Runtime/gameplay testing pending. |
 | Happy Wheels | Main library | `https://html5.gamedistribution.com/55084fdaacba49cbaeeead2464733b72/` | Hosted / external | Lead found | Filename matches in BenOg1/JZ3R0-Leening677 (`happywheels.html`) and Hiberno/gameshub; required files and offline operation not verified. |
 | Google Snake Modded | Main library | `https://googlesnakemods.com/v/current/` | Hosted / external | Lead found | Possible Google Snake title/alias match in Trickiy/Offline_html5: `games/googlesnake/index.html`; whether it matches NOVA's modded version is unverified. |
 | Idle Startup Tycoon | Main library | `https://www.mortgagecalculator.org/money-games/idle-startup-tycoon/` | Hosted / external | Blocked | Complete local game folder found in MarkoVityk/Osmium (`g/load/idle-startup-tycoon/`): 826 KB game.js, local audio, textures, fonts, CSS, HTML, and SDK files. Repository LICENSE explicitly marks original code All Rights Reserved and prohibits copying, modifying, distributing, or deploying without written permission. |
