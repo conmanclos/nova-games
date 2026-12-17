@@ -22,7 +22,7 @@ This is a readable index of upstream repositories identified during the NOVA ori
 | [`fluchive/solitaire`](https://github.com/fluchive/solitaire) | Google Solitaire | Lead found |
 | [`games-hosting/GameHub`](https://github.com/games-hosting/GameHub) | Undertale | Lead found |
 | [`GameXp404/File-GameHub`](https://github.com/GameXp404/File-GameHub) | 2048, Asteroids, Connect 4, Pong, Tetris, Tic Tac Toe | Lead found |
-| [`Gams-Offline/Gams`](https://github.com/Gams-Offline/Gams) | Burrito Bison, Hole.IO, Learn To Fly Idle, Learn to Fly 3 | Imported — Burrito Bison and Learn to Fly 3 originals imported; remaining titles are source candidates |
+| [`Gams-Offline/Gams`](https://github.com/Gams-Offline/Gams) | Burrito Bison, Hole.IO, Learn To Fly Idle, Learn to Fly 3 | Imported — all four original builds imported into NOVA; runtime testing pending |
 | [`genizy/fnaf`](https://github.com/genizy/fnaf) | FNAF 1, FNAF 3 | Lead found — complete original game resource chunks identified; NOVA import still pending |
 | [`hilfig3r/lolshooter2`](https://github.com/hilfig3r/lolshooter2) | Funny Shooter 2 (GoGoMan v1.0.1 Unity WebGL) | Imported — original Unity loader, framework, WASM, data, and local SDK files copied into NOVA |
 | [`Hiberno/gameshub`](https://github.com/Hiberno/gameshub) | Drift Boss, FNAF 3, Funny Shooter 2, Google Baseball, Happy Wheels, Snowball.io, Territorial.io, Vex 7, angry birds | Lead found — exact file matches require build/runtime validation; some rows are wrappers with external assets |
@@ -89,4 +89,4 @@ The following imports were independent alternatives or incomplete wrappers, not 
 
 ## Confirmed original imports
 
-- Gams-Offline/Gams (https://github.com/Gams-Offline/Gams): Burrito Bison (g/g/burritobison/) and Learn to Fly 3 (g/learntofly3.html, g/g/Ruffle/swfs/learntofly3/) are imported into NOVA with their actual game payloads and required runtimes. Runtime testing is pending.
+- Gams-Offline/Gams (https://github.com/Gams-Offline/Gams): Burrito Bison (g/g/burritobison/), Hole.IO (g/holeio.html), Learn To Fly Idle (g/learntoflyidle.html and g/g/Ruffle/swfs/learntoflyidle.js), and Learn to Fly 3 (g/learntofly3.html and g/g/Ruffle/swfs/learntofly3/) are imported into NOVA with their actual game payloads and required runtimes. Runtime testing is pending.
