@@ -1,8 +1,8 @@
 # NOVA Game Replacement Tracker
 
-> **Objective:** Find a complete, legally usable replacement for every game in NOVA. A replacement may be hosted locally or launched online through NOVA's browser/proxy; offline operation is optional, not a requirement.
+> **Objective:** Obtain the actual original game builds for every NOVA title and make them launch through NOVA. Local hosting is preferred; online launch through NOVA's browser/proxy is acceptable when a complete local build is not available. Do not substitute clones, genre lookalikes, or unrelated reimplementations.
 
-_Last updated: 16 December 2026_
+_Last updated: 17 December 2026_
 
 ## Dashboard
 
@@ -17,7 +17,7 @@ _Last updated: 16 December 2026_
 | Imported game builds (runtime testing pending) | **16** |
 | Replacements tested and confirmed playable (local or online) | **0** |
 
-**Current result:** 13 distinct games have been imported into NOVA on `nova-games-local`: six main-library titles and seven Gifted titles. Of the remaining 65 games, 58 have at least one possible source lead. Four other builds have passed file-level inspection but remain blocked pending redistribution permission. The 13 imports have not yet been runtime-tested, so no replacement is marked playable verified. Online-hosted games remain acceptable when the launch path is reliable.
+**Import policy update (17 December 2026):** The user has confirmed that required permissions are handled for this project. Do not block a game import because an upstream repository lacks a LICENSE file or because third-party asset notices exist. Preserve source attribution and notices, but focus on obtaining the actual original game files and resolving technical dependencies. Historical licensing notes below are audit history, not active reasons to substitute another game.
 
 ## Status guide
 
@@ -28,7 +28,7 @@ _Last updated: 16 December 2026_
 | **Lead found** | A filename, folder, or possible title match exists; identity and functionality remain unverified. |
 | **Candidate verified** | The game identity and expected files have been checked. Offline operation is not yet proven. |
 | **Playable verified** | The game was successfully launched and played through NOVA, whether locally hosted or online. |
-| **Blocked** | A candidate exists but cannot currently be used because of missing files, dependencies, licensing, or another blocker. |
+| **Blocked** | A candidate exists but cannot currently be used because required game files are missing or a technical/runtime dependency prevents launch. Licensing uncertainty is not an active blocker for this project. |
 | **No match found** | Research was performed but no suitable candidate was located. |
 
 ## Research standards
@@ -36,9 +36,9 @@ _Last updated: 16 December 2026_
 1. Each NOVA game appears once in the collection inventory. Gifted calendar games are included as separate entries.
 2. Every repository audit must compare against all **62 games still needing replacements**—both regular NOVA games and Gifted games.
 3. Record alternate repositories and paths on the existing game entry; do not inflate unique-game totals.
-4. Filename and folder matches are leads only. Confirm game identity and inspect required files before marking a candidate verified.
+4. Filename and folder matches are leads only. Confirm game identity and inspect required files before marking a candidate verified. Similar-looking games and independent reimplementations are not replacements.
 5. Mark a replacement **Offline verified** only after a successful local test that does not depend on the original hosted game site.
-6. Preserve repository links and exact paths so findings can be revisited.
+6. Preserve repository links and exact paths so findings can be revisited. Record upstream notices for attribution, but do not stop imports over licensing uncertainty.
 
 ## Collection inventory
 
@@ -49,7 +49,7 @@ A local NOVA path does not, by itself, prove that every dependency works. Online
 | Game | Collection | Current NOVA URL / path | Current setup | Status | Notes |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Nova Eaglercraft | Main library | `https://main.nova-7.pages.dev/website/games/nova-eaglercraft/` | Local NOVA build | Already local | Existing local game folder/build |
-| Burrito Bison | Main library | `https://burritobisononline.gitlab.io/file/` | Hosted / external | Blocked | Candidate repository `Gams-Offline/Gams`: `g/g/burritobison/burritobison.html` plus bundled Unity data/loader files. Complete game-specific build files inspected; offline behavior not independently tested. No root LICENSE or repository-wide license grant was found for Gams-Offline/Gams, and redistribution permission for the original game build; do not bundle without authorization. |
+| Burrito Bison | Main library | `website/games/burrito-bison/burritobison.html` | Local NOVA build | Imported | Original Burrito Bison Unity WebGL build imported from `Gams-Offline/Gams` (`g/g/burritobison/`), including game HTML, both code chunks, framework, memory, and both data chunks. Runtime/gameplay testing pending. |
 | Escape Road 2 | Main library | `https://azgames.io/escape-road-2.embed` | Hosted / external | Lead found | Possible folder-name/franchise match in Jannes-Br/OfflineArcade (`games/escape-road/`) and exact filename match in sslightly/Html5-games (`escape_road_2.html`); game identity, required files, and offline operation not verified. |
 | Equinox | Main library | `https://equinox.space/` | Hosted / external | Lead found | Possible title/source match: Axcezz/Equinox is a solar-system MMORPG, but it is a full-stack Next.js/Prisma/PostgreSQL app with account/server dependencies and no repository license found; not a self-contained offline build. |
 | Basket Bros | Main library | `https://main.nova-7.pages.dev/website/games/basket-bros/` | Local NOVA build | Already local | Existing local game folder/build |
@@ -81,7 +81,7 @@ A local NOVA path does not, by itself, prove that every dependency works. Online
 | Tunnel Rush 2 | Main library | `https://main.nova-7.pages.dev/website/games/tunnel-rush-2/` | Local NOVA build | Already local | Existing local game folder/build |
 | Minecraft Classic | Main library | `https://classic.minecraft.net` | Hosted / external | Blocked | SajagIN/minecraft-classic contains an almost-original archived codebase and local assets, but its README explicitly says the repository owner claims no rights to the original Minecraft project. The MIT license covers the author's contributions, not Mojang's game/code/assets. Do not redistribute without permission. |
 | Learn to Fly | Main library | `https://main.nova-7.pages.dev/website/games/learn-to-fly/` | Local NOVA build | Already local | Existing local game folder/build |
-| Learn to Fly 3 | Main library | `https://www.gameflare.com/embed/learn-to-fly-3/` | Hosted / external | Blocked | Candidate repository `Gams-Offline/Gams`: `g/learntofly3.html` plus bundled `data1.js`/`data2.js` and local Ruffle player. Wrapper and required local data paths inspected; offline behavior not independently tested. No root LICENSE or repository-wide license grant was found for Gams-Offline/Gams, and redistribution permission for the original game/SWF assets; do not bundle without authorization. |
+| Learn to Fly 3 | Main library | `website/games/learn-to-fly-3/` | Local NOVA build | Imported | Original Learn to Fly 3 SWF game data imported from `Gams-Offline/Gams` (`g/learntofly3.html`, `g/g/Ruffle/swfs/learntofly3/`) with both embedded data chunks and local Ruffle runtime files. Runtime/gameplay testing pending. |
 | YoHoHo.io | Main library | `https://yohoho.io/` | Hosted / external | Lead found | Filename match in CoolDude2349/Offline-HTML-Games-Pack: `offline/yohoho-io.html`; game identity, required files, and offline operation not verified. |
 | Time Shooter 2 | Main library | `https://main.nova-7.pages.dev/website/games/time-shooter-2/` | Local NOVA build | Already local | Existing local game folder/build |
 | Time Shooter 3: SWAT | Main library | `https://main.nova-7.pages.dev/website/games/time-shooter-3/` | Local NOVA build | Already local | Existing local game folder/build |
@@ -91,7 +91,7 @@ A local NOVA path does not, by itself, prove that every dependency works. Online
 | DOOM | Main library | `https://arcader.com/roms/doom.html` | Hosted / external | Lead found | Filename matches in BenOg1/JZ3R0-Leening677 (`doom.html`) and folder matches in HTML5GameArchive/gfiles and Trickiy/Offline_html5 (`games/doom/index.html`); required files and offline operation not verified. |
 | FNAF 2 | Main library | `https://main.nova-7.pages.dev/website/games/fnaf-2/` | Local NOVA build | Already local | Existing local game folder/build |
 | FNAF 3 | Main library | `https://sussygamedeveloper.github.io/fnaf3/` | Hosted / external | Lead found | Filename matches in BenOg1/JZ3R0-Leening677 (`fnaf-3.html`), Hiberno/gameshub, and mtreasur0133-tech/gnmath-html-games; exact version, required files, and offline operation not verified. |
-| Run 3 | Main library | `website/games/run3/` | Local NOVA build | Imported | Imported from `JeffreyHamilton6399/arcadia` (`games/run3/index.html`, MIT). Single-file 2D endless space runner with double-jump, obstacles, distance/speed scaling, and localStorage best score; no external dependencies. It is a local runner alternative, not the original 3D Run 3 game. Runtime/gameplay pending. |
+| Run 3 | Main library | `https://run3.io/` | Hosted / external | Lead found | The prior NOVA `run3/` folder was a 2D runner reimplementation, not the original 3D Run 3 game; that substitute has been removed. Continue sourcing the original 3D game build. |
 | Subway Surfers: San Francisco | Main library | `https://main.nova-7.pages.dev/website/games/subway-surfers/` | Local NOVA build | Already local | Existing local game folder/build |
 | Survivor.io | Main library | `https://html5.gamedistribution.com/rvvASMiM/f1c451e586c04b4c8cba01b0c50d9090/index.html` | Hosted / external | Blocked | Full Unity WebGL clone/build lead: webunity/webgl_game2d_survivorIO_clone contains local `index.html`, loader, framework, 40 MB data, and 23 MB WASM. No LICENSE file found; do not reuse until rights are established. |
 | Slope | Main library | `https://main.nova-7.pages.dev/website/games/slope/` | Local NOVA build | Already local | Existing local game folder/build |
