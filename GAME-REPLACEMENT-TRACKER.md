@@ -9,12 +9,12 @@ _Last updated: 17 December 2026_
 | Collection metric | Count |
 |:--|--:|
 | Total games tracked | **108** |
-| Already local in NOVA | **53** |
-| Still needing a replacement | **55** |
+| Already local in NOVA | **55** |
+| Still needing a replacement | **53** |
 | Games with at least one source lead | **55** |
 | Games without a recorded source lead | **7** |
 | Candidate builds verified by file inspection | **0** |
-| Imported game builds (runtime testing pending) | **10** |
+| Imported game builds (runtime testing pending) | **12** |
 | Replacements tested and confirmed playable (local or online) | **0** |
 
 **Import policy update (17 December 2026):** The user has confirmed that required permissions are handled for this project. Do not block a game import because an upstream repository lacks a LICENSE file or because third-party asset notices exist. Preserve source attribution and notices, but focus on obtaining the actual original game files and resolving technical dependencies. Historical licensing notes below are audit history, not active reasons to substitute another game.
@@ -34,7 +34,7 @@ _Last updated: 17 December 2026_
 ## Research standards
 
 1. Each NOVA game appears once in the collection inventory. Gifted calendar games are included as separate entries.
-2. Every repository audit must compare against all **55 games still needing replacements**—both regular NOVA games and Gifted games.
+2. Every repository audit must compare against all **53 games still needing replacements**—both regular NOVA games and Gifted games.
 3. Record alternate repositories and paths on the existing game entry; do not inflate unique-game totals.
 4. Filename and folder matches are leads only. Confirm game identity and inspect required files before marking a candidate verified. Similar-looking games and independent reimplementations are not replacements.
 5. Mark a replacement **Offline verified** only after a successful local test that does not depend on the original hosted game site.
@@ -59,7 +59,7 @@ A local NOVA path does not, by itself, prove that every dependency works. Online
 | Wrestle Bros | Main library | `https://main.nova-7.pages.dev/website/games/wrestle-bros/` | Local NOVA build | Already local | Existing local game folder/build |
 | FNAF 1 | Main library | `website/games/fnaf-1/` | Local NOVA build | Imported | Original single-file FNAF 1 game imported from `Hiberno/gameshub/offline/fnaf.html` (19.6 MB); complete game file stored locally. Runtime/gameplay testing pending. |
 | Baseball Bros | Main library | `https://main.nova-7.pages.dev/website/games/baseball-bros/` | Local NOVA build | Already local | Existing local game folder/build |
-| angry birds | Main library | — | No verified original build | Lead found | The prior imported build was an independent clone/reimplementation, not the named original game. It has been removed from NOVA and is not counted as a replacement. |
+| angry birds | Main library | `website/games/angry-birds/` | Local NOVA build | Imported | Original Angry Birds Unity WebGL game imported from `Hiberno/gameshub/offline/angrybirds.html`; embedded Unity data, WASM, framework, and manifest are included in the single-file archive. Runtime/gameplay testing pending. |
 | Hollow Knight | Main library | `https://unblockedgames88.gitlab.io/h2/hollow-knight/` | Hosted / external | Lead found | Filename match in BenOg1/JZ3R0-Leening677: `hollow-knight.html`; game identity, required files, and offline operation not verified. |
 | COD Zombies | Main library | `https://db.duck.theducklair.com/html/cod_zombies_portable/` | Hosted / external | Blocked | Existing AyanOmer/COD-Zombies-Browser-Edition is incomplete for NOVA's needs and loads Three.js from cdnjs. Newer alternative `jaredhuntersmith/zombies` has fully playable solo Kino, a Moon quest, other explorable maps, and local assets; however, its `ASSET_NOTICE.md` states that MIT covers only original code/docs and excludes third-party maps, models, textures, animation, audio, names, and other game assets. Do not redistribute without permission. Keep the technical lead, but neither source is currently approved as a NOVA replacement. |
 | Brawl Stars | Main library | `https://main.nova-7.pages.dev/website/games/brawl-stars/` | Local NOVA build | Already local | Existing local game folder/build |
@@ -68,7 +68,7 @@ A local NOVA path does not, by itself, prove that every dependency works. Online
 | Escape Road 3 | Main library | `/website/games/escape-road-3.html` | Local NOVA build | Already local | Existing local game folder/build |
 | Geo Dash | Main library | — | No verified original build | No match found | The prior imported build was an independent clone/reimplementation, not the named original game. It has been removed from NOVA and is not counted as a replacement. |
 | Minecraft 1.12.2 Void | Main library | `https://avoids.surge.sh/game.html` | Hosted / external | Lead found | Possible Eaglercraft 1.12.2 source in XxFluffyAsherxX/Eaglercraft-1.12.2; client code/assets present, but wrapper uses a CDN base path, no license file, exact Void variant, and offline behavior are unverified. |
-| StickWAR | Main library | `https://files.silvergames.com/flash/ruffle/player.php?id=382` | Hosted / external | Blocked | Exact original Stick War 1 SWF found in AsePlayer/Stick-War-Classic (`Stick_War_1.swf`, 7 MB), alongside the sequels. The repository contains only SWF binaries and no license or redistribution permission; do not bundle without authorization. |
+| StickWAR | Main library | `website/games/stickwar/` | Local NOVA build | Imported | Original Stick War 1 SWF imported from `AsePlayer/Stick-War-Classic/Stick_War_1.swf` and launched with the NOVA-local Ruffle runtime. Runtime/gameplay testing pending. |
 | Speed stars | Main library | `https://main.nova-7.pages.dev/website/games/speed-stars/` | Local NOVA build | Already local | Existing local game folder/build |
 | Funny Shooter 2 | Main library | `website/games/funny-shooter-2/` | Local NOVA build | Imported | Original GoGoMan Funny Shooter 2 v1.0.1 Unity WebGL build imported from `hilfig3r/lolshooter2`, including local game data, framework, WASM, loader, SDK, and artwork. Yandex platform services remain part of the original wrapper; runtime/gameplay testing pending. |
 | 8 Ball Pool | Main library | `https://prod-web-pool.miniclip.com/mc?localmc` | Hosted / external | Lead found | Possible filename/title aliases in bassdrum4/bored (`src/games/content/8ball.html`) and Lord1Egypt/offline-games (`games/pool_8_pro/index.html`); exact 8 Ball Pool identity and offline behavior not verified. |
