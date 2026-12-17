@@ -9,12 +9,12 @@ _Last updated: 17 December 2026_
 | Collection metric | Count |
 |:--|--:|
 | Total games tracked | **108** |
-| Already local in NOVA | **52** |
-| Still needing a replacement | **56** |
+| Already local in NOVA | **53** |
+| Still needing a replacement | **55** |
 | Games with at least one source lead | **55** |
 | Games without a recorded source lead | **7** |
 | Candidate builds verified by file inspection | **0** |
-| Imported game builds (runtime testing pending) | **9** |
+| Imported game builds (runtime testing pending) | **10** |
 | Replacements tested and confirmed playable (local or online) | **0** |
 
 **Import policy update (17 December 2026):** The user has confirmed that required permissions are handled for this project. Do not block a game import because an upstream repository lacks a LICENSE file or because third-party asset notices exist. Preserve source attribution and notices, but focus on obtaining the actual original game files and resolving technical dependencies. Historical licensing notes below are audit history, not active reasons to substitute another game.
@@ -34,7 +34,7 @@ _Last updated: 17 December 2026_
 ## Research standards
 
 1. Each NOVA game appears once in the collection inventory. Gifted calendar games are included as separate entries.
-2. Every repository audit must compare against all **56 games still needing replacements**—both regular NOVA games and Gifted games.
+2. Every repository audit must compare against all **55 games still needing replacements**—both regular NOVA games and Gifted games.
 3. Record alternate repositories and paths on the existing game entry; do not inflate unique-game totals.
 4. Filename and folder matches are leads only. Confirm game identity and inspect required files before marking a candidate verified. Similar-looking games and independent reimplementations are not replacements.
 5. Mark a replacement **Offline verified** only after a successful local test that does not depend on the original hosted game site.
@@ -103,7 +103,7 @@ A local NOVA path does not, by itself, prove that every dependency works. Online
 | Bitlife | Main library | `https://main.nova-7.pages.dev/website/games/bitlife/` | Local NOVA build | Already local | Existing local game folder/build |
 | BTD 4 | Main library | `https://en.gameslol.net/data/bloons-td-4/index.html` | Hosted / external | Lead found | Filename/folder matches in HTML5GameArchive/gfiles (`games/btd4/`) and Trickiy/Offline_html5 (`games/btd4/index.html`); not verified. |
 | Chess.com | Main library | `https://chess.com` | Hosted / external | Lead found | Possible folder-name match in kunjgit/GameZone: `Games/Chess.com`; game identity, required files, and offline operation not verified. |
-| Cluster Rush | Main library | `https://clusterrush.io/game/cluster-rush/` | Hosted / external | Lead found | Filename/folder matches in HTML5GameArchive/gfiles (`games/clusterrush/`) and mtreasur0133-tech/gnmath-html-games (`games/Cluster Rush.html`) and Trickiy/Offline_html5 (`games/clusterrush/index.html`); game identity, required files, and offline operation not verified. |
+| Cluster Rush | Main library | `website/games/cluster-rush/` | Local NOVA build | Imported | Original Cluster Rush Unity WebGL build imported from `Hiberno/gameshub/offline/clusterrush.html` and `Angry512/nacho-cs.github.io/Release/`, including original data, code, memory, and loader files. All Unity assets are local; source wrapper split into four local chunks and its CDN asset URLs rewritten to `Build/`. Runtime/gameplay testing pending. |
 | Cookie Clicker | Main library | `https://main.nova-7.pages.dev/website/games/cookie-clicker/` | Local NOVA build | Already local | Existing local game folder/build |
 | Crossy Road | Main library | — | No verified original build | Lead found | The prior imported build was an independent clone/reimplementation, not the named original game. It has been removed from NOVA and is not counted as a replacement. |
 | Doge Miner | Main library | `https://dogeminer.se` | Hosted / external | Lead found | Filename match in BenOg1/JZ3R0-Leening677: `doge-miner.html`; game identity, required files, and offline operation not verified. |
@@ -278,7 +278,7 @@ This table consolidates candidate sources by NOVA game. Multiple repositories fo
 
 | 1v1.LOL | HTML5GameArchive archived Unity build | https://github.com/HTML5GameArchive/gfiles/tree/master/games/1v1lol | `games/1v1lol/` (30 paths; local loader, Firebase SDKs, auth/login and ad SDKs) | Blocked | The folder contains local UnityLoader and support scripts, but `index.html` still requests the actual production WebGL build from `justbuild.nyc3.cdn.digitaloceanspaces.com/CI/1v1/Prod/162/WebGL.json`. Firebase authentication/firestore and ad SDK integrations remain. The archive repository has no declared license. Not a complete local build. |
 | BTD 4 | HTML5GameArchive BTD4 package | https://github.com/HTML5GameArchive/gfiles/tree/master/games/btd4 | `games/btd4/` (170 paths; `game.js`, local Howler/Clipboard, fonts, sounds and game data) | Blocked | File-level inspection confirms a substantial local package (~10 MB) with the main game runtime and supporting assets. No external URLs found in the inspected `index.html`; full runtime/offline launch not tested. HTML5GameArchive/gfiles has no declared repository license and the original BTD4 game/art/audio are proprietary; do not redistribute without permission. |
-| Cluster Rush | HTML5GameArchive Unity WebGL package | https://github.com/HTML5GameArchive/gfiles/tree/master/games/clusterrush | `games/clusterrush/Release/` (`NG.asm.js`, `NG.data`, `NG.js`, `UnityLoader.js`) | Blocked | Complete-looking Unity WebGL payload is present (~32 MB), including data and runtime. `index.html` references an external `cdn.glitch.me` background image, which would need removal or local replacement. No LICENSE in the archive repository; original Cluster Rush assets/build are not cleared for redistribution. No offline launch test. |
+| Cluster Rush | HTML5GameArchive Unity WebGL package | — | Alternate source lead | Lead found | Duplicate source candidate; NOVA uses the complete original build from `Angry512/nacho-cs.github.io` instead. |
 | DOOM | HTML5GameArchive browser DOOM package | https://github.com/HTML5GameArchive/gfiles/tree/master/games/doom | `games/doom/` (`doom1.wad` 11.2 MB; `js/doom.wasm`; `js/doom1.js`; service worker and local UI) | Blocked | Actual browser runtime and a local `doom1.wad` are present (~13 MB total), so this is a technically complete local package candidate. The source repository has no declared license; DOOM source-code licensing does not automatically grant rights to redistribute the proprietary WAD/game data. Do not bundle without confirming the WAD's rights. |
 | Run 3 | HTML5GameArchive Run 3 package | https://github.com/HTML5GameArchive/gfiles/tree/master/games/run3 | `games/run3/` (377 paths; `Run3.js`, character/map/cutscene data and image assets) | Blocked | Large local asset tree (~24 MB) and main game runtime are present. `index.html` also loads an external Widgetbot crate and `hooks.js` has external integration; these need removal or vendoring. No LICENSE in the archive repository and no redistribution permission for the proprietary Run 3 game assets. Not cleared for NOVA. |
 | FNAF 1 | Genizy FNAF 1 split-resource build | https://github.com/genizy/fnaf/tree/main/1 | `1/index.html`; `Runtime.js`; `main.js`; `resources.zip.part1`–`part8` | Blocked | The NOVA local wrapper was incomplete: it referenced split `resources.zip` archives that were not present in the folder. The incomplete local wrapper has been removed; keep the real hosted destination until all original resource chunks are imported. |
