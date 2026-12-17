@@ -87,6 +87,7 @@ The following imports were independent alternatives or incomplete wrappers, not 
 - Territorial.io: removed the unverified wrapper; the original Territorial.io remains the target.
 - FNAF 1 and FNAF 3: removed incomplete local wrappers that referenced missing resource archives; keep the real hosted game destinations until the full original resource chunks are imported.
 - The generic Nexu OpenGame template ports mapped to Ragdoll Archers, Smash Karts, YoHoHo.io, Ragdoll Hit, Survivor.io, Stumble Guys, BTD 4, Escape Road 2, Drift Boss, Drive Mad, Funny Shooter 2, FNAF, Learn to Fly 3, Idle Startup Tycoon, Merge Fruit, Mad Skills Motocross 2, Vex 7, Funny Shooter 3D, and other titles are genre alternatives, not the original games. They are not valid replacements.
+- Removed additional substitutes: Stockfish Chess (not Chess.com), Freedoom (not the original DOOM game assets), Dropzone Royale (not Fortnite), Garden Defense (not Plants vs. Zombies), Longcat (not Google Snake), Pulsegrid (not the Friday Night Funkin mods), and Wyrdloom (not Fallout 2 or Undertale).
 
 ## Confirmed original imports
 
