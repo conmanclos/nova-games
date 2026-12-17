@@ -44,7 +44,7 @@ This is a readable index of upstream repositories identified during the NOVA ori
 | [`NiharA17/17-0-game`](https://github.com/NiharA17/17-0-game) | 17-0 | Blocked |
 | [`saiuttejr/GameBox`](https://github.com/saiuttejr/GameBox) | 2048, Connect 4, Tetris, Tic Tac Toe, Whack-a-Mole | Lead found |
 | [`sathviktn/Guess-The-Price`](https://github.com/sathviktn/Guess-The-Price) | Guess the Price | Blocked |
-| [`sausi-7/games`](https://github.com/sausi-7/games) | Crossy Road | Lead found |
+| [`sausi-7/games`](https://github.com/sausi-7/games) | Crossy Road (independent clone) | Rejected — not the original Hipster Whale game |
 | [`SoftbearStudios/kiomet`](https://github.com/SoftbearStudios/kiomet) | Kiomet | Blocked |
 | [`stahllll/simple-games`](https://github.com/stahllll/simple-games) | 2048, Asteroids, Connect 4, Doodle Jump, Pong, Tetris, Tic Tac Toe, Whack-a-Mole | Lead found |
 | [`theRealPadster/coffee-shop-game`](https://github.com/theRealPadster/coffee-shop-game) | Coffee Shop (independent reimplementation) | Rejected — not the NOVA target game |
