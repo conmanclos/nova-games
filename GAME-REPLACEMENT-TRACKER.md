@@ -9,12 +9,12 @@ _Last updated: 17 December 2026_
 | Collection metric | Count |
 |:--|--:|
 | Total games tracked | **108** |
-| Already local in NOVA | **46** |
-| Still needing a replacement | **62** |
+| Already local in NOVA | **48** |
+| Still needing a replacement | **60** |
 | Games with at least one source lead | **55** |
 | Games without a recorded source lead | **7** |
-| Candidate builds verified by file inspection | **2** |
-| Imported game builds (runtime testing pending) | **3** |
+| Candidate builds verified by file inspection | **0** |
+| Imported game builds (runtime testing pending) | **5** |
 | Replacements tested and confirmed playable (local or online) | **0** |
 
 **Import policy update (17 December 2026):** The user has confirmed that required permissions are handled for this project. Do not block a game import because an upstream repository lacks a LICENSE file or because third-party asset notices exist. Preserve source attribution and notices, but focus on obtaining the actual original game files and resolving technical dependencies. Historical licensing notes below are audit history, not active reasons to substitute another game.
@@ -34,7 +34,7 @@ _Last updated: 17 December 2026_
 ## Research standards
 
 1. Each NOVA game appears once in the collection inventory. Gifted calendar games are included as separate entries.
-2. Every repository audit must compare against all **62 games still needing replacements**—both regular NOVA games and Gifted games.
+2. Every repository audit must compare against all **60 games still needing replacements**—both regular NOVA games and Gifted games.
 3. Record alternate repositories and paths on the existing game entry; do not inflate unique-game totals.
 4. Filename and folder matches are leads only. Confirm game identity and inspect required files before marking a candidate verified. Similar-looking games and independent reimplementations are not replacements.
 5. Mark a replacement **Offline verified** only after a successful local test that does not depend on the original hosted game site.
@@ -114,7 +114,7 @@ A local NOVA path does not, by itself, prove that every dependency works. Online
 | FNF VS. Snorlax | Main library | `https://fnf.kdata1.com/snorlax/1/` | Hosted / external | No match found | Public game portals identify the mod as created by JadTheFat, but exact GitHub searches found only portal/catalog links, not the mod source or game assets. No public local build found. |
 | JustFall.LOL | Main library | `https://just-fall-online.github.io/file/` | Hosted / external | Blocked | Complete Unity WebGL client files found in MarkoVityk/Osmium (`g/load/justfalllol/`: data, WASM, framework, loader, and wrapper). The wrapper still includes external ad SDKs and the multiplayer game requires online services; repository has no LICENSE file. Not approved for reuse. |
 | Hole.IO | Main library | `https://hole-io.com/` | Hosted / external | Blocked | Candidate repository `Gams-Offline/Gams`: `g/holeio.html` is a ~24.7 MB standalone game-specific HTML file with no external file/URL references, but the repository has no LICENSE and provides no redistribution permission for the original game build; do not bundle without authorization. Separate MIT-licensed alternative: `dsidxavekko/openhole` is a distinct Hole.io-style game, not the original title. Its Godot 4.7 source has a Web export preset and `make web` target; README credits Kenney models as CC0 and Rubik font as SIL OFL 1.1. No exported Web build is committed, so it still needs a local export and runtime test. |
-| Learn To Fly Idle | Main library | `https://www.gameslol.net/data/waflash/index.php?g=635` | Hosted / external | Blocked | Candidate repository `Gams-Offline/Gams`: `g/learntoflyidle.html` plus bundled game-data script and local Ruffle player. Wrapper and required local data paths inspected; offline behavior not independently tested. No root LICENSE or repository-wide license grant was found for Gams-Offline/Gams, and redistribution permission for the original game/SWF assets; do not bundle without authorization. |
+| Learn To Fly Idle | Main library | `website/games/learn-to-fly-idle/` | Local NOVA build | Imported | Original Learn To Fly Idle SWF build imported from `Gams-Offline/Gams` (`g/learntoflyidle.html`, `g/g/Ruffle/swfs/learntoflyidle.js`) and uses the local Ruffle runtime already imported with Learn to Fly 3. Runtime/gameplay testing pending. |
 | Monkey Mart | Main library | `https://main.nova-7.pages.dev/website/games/monkey-mart/` | Local NOVA build | Already local | Existing local game folder/build |
 | Crazy Cattle | Main library | `https://crazy-cattle.co/game/crazy-cattle/` | Hosted / external | Blocked | Complete Godot WebAssembly build found in WeiWenxing/crazycattle3d (`public/game/crazycattle3d/`: local index.html, 42 MB PCK, 43 MB WASM, JS runtime) and split source parts in bubbls/cc3d-merge. It is a real Crazy Cattle 3D build, but the repository has no LICENSE and the project is an official game website; do not redistribute without permission. |
 | Moto X3M | Main library | `https://main.nova-7.pages.dev/website/games/moto-x3m/` | Local NOVA build | Already local | Existing local game folder/build |
