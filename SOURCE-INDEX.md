@@ -1,11 +1,11 @@
 # Source origins index
 
-This is a readable index of upstream repositories identified during the NOVA game-replacement search. These are **source leads**, not blanket approval to copy or redistribute the contents.
+This is a readable index of upstream repositories identified during the NOVA original-game import. Source leads must be checked for exact game identity and complete files. The user has confirmed required permissions are handled for this project; do not reject an original build solely because a repository lacks a LICENSE file.
 
 - The [game replacement tracker](./GAME-REPLACEMENT-TRACKER.md) remains the source of truth for each title, exact upstream path, evidence, blockers, and research history.
 - **Lead found** means a possible title/path match; it is not proof of a complete build.
-- **Blocked** means a technical, hosting, licensing, or permission issue is recorded.
-- A public repository is not automatically licensed for redistribution.
+- **Blocked** means a required game file or technical dependency prevents a usable build.
+- Preserve upstream attribution and asset notices, but licensing uncertainty is not an import gate for this project.
 
 ## Repositories by NOVA title
 
@@ -59,19 +59,33 @@ This is a readable index of upstream repositories identified during the NOVA gam
 | [`dsidxavekko/openhole`](https://github.com/dsidxavekko/openhole) | Hole.IO alternative | Imported (MIT; Kenney CC0 models; Rubik SIL OFL 1.1; Godot Web export and headless tests passed) |
 | [`MohamedGamil/terra`](https://github.com/MohamedGamil/terra) | Territorial.io alternative | Imported (MIT; Vite static build and combat/diplomacy/progression tests passed) |
 
-## Attribution standard for imported games
+## Original-game import standard
 
 Each game added to this repository should have its own folder and a `README.md` recording:
 
 1. NOVA catalog title and upstream game title.
 2. Original repository/site URL, author/maintainer, and exact file path or release.
-3. Code license and separate third-party asset licenses/notices.
-4. Permission status where no redistribution license exists.
-5. Local modifications, vendored dependencies, build steps, and any online services still required.
-6. Actual verification status, test date, browser, and whether it launches through NOVA.
+3. Upstream copyright notices and separate third-party asset notices, retained for provenance.
+4. Local modifications, vendored dependencies, build steps, and any online services still required.
+5. Actual verification status, test date, browser, and whether it launches through NOVA.
 
-Preserve upstream copyright notices and license files. Do not copy a game or its assets while redistribution rights are unclear. Do not call a filename match, remote iframe, wrapper, or portal link a locally owned game build.
+Do not substitute a clone, genre lookalike, or independent reimplementation for the named game. A remote iframe or portal link is not a local game build. A wrapper is only a local import when its actual game data and runtime dependencies are included.
 
 ## Important distinction
 
 The upstream repository is the **origin**. A future `games/<slug>/` directory will be NOVA's **adapted copy/build**. Document both separately.
+
+
+## Removed substitute builds
+
+The following imports were independent alternatives or incomplete wrappers, not the original NOVA games. They must not be counted as replacements or reintroduced as local builds:
+
+- Run 3: removed the 2D Arcadia runner; the original 3D Run 3 remains the target.
+- Google Solitaire: removed the unrelated Klondike implementation; use Google's actual Solitaire game.
+- Territorial.io: removed the unverified wrapper; the original Territorial.io remains the target.
+- FNAF 1 and FNAF 3: removed incomplete local wrappers that referenced missing resource archives; keep the real hosted game destinations until the full original resource chunks are imported.
+- The generic Nexu OpenGame template ports mapped to Ragdoll Archers, Smash Karts, YoHoHo.io, Ragdoll Hit, Survivor.io, Stumble Guys, BTD 4, Escape Road 2, Drift Boss, Drive Mad, Funny Shooter 2, FNAF, Learn to Fly 3, Idle Startup Tycoon, Merge Fruit, Mad Skills Motocross 2, Vex 7, Funny Shooter 3D, and other titles are genre alternatives, not the original games. They are not valid replacements.
+
+## Confirmed original imports
+
+- Gams-Offline/Gams (https://github.com/Gams-Offline/Gams): Burrito Bison (g/g/burritobison/) and Learn to Fly 3 (g/learntofly3.html, g/g/Ruffle/swfs/learntofly3/) are imported into NOVA with their actual game payloads and required runtimes. Runtime testing is pending.
