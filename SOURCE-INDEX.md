@@ -23,9 +23,10 @@ This is a readable index of upstream repositories identified during the NOVA ori
 | [`games-hosting/GameHub`](https://github.com/games-hosting/GameHub) | Undertale | Lead found |
 | [`GameXp404/File-GameHub`](https://github.com/GameXp404/File-GameHub) | 2048, Asteroids, Connect 4, Pong, Tetris, Tic Tac Toe | Lead found |
 | [`Gams-Offline/Gams`](https://github.com/Gams-Offline/Gams) | Burrito Bison, Hole.IO, Learn To Fly Idle, Learn to Fly 3 | Imported — all four original builds imported into NOVA; runtime testing pending |
+| [`genizy/google-doodles`](https://github.com/genizy/google-doodles) | Google Doodle Baseball original assets (`baseball/`) | Imported — original Doodle assets copied locally from pinned commit 40ec0a87ee9f32365afcf40edc257ae8afacde26 |
 | [`genizy/fnaf`](https://github.com/genizy/fnaf) | FNAF 1, FNAF 3 | Lead found — complete original game resource chunks identified; NOVA import still pending |
 | [`hilfig3r/lolshooter2`](https://github.com/hilfig3r/lolshooter2) | Funny Shooter 2 (GoGoMan v1.0.1 Unity WebGL) | Imported — original Unity loader, framework, WASM, data, and local SDK files copied into NOVA |
-| [`Hiberno/gameshub`](https://github.com/Hiberno/gameshub) | Drift Boss, FNAF 3, Funny Shooter 2, Google Baseball, Happy Wheels, Snowball.io, Territorial.io, Vex 7, angry birds | Lead found — exact file matches require build/runtime validation; some rows are wrappers with external assets |
+| [`Hiberno/gameshub`](https://github.com/Hiberno/gameshub) | FNAF 1, FNAF 3, Google Baseball, Vex 7, Drift Boss, Funny Shooter 2, Happy Wheels, Snowball.io, Territorial.io, angry birds | Imported — original FNAF 1/3, Google Baseball, and Vex 7 builds are in NOVA; remaining leads require technical inspection |
 | [`HTML5GameArchive/gfiles`](https://github.com/HTML5GameArchive/gfiles) | 1v1.LOL, BTD 4, Cluster Rush, Crossy Road, DOOM, Friday Night Funkin, Run 3, Slither.io | Blocked, Lead found |
 | [`Jannes-Br/OfflineArcade`](https://github.com/Jannes-Br/OfflineArcade) | Escape Road 2 | Lead found |
 | [`jaredhuntersmith/zombies`](https://github.com/jaredhuntersmith/zombies) | COD Zombies | Blocked |
